@@ -129,8 +129,11 @@ hashes. The [machine-readable result](publication-results/windows-arm64.json)
 and [complete log](publication-results/windows-arm64.log) are retained.
 Seven historical tests requiring omitted external data or the old executable
 layout are explicitly excluded, not reported as passing. Their original
-campaign logs remain in the benchmark directories. The Linux CI workflow runs
-the same publication suite from source.
+campaign logs remain in the benchmark directories. The Linux CI workflow also
+passed all 38 tests from source using the pinned Node 24 actions; its
+[result](publication-results/linux-ci.json) and
+[complete log](publication-results/linux-ci.log) are retained.
+See the [publication evidence index](publication-results/README.md).
 
 ## Limitations
 

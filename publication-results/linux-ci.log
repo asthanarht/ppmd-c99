@@ -1,0 +1,255 @@
+linux	Set up job	﻿2026-12-14T11:07:56.3159662Z Current runner version: '2.338.2'
+linux	Set up job	2026-12-14T11:07:56.3181906Z ##[group]Runner Image Provisioner
+linux	Set up job	2026-12-14T11:07:56.3182700Z Hosted Compute Agent
+linux	Set up job	2026-12-14T11:07:56.3183222Z Version: 20261111.635
+linux	Set up job	2026-12-14T11:07:56.3183729Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+linux	Set up job	2026-12-14T11:07:56.3184392Z Build Date: 2026-11-11T01:49:01Z
+linux	Set up job	2026-12-14T11:07:56.3184979Z Worker ID: {3aff9c47-36b7-4125-b612-6121a22194a9}
+linux	Set up job	2026-12-14T11:07:56.3185640Z Region: westcentralus
+linux	Set up job	2026-12-14T11:07:56.3186255Z Cloud: Azure
+linux	Set up job	2026-12-14T11:07:56.3186698Z ##[endgroup]
+linux	Set up job	2026-12-14T11:07:56.3188250Z ##[group]Operating System
+linux	Set up job	2026-12-14T11:07:56.3188782Z Ubuntu
+linux	Set up job	2026-12-14T11:07:56.3189280Z 26.04.1
+linux	Set up job	2026-12-14T11:07:56.3189745Z LTS
+linux	Set up job	2026-12-14T11:07:56.3190176Z ##[endgroup]
+linux	Set up job	2026-12-14T11:07:56.3190678Z ##[group]Runner Image
+linux	Set up job	2026-12-14T11:07:56.3191180Z Image: ubuntu-26.04
+linux	Set up job	2026-12-14T11:07:56.3191712Z Version: 20261129.15.1
+linux	Set up job	2026-12-14T11:07:56.3192615Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+linux	Set up job	2026-12-14T11:07:56.3194043Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+linux	Set up job	2026-12-14T11:07:56.3194834Z ##[endgroup]
+linux	Set up job	2026-12-14T11:07:56.3195829Z ##[group]GITHUB_TOKEN Permissions
+linux	Set up job	2026-12-14T11:07:56.3197812Z Contents: read
+linux	Set up job	2026-12-14T11:07:56.3198642Z Metadata: read
+linux	Set up job	2026-12-14T11:07:56.3199128Z ##[endgroup]
+linux	Set up job	2026-12-14T11:07:56.3200868Z Secret source: Actions
+linux	Set up job	2026-12-14T11:07:56.3201704Z Cache mode: write
+linux	Set up job	2026-12-14T11:07:56.3202308Z Prepare workflow directory
+linux	Set up job	2026-12-14T11:07:56.3502398Z Prepare all required actions
+linux	Set up job	2026-12-14T11:07:56.3556719Z Getting action download info
+linux	Set up job	2026-12-14T11:07:56.7078204Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+linux	Set up job	2026-12-14T11:07:56.8129615Z Download action repository 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+linux	Set up job	2026-12-14T11:07:57.0934763Z Complete job name: linux
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	﻿2026-12-14T11:07:57.2184089Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2185578Z with:
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2186216Z   repository: asthanarht/ppmd-c99
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2192255Z   token: ***
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2192877Z   ssh-strict: true
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2193468Z   ssh-user: git
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2194070Z   persist-credentials: true
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2194726Z   clean: true
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2195323Z   sparse-checkout-cone-mode: true
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2196028Z   fetch-depth: 1
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2196613Z   fetch-tags: false
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2197350Z   show-progress: true
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2197999Z   lfs: false
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2198585Z   submodules: false
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2199204Z   set-safe-directory: true
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2199909Z   allow-unsafe-pr-checkout: false
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.2201054Z ##[endgroup]
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.6882913Z Syncing repository: asthanarht/ppmd-c99
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7042302Z ##[group]Getting Git version info
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7044862Z Working directory is '/home/runner/work/ppmd-c99/ppmd-c99'
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7048796Z [command]/usr/bin/git version
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7050489Z git version 2.56.1
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7056057Z ##[endgroup]
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7065145Z Temporarily overriding HOME='/home/runner/work/_temp/340e99e5-2e97-42e5-9fef-8feac908aedc' before making global git config changes
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7069256Z Adding repository directory to the temporary git global config as a safe directory
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7072611Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ppmd-c99/ppmd-c99
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7077862Z Deleting the contents of '/home/runner/work/ppmd-c99/ppmd-c99'
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7081081Z ##[group]Determining repository object format
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7083783Z ##[endgroup]
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7086045Z ##[group]Initializing the repository
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7088471Z [command]/usr/bin/git init /home/runner/work/ppmd-c99/ppmd-c99
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7328469Z hint: Using 'master' as the name for the initial branch. This default branch name
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7365406Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7398759Z hint: to use in all of your new repositories, which will suppress this warning,
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7418106Z hint: call:
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7420070Z hint:
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7421620Z hint: 	git config --global init.defaultBranch <name>
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7435826Z hint:
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7438204Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7441245Z hint: 'development'. The just-created branch can be renamed via this command:
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7443527Z hint:
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7444880Z hint: 	git branch -m <name>
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7446794Z hint:
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7448987Z hint: Disable this message with "git config set advice.defaultBranchName false"
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7452054Z Initialized empty Git repository in /home/runner/work/ppmd-c99/ppmd-c99/.git/
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7457100Z [command]/usr/bin/git remote add origin https://github.com/asthanarht/ppmd-c99
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7461651Z ##[endgroup]
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7463778Z ##[group]Disabling automatic garbage collection
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7488160Z [command]/usr/bin/git config --local gc.auto 0
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7558630Z ##[endgroup]
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7561313Z ##[group]Setting up auth
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7578295Z Removing SSH command configuration
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.7580733Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.8419429Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.8433635Z Removing HTTP extra header
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.8436240Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.8456492Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.8690937Z Removing includeIf entries pointing to credentials config files
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.8693995Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.8739872Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.8980586Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-4416748e-3c49-4709-a31c-01cd3bbfc736.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.9016146Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ppmd-c99/ppmd-c99/.git.path /home/runner/work/_temp/git-credentials-4416748e-3c49-4709-a31c-01cd3bbfc736.config
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.9046597Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ppmd-c99/ppmd-c99/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-4416748e-3c49-4709-a31c-01cd3bbfc736.config
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.9080894Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-4416748e-3c49-4709-a31c-01cd3bbfc736.config
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.9111381Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-4416748e-3c49-4709-a31c-01cd3bbfc736.config
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.9140117Z ##[endgroup]
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.9142366Z ##[group]Fetching the repository
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:57.9146458Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +f4a13794848c24aef1975ac9d999451048267d08:refs/remotes/origin/main
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.4832584Z From https://github.com/asthanarht/ppmd-c99
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.4859459Z  * [new ref]         f4a13794848c24aef1975ac9d999451048267d08 -> origin/main
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.4889205Z [command]/usr/bin/git branch --list --remote origin/main
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.4899046Z   origin/main
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.4902322Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.4930501Z f4a13794848c24aef1975ac9d999451048267d08
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.4938385Z ##[endgroup]
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.4940962Z ##[group]Determining the checkout info
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.4943498Z ##[endgroup]
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.4958979Z [command]/usr/bin/git sparse-checkout disable
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.5036466Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.5065697Z ##[group]Checking out the ref
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.5068247Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.5388713Z Switched to a new branch 'main'
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.5394234Z branch 'main' set up to track 'origin/main'.
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.5403559Z ##[endgroup]
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.5457345Z [command]/usr/bin/git log -1 --format=%H
+linux	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:07:58.5473828Z f4a13794848c24aef1975ac9d999451048267d08
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-14T11:07:58.5974468Z ##[group]Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.5976445Z with:
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.5977485Z   python-version: 3.12
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.5978295Z   check-latest: false
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.5985444Z   token: ***
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.5986513Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.5988013Z   update-environment: true
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.5988888Z   allow-prereleases: false
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.5989730Z   freethreaded: false
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.5990502Z ##[endgroup]
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.7154507Z ##[group]Installed versions
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.7244698Z Successfully set up CPython (3.12.16)
+linux	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-14T11:07:58.7247179Z ##[endgroup]
+linux	Build unchanged C99 sources	﻿2026-12-14T11:07:58.7567941Z ##[group]Run python build_native.py --cc cc
+linux	Build unchanged C99 sources	2026-12-14T11:07:58.7569577Z ^[[36;1mpython build_native.py --cc cc^[[0m
+linux	Build unchanged C99 sources	2026-12-14T11:07:58.7658769Z shell: /usr/bin/bash -e {0}
+linux	Build unchanged C99 sources	2026-12-14T11:07:58.7660029Z env:
+linux	Build unchanged C99 sources	2026-12-14T11:07:58.7661455Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Build unchanged C99 sources	2026-12-14T11:07:58.7663731Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+linux	Build unchanged C99 sources	2026-12-14T11:07:58.7666071Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Build unchanged C99 sources	2026-12-14T11:07:58.7668239Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Build unchanged C99 sources	2026-12-14T11:07:58.7670260Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Build unchanged C99 sources	2026-12-14T11:07:58.7672171Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+linux	Build unchanged C99 sources	2026-12-14T11:07:58.7673818Z ##[endgroup]
+linux	Build unchanged C99 sources	2026-12-14T11:08:01.1368723Z built=context_native.so
+linux	Build unchanged C99 sources	2026-12-14T11:08:01.7016596Z built=context_v1.so
+linux	Build unchanged C99 sources	2026-12-14T11:08:02.6605369Z built=scaling-core.so
+linux	Build unchanged C99 sources	2026-12-14T11:08:03.6950112Z built=ctx1
+linux	Build unchanged C99 sources	2026-12-14T11:08:04.2867640Z built=ctx1f
+linux	Build unchanged C99 sources	2026-12-14T11:08:04.8461267Z built=ctx1-scale
+linux	Build unchanged C99 sources	2026-12-14T11:08:05.3856203Z built=ctx1-stream
+linux	Verify published sample archives	﻿2026-12-14T11:08:05.3984940Z ##[group]Run python create_samples.py --output-dir build/sample-check
+linux	Verify published sample archives	2026-12-14T11:08:05.3985412Z ^[[36;1mpython create_samples.py --output-dir build/sample-check^[[0m
+linux	Verify published sample archives	2026-12-14T11:08:05.4015012Z shell: /usr/bin/bash -e {0}
+linux	Verify published sample archives	2026-12-14T11:08:05.4015247Z env:
+linux	Verify published sample archives	2026-12-14T11:08:05.4015477Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Verify published sample archives	2026-12-14T11:08:05.4015851Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+linux	Verify published sample archives	2026-12-14T11:08:05.4016207Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Verify published sample archives	2026-12-14T11:08:05.4016530Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Verify published sample archives	2026-12-14T11:08:05.4016883Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Verify published sample archives	2026-12-14T11:08:05.4017490Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+linux	Verify published sample archives	2026-12-14T11:08:05.4017775Z ##[endgroup]
+linux	Verify published sample archives	2026-12-14T11:08:05.5327453Z v1-block: archive_bytes=543 bpc=4.567823 roundtrip=True
+linux	Verify published sample archives	2026-12-14T11:08:05.5328370Z v1-framed: archive_bytes=647 bpc=5.442692 roundtrip=True
+linux	Verify published sample archives	2026-12-14T11:08:05.5329304Z v1-scaling: archive_bytes=647 bpc=5.442692 roundtrip=True
+linux	Verify published sample archives	2026-12-14T11:08:05.5329874Z v1-stream: archive_bytes=607 bpc=5.106204 roundtrip=True
+linux	Verify published sample archives	2026-12-14T11:08:05.5330410Z v2-block: archive_bytes=546 bpc=4.593060 roundtrip=True
+linux	Run data-independent tests	﻿2026-12-14T11:08:05.5429326Z ##[group]Run python run_tests.py --report build/validation.json
+linux	Run data-independent tests	2026-12-14T11:08:05.5429752Z ^[[36;1mpython run_tests.py --report build/validation.json^[[0m
+linux	Run data-independent tests	2026-12-14T11:08:05.5459090Z shell: /usr/bin/bash -e {0}
+linux	Run data-independent tests	2026-12-14T11:08:05.5459309Z env:
+linux	Run data-independent tests	2026-12-14T11:08:05.5459544Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Run data-independent tests	2026-12-14T11:08:05.5459911Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+linux	Run data-independent tests	2026-12-14T11:08:05.5460284Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Run data-independent tests	2026-12-14T11:08:05.5460645Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Run data-independent tests	2026-12-14T11:08:05.5460956Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Run data-independent tests	2026-12-14T11:08:05.5461282Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+linux	Run data-independent tests	2026-12-14T11:08:05.5461554Z ##[endgroup]
+linux	Run data-independent tests	2026-12-14T11:08:05.9628653Z test_cli_measures_disk (test_context_codecs.ContextTests.test_cli_measures_disk) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:05.9655094Z test_deterministic_context_not_aged_early (test_context_codecs.ContextTests.test_deterministic_context_not_aged_early) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:06.0218203Z test_identical_model_capacity (test_context_codecs.ContextTests.test_identical_model_capacity) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:06.0548688Z test_malformed_and_wrong_version (test_context_codecs.ContextTests.test_malformed_and_wrong_version) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:06.1028106Z test_paired_timing_harness (test_context_codecs.ContextTests.test_paired_timing_harness) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:06.1385765Z test_reset_synchronization (test_context_codecs.ContextTests.test_reset_synchronization) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:08.3663470Z test_roundtrip_full_archive (test_context_codecs.ContextTests.test_roundtrip_full_archive) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:08.3677267Z test_bad_headers_and_truncation (test_grammar_context.GrammarArchiveTests.test_bad_headers_and_truncation) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:08.3736092Z test_checksum_guard_and_forward_reference (test_grammar_context.GrammarArchiveTests.test_checksum_guard_and_forward_reference) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:08.4478097Z test_cli_writes_and_refuses_overwrite (test_grammar_context.GrammarArchiveTests.test_cli_writes_and_refuses_overwrite) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:08.5456165Z test_context_reset_and_rescale (test_grammar_context.GrammarArchiveTests.test_context_reset_and_rescale) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:08.5482958Z test_deterministic_serialization (test_grammar_context.GrammarArchiveTests.test_deterministic_serialization) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:12.4839822Z test_roundtrip_and_accounting (test_grammar_context.GrammarArchiveTests.test_roundtrip_and_accounting) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:25.5693197Z test_actual_capacity_reset (test_native_context.NativeTests.test_actual_capacity_reset) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:25.6678418Z test_cli_writes_real_archive (test_native_context.NativeTests.test_cli_writes_real_archive) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:27.2391391Z test_edges_and_cross_decode (test_native_context.NativeTests.test_edges_and_cross_decode) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:27.2959693Z test_independent_concurrent_calls (test_native_context.NativeTests.test_independent_concurrent_calls) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:27.2966651Z test_malformed_and_bounds (test_native_context.NativeTests.test_malformed_and_bounds) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:27.3257896Z test_seeded_mutation_stress (test_native_context.NativeTests.test_seeded_mutation_stress) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:27.3268316Z test_exact_distribution_matches_independent_enumeration (test_prose_study.ProtocolTests.test_exact_distribution_matches_independent_enumeration) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:27.3269735Z test_utf8_window_preserves_original_bytes (test_prose_study.ProtocolTests.test_utf8_window_preserves_original_bytes) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:40.4297592Z test_actual_capacity_reset (test_prose_study.NativeV1Tests.test_actual_capacity_reset) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:40.5228751Z test_cli_writes_real_archive (test_prose_study.NativeV1Tests.test_cli_writes_real_archive) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:42.0272248Z test_edges_and_cross_decode (test_prose_study.NativeV1Tests.test_edges_and_cross_decode) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:42.0818493Z test_independent_concurrent_calls (test_prose_study.NativeV1Tests.test_independent_concurrent_calls) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:42.0825515Z test_malformed_and_bounds (test_prose_study.NativeV1Tests.test_malformed_and_bounds) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:42.1135546Z test_seeded_mutation_stress (test_prose_study.NativeV1Tests.test_seeded_mutation_stress) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:42.2288032Z test_boundaries_and_thread_identity (test_framed.FramedTests.test_boundaries_and_thread_identity) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:42.2662665Z test_defaults_and_aliases (test_framed.FramedTests.test_defaults_and_aliases) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:42.2664618Z test_frozen_core_unchanged (test_framed.FramedTests.test_frozen_core_unchanged) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:42.2741517Z test_no_overwrite_and_invalid_options (test_framed.FramedTests.test_no_overwrite_and_invalid_options) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:42.3496294Z test_python_block_identity_and_utf8_splits (test_framed.FramedTests.test_python_block_identity_and_utf8_splits) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:42.4048506Z test_truncation_checksums_and_framing (test_framed.FramedTests.test_truncation_checksums_and_framing) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:47.5843177Z test_random_stream_buffer_and_reset_boundaries (test_scaling.ScalingTests.test_random_stream_buffer_and_reset_boundaries) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:47.6478591Z test_stream_corruption_and_no_overwrite (test_scaling.ScalingTests.test_stream_corruption_and_no_overwrite) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:47.6772231Z test_native_samples_and_python_identity (test_distribution.DistributionTests.test_native_samples_and_python_identity) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:49.8608405Z test_parallel_and_continuous_synthetic_boundaries (test_distribution.DistributionTests.test_parallel_and_continuous_synthetic_boundaries) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:49.9048810Z test_published_snapshot_hashes (test_distribution.DistributionTests.test_published_snapshot_hashes) ... ok
+linux	Run data-independent tests	2026-12-14T11:08:49.9049767Z 
+linux	Run data-independent tests	2026-12-14T11:08:49.9050488Z ----------------------------------------------------------------------
+linux	Run data-independent tests	2026-12-14T11:08:49.9051215Z Ran 38 tests in 44.056s
+linux	Run data-independent tests	2026-12-14T11:08:49.9059055Z 
+linux	Run data-independent tests	2026-12-14T11:08:49.9059384Z OK
+linux	Run data-independent tests	2026-12-14T11:08:49.9087520Z historical_tests_not_selected=7
+linux	Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-14T11:08:49.9456635Z Post job cleanup.
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	﻿2026-12-14T11:08:50.0706050Z Post job cleanup.
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.1542088Z [command]/usr/bin/git version
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.1646827Z git version 2.56.1
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.1724903Z Temporarily overriding HOME='/home/runner/work/_temp/34a7352d-8740-4864-8dfb-d79b142b6cf0' before making global git config changes
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.1726088Z Adding repository directory to the temporary git global config as a safe directory
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.1727226Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ppmd-c99/ppmd-c99
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.1781550Z Removing SSH command configuration
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.1797770Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.1838520Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2230174Z Removing HTTP extra header
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2231035Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2304075Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2782814Z Removing includeIf entries pointing to credentials config files
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2784015Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2812744Z includeif.gitdir:/home/runner/work/ppmd-c99/ppmd-c99/.git.path
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2857743Z includeif.gitdir:/home/runner/work/ppmd-c99/ppmd-c99/.git/worktrees/*.path
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2865444Z includeif.gitdir:/github/workspace/.git.path
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2866324Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2870173Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ppmd-c99/ppmd-c99/.git.path
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2871210Z /home/runner/work/_temp/git-credentials-4416748e-3c49-4709-a31c-01cd3bbfc736.config
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2873194Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ppmd-c99/ppmd-c99/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-4416748e\-3c49\-4709\-a31c\-01cd3bbfc736\.config
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2936657Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ppmd-c99/ppmd-c99/.git/worktrees/*.path
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2966027Z /home/runner/work/_temp/git-credentials-4416748e-3c49-4709-a31c-01cd3bbfc736.config
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.2982373Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ppmd-c99/ppmd-c99/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-4416748e\-3c49\-4709\-a31c\-01cd3bbfc736\.config
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.3016438Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.3032919Z /github/runner_temp/git-credentials-4416748e-3c49-4709-a31c-01cd3bbfc736.config
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.3041747Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-4416748e\-3c49\-4709\-a31c\-01cd3bbfc736\.config
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.3073270Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.3098744Z /github/runner_temp/git-credentials-4416748e-3c49-4709-a31c-01cd3bbfc736.config
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.3104728Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-4416748e\-3c49\-4709\-a31c\-01cd3bbfc736\.config
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.3139452Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+linux	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-14T11:08:50.3398101Z Removing credentials config '/home/runner/work/_temp/git-credentials-4416748e-3c49-4709-a31c-01cd3bbfc736.config'
+linux	Complete job	﻿2026-12-14T11:08:50.3581397Z Cleaning up orphan processes
