@@ -1,0 +1,228 @@
+linux	Set up job	﻿2026-12-14T11:05:50.6656633Z Current runner version: '2.338.2'
+linux	Set up job	2026-12-14T11:05:50.6721322Z ##[group]Runner Image Provisioner
+linux	Set up job	2026-12-14T11:05:50.6722313Z Hosted Compute Agent
+linux	Set up job	2026-12-14T11:05:50.6723151Z Version: 20261111.635
+linux	Set up job	2026-12-14T11:05:50.6723907Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+linux	Set up job	2026-12-14T11:05:50.6724912Z Build Date: 2026-11-11T01:49:01Z
+linux	Set up job	2026-12-14T11:05:50.6725762Z Worker ID: {bfcd8533-2293-4926-93d9-29de78013b46}
+linux	Set up job	2026-12-14T11:05:50.6726615Z Region: eastus2
+linux	Set up job	2026-12-14T11:05:50.6727813Z Cloud: Azure
+linux	Set up job	2026-12-14T11:05:50.6728486Z ##[endgroup]
+linux	Set up job	2026-12-14T11:05:50.6730621Z ##[group]Operating System
+linux	Set up job	2026-12-14T11:05:50.6731407Z Ubuntu
+linux	Set up job	2026-12-14T11:05:50.6732124Z 26.04.1
+linux	Set up job	2026-12-14T11:05:50.6732760Z LTS
+linux	Set up job	2026-12-14T11:05:50.6733373Z ##[endgroup]
+linux	Set up job	2026-12-14T11:05:50.6734143Z ##[group]Runner Image
+linux	Set up job	2026-12-14T11:05:50.6734863Z Image: ubuntu-26.04
+linux	Set up job	2026-12-14T11:05:50.6735666Z Version: 20261129.15.1
+linux	Set up job	2026-12-14T11:05:50.6736958Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+linux	Set up job	2026-12-14T11:05:50.6739121Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+linux	Set up job	2026-12-14T11:05:50.6740573Z ##[endgroup]
+linux	Set up job	2026-12-14T11:05:50.6741918Z ##[group]GITHUB_TOKEN Permissions
+linux	Set up job	2026-12-14T11:05:50.6744461Z Contents: read
+linux	Set up job	2026-12-14T11:05:50.6745212Z Metadata: read
+linux	Set up job	2026-12-14T11:05:50.6745855Z ##[endgroup]
+linux	Set up job	2026-12-14T11:05:50.6748474Z Secret source: Actions
+linux	Set up job	2026-12-14T11:05:50.6749648Z Cache mode: write
+linux	Set up job	2026-12-14T11:05:50.6751033Z Prepare workflow directory
+linux	Set up job	2026-12-14T11:05:50.7119565Z Prepare all required actions
+linux	Set up job	2026-12-14T11:05:50.7198618Z Getting action download info
+linux	Set up job	2026-12-14T11:05:50.9773038Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+linux	Set up job	2026-12-14T11:05:51.0977891Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+linux	Set up job	2026-12-14T11:05:51.3880413Z Complete job name: linux
+linux	Run actions/checkout@v4	﻿2026-12-14T11:05:51.4606023Z ##[group]Run actions/checkout@v4
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4606913Z with:
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4607337Z   repository: asthanarht/ppmd-c99
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4611681Z   token: ***
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4612088Z   ssh-strict: true
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4612507Z   ssh-user: git
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4612927Z   persist-credentials: true
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4613390Z   clean: true
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4613804Z   sparse-checkout-cone-mode: true
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4614316Z   fetch-depth: 1
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4614731Z   fetch-tags: false
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4615149Z   show-progress: true
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4615584Z   lfs: false
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4615979Z   submodules: false
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4616404Z   set-safe-directory: true
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4616893Z   allow-unsafe-pr-checkout: false
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.4617602Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.8891965Z Syncing repository: asthanarht/ppmd-c99
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.8894558Z ##[group]Getting Git version info
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.8895885Z Working directory is '/home/runner/work/ppmd-c99/ppmd-c99'
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.8899725Z [command]/usr/bin/git version
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.8960399Z git version 2.56.1
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.8987143Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.8995725Z Temporarily overriding HOME='/home/runner/work/_temp/b3d03794-b81b-4c0a-84e1-9290610742f5' before making global git config changes
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9006426Z Adding repository directory to the temporary git global config as a safe directory
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9021173Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ppmd-c99/ppmd-c99
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9123894Z Deleting the contents of '/home/runner/work/ppmd-c99/ppmd-c99'
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9126288Z ##[group]Initializing the repository
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9128328Z [command]/usr/bin/git init /home/runner/work/ppmd-c99/ppmd-c99
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9196835Z hint: Using 'master' as the name for the initial branch. This default branch name
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9202248Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9204252Z hint: to use in all of your new repositories, which will suppress this warning,
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9205625Z hint: call:
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9206337Z hint:
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9207220Z hint: 	git config --global init.defaultBranch <name>
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9208314Z hint:
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9209283Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9210955Z hint: 'development'. The just-created branch can be renamed via this command:
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9212228Z hint:
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9212921Z hint: 	git branch -m <name>
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9213793Z hint:
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9214802Z hint: Disable this message with "git config set advice.defaultBranchName false"
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9632724Z Initialized empty Git repository in /home/runner/work/ppmd-c99/ppmd-c99/.git/
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9643087Z [command]/usr/bin/git remote add origin https://github.com/asthanarht/ppmd-c99
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9961259Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9962814Z ##[group]Disabling automatic garbage collection
+linux	Run actions/checkout@v4	2026-12-14T11:05:51.9964030Z [command]/usr/bin/git config --local gc.auto 0
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.0025368Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.0026644Z ##[group]Setting up auth
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.0028131Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.0093694Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.0441310Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.0471467Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.0713758Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.0753300Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.1003916Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.1043007Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.1044837Z ##[group]Fetching the repository
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.1052521Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +d0a3b42956368fac48c55ad91a0de886a52d4841:refs/remotes/origin/main
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4535218Z From https://github.com/asthanarht/ppmd-c99
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4544106Z  * [new ref]         d0a3b42956368fac48c55ad91a0de886a52d4841 -> origin/main
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4549091Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4551005Z ##[group]Determining the checkout info
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4552908Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4554196Z [command]/usr/bin/git sparse-checkout disable
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4557712Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4585234Z ##[group]Checking out the ref
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4587818Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4855681Z Switched to a new branch 'main'
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4863200Z branch 'main' set up to track 'origin/main'.
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4877413Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4920831Z [command]/usr/bin/git log -1 --format=%H
+linux	Run actions/checkout@v4	2026-12-14T11:05:52.4944165Z d0a3b42956368fac48c55ad91a0de886a52d4841
+linux	Run actions/setup-python@v5	﻿2026-12-14T11:05:52.5265357Z ##[group]Run actions/setup-python@v5
+linux	Run actions/setup-python@v5	2026-12-14T11:05:52.5266281Z with:
+linux	Run actions/setup-python@v5	2026-12-14T11:05:52.5266933Z   python-version: 3.12
+linux	Run actions/setup-python@v5	2026-12-14T11:05:52.5267692Z   check-latest: false
+linux	Run actions/setup-python@v5	2026-12-14T11:05:52.5275413Z   token: ***
+linux	Run actions/setup-python@v5	2026-12-14T11:05:52.5276116Z   update-environment: true
+linux	Run actions/setup-python@v5	2026-12-14T11:05:52.5276929Z   allow-prereleases: false
+linux	Run actions/setup-python@v5	2026-12-14T11:05:52.5277730Z   freethreaded: false
+linux	Run actions/setup-python@v5	2026-12-14T11:05:52.5278442Z ##[endgroup]
+linux	Run actions/setup-python@v5	2026-12-14T11:05:52.6449254Z ##[group]Installed versions
+linux	Run actions/setup-python@v5	2026-12-14T11:05:53.0088780Z (node:2075) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+linux	Run actions/setup-python@v5	2026-12-14T11:05:53.0092268Z (Use `node --trace-deprecation ...` to show where the warning was created)
+linux	Run actions/setup-python@v5	2026-12-14T11:05:53.0093991Z Successfully set up CPython (3.12.16)
+linux	Run actions/setup-python@v5	2026-12-14T11:05:53.0112001Z ##[endgroup]
+linux	Build unchanged C99 sources	﻿2026-12-14T11:05:53.0486300Z ##[group]Run python build_native.py --cc cc
+linux	Build unchanged C99 sources	2026-12-14T11:05:53.0487987Z ^[[36;1mpython build_native.py --cc cc^[[0m
+linux	Build unchanged C99 sources	2026-12-14T11:05:53.0558806Z shell: /usr/bin/bash -e {0}
+linux	Build unchanged C99 sources	2026-12-14T11:05:53.0560005Z env:
+linux	Build unchanged C99 sources	2026-12-14T11:05:53.0561377Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Build unchanged C99 sources	2026-12-14T11:05:53.0563352Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+linux	Build unchanged C99 sources	2026-12-14T11:05:53.0565475Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Build unchanged C99 sources	2026-12-14T11:05:53.0567335Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Build unchanged C99 sources	2026-12-14T11:05:53.0569221Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Build unchanged C99 sources	2026-12-14T11:05:53.0571242Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+linux	Build unchanged C99 sources	2026-12-14T11:05:53.0572854Z ##[endgroup]
+linux	Build unchanged C99 sources	2026-12-14T11:05:54.5729955Z built=context_native.so
+linux	Build unchanged C99 sources	2026-12-14T11:05:54.9027296Z built=context_v1.so
+linux	Build unchanged C99 sources	2026-12-14T11:05:55.3312834Z built=scaling-core.so
+linux	Build unchanged C99 sources	2026-12-14T11:05:55.9453285Z built=ctx1
+linux	Build unchanged C99 sources	2026-12-14T11:05:56.4867315Z built=ctx1f
+linux	Build unchanged C99 sources	2026-12-14T11:05:57.2611011Z built=ctx1-scale
+linux	Build unchanged C99 sources	2026-12-14T11:05:57.8061197Z built=ctx1-stream
+linux	Verify published sample archives	﻿2026-12-14T11:05:57.8187085Z ##[group]Run python create_samples.py --output-dir build/sample-check
+linux	Verify published sample archives	2026-12-14T11:05:57.8187560Z ^[[36;1mpython create_samples.py --output-dir build/sample-check^[[0m
+linux	Verify published sample archives	2026-12-14T11:05:57.8218043Z shell: /usr/bin/bash -e {0}
+linux	Verify published sample archives	2026-12-14T11:05:57.8218274Z env:
+linux	Verify published sample archives	2026-12-14T11:05:57.8218509Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Verify published sample archives	2026-12-14T11:05:57.8218865Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+linux	Verify published sample archives	2026-12-14T11:05:57.8219238Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Verify published sample archives	2026-12-14T11:05:57.8219541Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Verify published sample archives	2026-12-14T11:05:57.8219873Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Verify published sample archives	2026-12-14T11:05:57.8220426Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+linux	Verify published sample archives	2026-12-14T11:05:57.8220709Z ##[endgroup]
+linux	Verify published sample archives	2026-12-14T11:05:58.0891728Z v1-block: archive_bytes=543 bpc=4.567823 roundtrip=True
+linux	Verify published sample archives	2026-12-14T11:05:58.0892465Z v1-framed: archive_bytes=647 bpc=5.442692 roundtrip=True
+linux	Verify published sample archives	2026-12-14T11:05:58.0893247Z v1-scaling: archive_bytes=647 bpc=5.442692 roundtrip=True
+linux	Verify published sample archives	2026-12-14T11:05:58.0893861Z v1-stream: archive_bytes=607 bpc=5.106204 roundtrip=True
+linux	Verify published sample archives	2026-12-14T11:05:58.0894419Z v2-block: archive_bytes=546 bpc=4.593060 roundtrip=True
+linux	Run data-independent tests	﻿2026-12-14T11:05:58.0994210Z ##[group]Run python run_tests.py --report build/validation.json
+linux	Run data-independent tests	2026-12-14T11:05:58.0994610Z ^[[36;1mpython run_tests.py --report build/validation.json^[[0m
+linux	Run data-independent tests	2026-12-14T11:05:58.1023970Z shell: /usr/bin/bash -e {0}
+linux	Run data-independent tests	2026-12-14T11:05:58.1024196Z env:
+linux	Run data-independent tests	2026-12-14T11:05:58.1024430Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Run data-independent tests	2026-12-14T11:05:58.1024786Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+linux	Run data-independent tests	2026-12-14T11:05:58.1025175Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Run data-independent tests	2026-12-14T11:05:58.1025531Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Run data-independent tests	2026-12-14T11:05:58.1025833Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+linux	Run data-independent tests	2026-12-14T11:05:58.1026138Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+linux	Run data-independent tests	2026-12-14T11:05:58.1026411Z ##[endgroup]
+linux	Run data-independent tests	2026-12-14T11:05:58.5351939Z test_cli_measures_disk (test_context_codecs.ContextTests.test_cli_measures_disk) ... ok
+linux	Run data-independent tests	2026-12-14T11:05:58.5378887Z test_deterministic_context_not_aged_early (test_context_codecs.ContextTests.test_deterministic_context_not_aged_early) ... ok
+linux	Run data-independent tests	2026-12-14T11:05:58.5919226Z test_identical_model_capacity (test_context_codecs.ContextTests.test_identical_model_capacity) ... ok
+linux	Run data-independent tests	2026-12-14T11:05:58.6270908Z test_malformed_and_wrong_version (test_context_codecs.ContextTests.test_malformed_and_wrong_version) ... ok
+linux	Run data-independent tests	2026-12-14T11:05:58.6571283Z test_paired_timing_harness (test_context_codecs.ContextTests.test_paired_timing_harness) ... ok
+linux	Run data-independent tests	2026-12-14T11:05:58.6884932Z test_reset_synchronization (test_context_codecs.ContextTests.test_reset_synchronization) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:00.9525303Z test_roundtrip_full_archive (test_context_codecs.ContextTests.test_roundtrip_full_archive) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:00.9538558Z test_bad_headers_and_truncation (test_grammar_context.GrammarArchiveTests.test_bad_headers_and_truncation) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:00.9588275Z test_checksum_guard_and_forward_reference (test_grammar_context.GrammarArchiveTests.test_checksum_guard_and_forward_reference) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:01.0354031Z test_cli_writes_and_refuses_overwrite (test_grammar_context.GrammarArchiveTests.test_cli_writes_and_refuses_overwrite) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:01.1341541Z test_context_reset_and_rescale (test_grammar_context.GrammarArchiveTests.test_context_reset_and_rescale) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:01.1367942Z test_deterministic_serialization (test_grammar_context.GrammarArchiveTests.test_deterministic_serialization) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:05.1316252Z test_roundtrip_and_accounting (test_grammar_context.GrammarArchiveTests.test_roundtrip_and_accounting) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:18.1692320Z test_actual_capacity_reset (test_native_context.NativeTests.test_actual_capacity_reset) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:18.2671516Z test_cli_writes_real_archive (test_native_context.NativeTests.test_cli_writes_real_archive) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:19.8854413Z test_edges_and_cross_decode (test_native_context.NativeTests.test_edges_and_cross_decode) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:19.9466003Z test_independent_concurrent_calls (test_native_context.NativeTests.test_independent_concurrent_calls) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:19.9474457Z test_malformed_and_bounds (test_native_context.NativeTests.test_malformed_and_bounds) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:19.9790281Z test_seeded_mutation_stress (test_native_context.NativeTests.test_seeded_mutation_stress) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:19.9800725Z test_exact_distribution_matches_independent_enumeration (test_prose_study.ProtocolTests.test_exact_distribution_matches_independent_enumeration) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:19.9802047Z test_utf8_window_preserves_original_bytes (test_prose_study.ProtocolTests.test_utf8_window_preserves_original_bytes) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:33.0486881Z test_actual_capacity_reset (test_prose_study.NativeV1Tests.test_actual_capacity_reset) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:33.1471719Z test_cli_writes_real_archive (test_prose_study.NativeV1Tests.test_cli_writes_real_archive) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:34.6956014Z test_edges_and_cross_decode (test_prose_study.NativeV1Tests.test_edges_and_cross_decode) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:34.7495936Z test_independent_concurrent_calls (test_prose_study.NativeV1Tests.test_independent_concurrent_calls) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:34.7508133Z test_malformed_and_bounds (test_prose_study.NativeV1Tests.test_malformed_and_bounds) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:34.7814729Z test_seeded_mutation_stress (test_prose_study.NativeV1Tests.test_seeded_mutation_stress) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:34.8961081Z test_boundaries_and_thread_identity (test_framed.FramedTests.test_boundaries_and_thread_identity) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:34.9324668Z test_defaults_and_aliases (test_framed.FramedTests.test_defaults_and_aliases) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:34.9328116Z test_frozen_core_unchanged (test_framed.FramedTests.test_frozen_core_unchanged) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:34.9401234Z test_no_overwrite_and_invalid_options (test_framed.FramedTests.test_no_overwrite_and_invalid_options) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:35.0069805Z test_python_block_identity_and_utf8_splits (test_framed.FramedTests.test_python_block_identity_and_utf8_splits) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:35.0641687Z test_truncation_checksums_and_framing (test_framed.FramedTests.test_truncation_checksums_and_framing) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:39.8914379Z test_random_stream_buffer_and_reset_boundaries (test_scaling.ScalingTests.test_random_stream_buffer_and_reset_boundaries) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:39.9534641Z test_stream_corruption_and_no_overwrite (test_scaling.ScalingTests.test_stream_corruption_and_no_overwrite) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:39.9821361Z test_native_samples_and_python_identity (test_distribution.DistributionTests.test_native_samples_and_python_identity) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:42.0840326Z test_parallel_and_continuous_synthetic_boundaries (test_distribution.DistributionTests.test_parallel_and_continuous_synthetic_boundaries) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:42.1278455Z test_published_snapshot_hashes (test_distribution.DistributionTests.test_published_snapshot_hashes) ... ok
+linux	Run data-independent tests	2026-12-14T11:06:42.1279407Z 
+linux	Run data-independent tests	2026-12-14T11:06:42.1279954Z ----------------------------------------------------------------------
+linux	Run data-independent tests	2026-12-14T11:06:42.1280799Z Ran 38 tests in 43.711s
+linux	Run data-independent tests	2026-12-14T11:06:42.1281156Z 
+linux	Run data-independent tests	2026-12-14T11:06:42.1281393Z OK
+linux	Run data-independent tests	2026-12-14T11:06:42.1318627Z historical_tests_not_selected=7
+linux	Post Run actions/setup-python@v5	﻿2026-12-14T11:06:42.1656904Z Post job cleanup.
+linux	Post Run actions/setup-python@v5	2026-12-14T11:06:42.2684442Z (node:2468) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+linux	Post Run actions/setup-python@v5	2026-12-14T11:06:42.2685782Z (Use `node --trace-deprecation ...` to show where the warning was created)
+linux	Post Run actions/checkout@v4	﻿2026-12-14T11:06:42.2933930Z Post job cleanup.
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.3820722Z [command]/usr/bin/git version
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.3879031Z git version 2.56.1
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.3947142Z Temporarily overriding HOME='/home/runner/work/_temp/6beceee0-0345-4d30-b03b-197e5a52a7cc' before making global git config changes
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.3948221Z Adding repository directory to the temporary git global config as a safe directory
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.3949010Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ppmd-c99/ppmd-c99
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.4051372Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.4073482Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.4451496Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.4496202Z http.https://github.com/.extraheader
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.4506673Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.4554081Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.5190942Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+linux	Post Run actions/checkout@v4	2026-12-14T11:06:42.5283097Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+linux	Complete job	﻿2026-12-14T11:06:42.5768893Z Cleaning up orphan processes
+linux	Complete job	2026-12-14T11:06:42.6116210Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
