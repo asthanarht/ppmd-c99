@@ -1,0 +1,26 @@
+{
+  "batch": 22,
+  "codec": "ctx2-c99",
+  "direction": "decode",
+  "file": "petclinic-pom.xml",
+  "input_bytes": 15170,
+  "mb_per_second": 6.058944631789436,
+  "median_seconds": 0.002503736363657729,
+  "memory_after": {
+    "peak_working_set_bytes": 27308032,
+    "private_bytes": 16510976,
+    "working_set_bytes": 26943488
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25174016,
+    "private_bytes": 14757888,
+    "working_set_bytes": 25174016
+  },
+  "samples_seconds": [
+    0.002761095454678236,
+    0.0020746136363992596,
+    0.002917981818344825,
+    0.002503736363657729,
+    0.002111299999920778
+  ]
+}

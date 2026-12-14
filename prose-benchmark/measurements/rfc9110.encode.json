@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "encode",
+  "id": "rfc9110",
+  "mb_s": 4.022365570322097,
+  "median_seconds": 0.0325857999996515,
+  "memory_after": {
+    "peak_working_set_bytes": 38621184,
+    "private_bytes": 18432000,
+    "working_set_bytes": 30363648
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29323264,
+    "private_bytes": 17412096,
+    "working_set_bytes": 29323264
+  },
+  "samples_seconds": [
+    0.052293300002929755,
+    0.031822199998714495,
+    0.0325857999996515,
+    0.03682760000083363,
+    0.027426699998613913
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "iteration": 1,
+  "encode": {
+    "command": [
+      "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+      "encode",
+      "--threads",
+      "12",
+      "$WORKSPACE\\framed-benchmark\\corpus\\multilingual-complete.txt",
+      "$WORKSPACE\\framed-benchmark\\tmp\\multilingual-complete.txt.ctx1f-t12.1.encoded"
+    ],
+    "wall_seconds": 2.9062376000001677,
+    "peak_working_set_bytes": 148144128,
+    "stdout": "",
+    "stderr": "ctx1f: encode original=56077044 frames=428 workers=12\r\n"
+  },
+  "decode": {
+    "command": [
+      "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+      "decode",
+      "--threads",
+      "12",
+      "$WORKSPACE\\framed-benchmark\\archives\\multilingual-complete.txt.ctx1f-t12.bin",
+      "$WORKSPACE\\framed-benchmark\\tmp\\multilingual-complete.txt.ctx1f-t12.1.decoded"
+    ],
+    "wall_seconds": 3.772648300000583,
+    "peak_working_set_bytes": 151670784,
+    "stdout": "",
+    "stderr": "ctx1f: decode original=56077044 frames=428 workers=12\r\n"
+  },
+  "archive_bytes": 16899379,
+  "archive_sha256": "4d7335865a83e2609103760f7b1fe114f8449244dfafb16614b436e7194fff20",
+  "restored_sha256": "4d5d4124660191520581a86122061f2a8b78b4f2552e2ad308e1bf29aef30436",
+  "utc": "2026-12-14T07:32:00.958888+00:00"
+}

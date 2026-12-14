@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "encode",
+  "id": "pg2701",
+  "mb_s": 3.2607246272936563,
+  "median_seconds": 0.04019720000360394,
+  "memory_after": {
+    "peak_working_set_bytes": 39002112,
+    "private_bytes": 17702912,
+    "working_set_bytes": 29634560
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29048832,
+    "private_bytes": 17137664,
+    "working_set_bytes": 29048832
+  },
+  "samples_seconds": [
+    0.04453379999904428,
+    0.04048970000440022,
+    0.038556199993763585,
+    0.039745800000673626,
+    0.04019720000360394
+  ]
+}

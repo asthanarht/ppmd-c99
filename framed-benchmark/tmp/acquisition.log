@@ -1,0 +1,27 @@
+PG84 Frankenstein; or, The modern Prometheus 428903 bytes
+PG1661 The Adventures of Sherlock Holmes 587736 bytes
+PG2701 Moby Dick; Or, The Whale 1256503 bytes
+PG345 Dracula 870589 bytes
+PG174 The Picture of Dorian Gray 445996 bytes
+PG98 A Tale of Two Cities 787413 bytes
+PG768 Wuthering Heights 674069 bytes
+PG76 Adventures of Huckleberry Finn 602635 bytes
+PG145 Middlemarch 1845984 bytes
+PG1228 On the Origin of Species By Means of Natural Selection 950692 bytes
+PG14474 The Chemical History of a Candle 226974 bytes
+PG2529 The Analysis of Mind 529480 bytes
+PG2000 Don Quijote 2205975 bytes
+PG4650 Candide, ou l'optimisme 214341 bytes
+PG55752 Dom Casmurro 398185 bytes
+PG2407 Die Leiden des jungen Werther � Band 1 112732 bytes
+PG7205 Also sprach Zarathustra: Ein Buch f�r Alle und Keinen 545380 bytes
+PG52484 Le avventure di Pinocchio: Storia di un burattino 268873 bytes
+Traceback (most recent call last):
+  File "$WORKSPACE\prepare_framed_corpus.py", line 142, in <module>
+    main()
+  File "$WORKSPACE\prepare_framed_corpus.py", line 116, in main
+    print(f"PG{pg} {member['title']} {len(text)} bytes", flush=True)
+  File "$HOME\AppData\Local\Programs\Python\Python312-arm64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 8-10: character maps to <undefined>

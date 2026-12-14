@@ -1,0 +1,44 @@
+test_cli_measures_disk (test_context_codecs.ContextTests.test_cli_measures_disk) ... ok
+test_deterministic_context_not_aged_early (test_context_codecs.ContextTests.test_deterministic_context_not_aged_early) ... ok
+test_identical_model_capacity (test_context_codecs.ContextTests.test_identical_model_capacity) ... ok
+test_malformed_and_wrong_version (test_context_codecs.ContextTests.test_malformed_and_wrong_version) ... ok
+test_paired_timing_harness (test_context_codecs.ContextTests.test_paired_timing_harness) ... ok
+test_reset_synchronization (test_context_codecs.ContextTests.test_reset_synchronization) ... ok
+test_roundtrip_full_archive (test_context_codecs.ContextTests.test_roundtrip_full_archive) ... ok
+test_bad_headers_and_truncation (test_grammar_context.GrammarArchiveTests.test_bad_headers_and_truncation) ... ok
+test_checksum_guard_and_forward_reference (test_grammar_context.GrammarArchiveTests.test_checksum_guard_and_forward_reference) ... ok
+test_cli_writes_and_refuses_overwrite (test_grammar_context.GrammarArchiveTests.test_cli_writes_and_refuses_overwrite) ... ok
+test_context_reset_and_rescale (test_grammar_context.GrammarArchiveTests.test_context_reset_and_rescale) ... ok
+test_deterministic_serialization (test_grammar_context.GrammarArchiveTests.test_deterministic_serialization) ... ok
+test_roundtrip_and_accounting (test_grammar_context.GrammarArchiveTests.test_roundtrip_and_accounting) ... ok
+test_actual_capacity_reset (test_native_context.NativeTests.test_actual_capacity_reset) ... ok
+test_cli_writes_real_archive (test_native_context.NativeTests.test_cli_writes_real_archive) ... ok
+test_edges_and_cross_decode (test_native_context.NativeTests.test_edges_and_cross_decode) ... ok
+test_independent_concurrent_calls (test_native_context.NativeTests.test_independent_concurrent_calls) ... ok
+test_malformed_and_bounds (test_native_context.NativeTests.test_malformed_and_bounds) ... ok
+test_seeded_mutation_stress (test_native_context.NativeTests.test_seeded_mutation_stress) ... ok
+test_exact_distribution_matches_independent_enumeration (test_prose_study.ProtocolTests.test_exact_distribution_matches_independent_enumeration) ... ok
+test_utf8_window_preserves_original_bytes (test_prose_study.ProtocolTests.test_utf8_window_preserves_original_bytes) ... ok
+test_actual_capacity_reset (test_prose_study.NativeV1Tests.test_actual_capacity_reset) ... ok
+test_cli_writes_real_archive (test_prose_study.NativeV1Tests.test_cli_writes_real_archive) ... ok
+test_edges_and_cross_decode (test_prose_study.NativeV1Tests.test_edges_and_cross_decode) ... ok
+test_independent_concurrent_calls (test_prose_study.NativeV1Tests.test_independent_concurrent_calls) ... ok
+test_malformed_and_bounds (test_prose_study.NativeV1Tests.test_malformed_and_bounds) ... ok
+test_seeded_mutation_stress (test_prose_study.NativeV1Tests.test_seeded_mutation_stress) ... ok
+test_boundaries_and_thread_identity (test_framed.FramedTests.test_boundaries_and_thread_identity) ... ok
+test_defaults_and_aliases (test_framed.FramedTests.test_defaults_and_aliases) ... ok
+test_frozen_core_unchanged (test_framed.FramedTests.test_frozen_core_unchanged) ... ok
+test_no_overwrite_and_invalid_options (test_framed.FramedTests.test_no_overwrite_and_invalid_options) ... ok
+test_python_block_identity_and_utf8_splits (test_framed.FramedTests.test_python_block_identity_and_utf8_splits) ... ok
+test_truncation_checksums_and_framing (test_framed.FramedTests.test_truncation_checksums_and_framing) ... ok
+test_random_stream_buffer_and_reset_boundaries (test_scaling.ScalingTests.test_random_stream_buffer_and_reset_boundaries) ... ok
+test_stream_corruption_and_no_overwrite (test_scaling.ScalingTests.test_stream_corruption_and_no_overwrite) ... ok
+test_native_samples_and_python_identity (test_distribution.DistributionTests.test_native_samples_and_python_identity) ... ok
+test_parallel_and_continuous_synthetic_boundaries (test_distribution.DistributionTests.test_parallel_and_continuous_synthetic_boundaries) ... ok
+test_published_snapshot_hashes (test_distribution.DistributionTests.test_published_snapshot_hashes) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 146.314s
+
+OK
+historical_tests_not_selected=7

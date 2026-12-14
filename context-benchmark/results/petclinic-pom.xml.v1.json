@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\petclinic-pom.xml.v1.bin",
+  "archive_bytes": 3068,
+  "archive_sha256": "99975c438d80af9a65de0d503bd042e43f60f8d57893c561c83a8e363040e305",
+  "baselines": {
+    "brotli-q11": 2410,
+    "xz-9": 2764,
+    "zstd-19": 2703
+  },
+  "bytes": 15170,
+  "decode_ms_median": 180.276,
+  "decode_ms_samples": [
+    180.27599999913946,
+    196.50249999540392,
+    149.98219999688445
+  ],
+  "encode_ms": 210.579,
+  "family": "markup",
+  "file": "petclinic-pom.xml",
+  "role": "held-out",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "42f37b3bd06f0c9bcce21aae6b6e573532a183367749745c3771fe581c81b87f",
+  "source": "https://api.github.com/repos/spring-projects/spring-petclinic/git/blobs/0e4628fe12dd286c79f3d0840e95de05208166c0",
+  "source_sha256": "42f37b3bd06f0c9bcce21aae6b6e573532a183367749745c3771fe581c81b87f",
+  "version": "v1"
+}

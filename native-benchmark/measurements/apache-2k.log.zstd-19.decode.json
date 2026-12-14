@@ -1,0 +1,26 @@
+{
+  "batch": 207,
+  "codec": "zstd-19",
+  "direction": "decode",
+  "file": "apache-2k.log",
+  "input_bytes": 171239,
+  "mb_per_second": 1539.898994817229,
+  "median_seconds": 0.00011120144930046168,
+  "memory_after": {
+    "peak_working_set_bytes": 26095616,
+    "private_bytes": 15491072,
+    "working_set_bytes": 26091520
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25329664,
+    "private_bytes": 14807040,
+    "working_set_bytes": 25329664
+  },
+  "samples_seconds": [
+    0.00013990241543227887,
+    0.00011120144930046168,
+    0.00011149275361685136,
+    9.38309178643203e-05,
+    0.00010592125603369018
+  ]
+}

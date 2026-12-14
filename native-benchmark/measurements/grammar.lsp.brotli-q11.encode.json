@@ -1,0 +1,26 @@
+{
+  "batch": 8,
+  "codec": "brotli-q11",
+  "direction": "encode",
+  "file": "grammar.lsp",
+  "input_bytes": 3721,
+  "mb_per_second": 0.48010115538841575,
+  "median_seconds": 0.007750450000457931,
+  "memory_after": {
+    "peak_working_set_bytes": 26656768,
+    "private_bytes": 15667200,
+    "working_set_bytes": 26656768
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25280512,
+    "private_bytes": 14745600,
+    "working_set_bytes": 25280512
+  },
+  "samples_seconds": [
+    0.006393437500264554,
+    0.007601400000567082,
+    0.00847931249973044,
+    0.007750450000457931,
+    0.007967362499584851
+  ]
+}

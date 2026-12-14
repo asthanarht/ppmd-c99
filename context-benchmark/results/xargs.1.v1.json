@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\xargs.1.v1.bin",
+  "archive_bytes": 1694,
+  "archive_sha256": "a664974e10141038f20434633ad9b04444310576c3551e0f9d2095f9545e2178",
+  "baselines": {
+    "brotli-q11": 1464,
+    "xz-9": 1812,
+    "zstd-19": 1728
+  },
+  "bytes": 4227,
+  "decode_ms_median": 95.48,
+  "decode_ms_samples": [
+    97.62860000046203,
+    87.39860000059707,
+    95.4797000013059
+  ],
+  "encode_ms": 77.096,
+  "family": "markup",
+  "file": "xargs.1",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "c58aeb5d2d1e12751d47e7412b45784405fc30a5671b03d480fa05776e183619",
+  "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz",
+  "source_sha256": "c58aeb5d2d1e12751d47e7412b45784405fc30a5671b03d480fa05776e183619",
+  "version": "v1"
+}

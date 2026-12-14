@@ -1,0 +1,81 @@
+{
+  "study": "Frozen v1-context specialized-prose validation",
+  "version": 1,
+  "planned_documents": 22,
+  "target_sample_bytes": 131072,
+  "minimum_body_bytes": 16384,
+  "selection": "One deterministic central byte window per work; never tune on these works or replace a losing work.",
+  "preprocessing": {
+    "gutenberg": "Remove only the standard START/END Project Gutenberg wrapper lines and outside bytes. Require both markers. Preserve all remaining bytes, line endings, punctuation, and normalization.",
+    "rfc": "Use the entire official plaintext RFC as the body; retain headings, tables, syntax, form feeds, and any code examples. These are technical-document boundary cases, not artificially purified prose.",
+    "window": "start=max(0,(body_bytes-131072)//2); advance start past UTF-8 continuation bytes; end=min(start+131072,body_bytes); retreat end past incomplete UTF-8 code points. Require strict UTF-8 before and after slicing.",
+    "failure": "Use only the declared same-work URL alternatives, at most three attempts per URL. No work substitutions. Record all acquisition failures. Confirmatory analysis requires all 22 documents; otherwise report incomplete/descriptive results."
+  },
+  "frozen_model": {
+    "python_file": "context_v1.py",
+    "sha256": "3c08d6630fae3c27e1d1f61aec48c1f4e28329bf0a29a4f4a1d9d2609a58b9ca",
+    "magic": "CTX1",
+    "order": 4,
+    "alphabet": 256,
+    "rescale": 32768,
+    "max_contexts": 262144,
+    "max_input": 1048576,
+    "grammar": false,
+    "raw_fallback": false,
+    "no_parameters_or_format_changes": true
+  },
+  "baselines": {
+    "brotli": "brotli -q 11 on a regular input file; retain full frame",
+    "zstd": "zstd -19 on a regular input file, default checksum enabled; retain full frame",
+    "xz": "xz -9 --threads=1, XZ container and CRC64; Python liblzma preset=9 is allowed only after verifying exact CLI frame equality"
+  },
+  "statistics": {
+    "unit": "one work, not chunks or bytes; no pseudoreplication",
+    "difference": "complete_baseline_archive_bytes minus complete_CTX1_archive_bytes; positive favors CTX1",
+    "primary": "Three exact two-sided Wilcoxon signed-rank tests, one per comparator, with Holm familywise correction at alpha 0.05.",
+    "zeros": "Wilcox convention: omit exact-zero differences from ranking; report their count.",
+    "ties": "Rank absolute nonzero byte differences using average ranks. Multiply ranks by two to make integer weights. Compute the exact conditional sign-permutation distribution by subset-sum dynamic programming over all 2^n sign assignments, including tied ranks. Report exact rational and decimal p-values.",
+    "two_sided": "min(1,2*min(P(Wplus<=observed),P(Wplus>=observed))) with inclusive tails.",
+    "superiority_claim": "Require positive summed byte savings, Wplus>Wminus, and Holm-adjusted two-sided p<0.05 against all three comparators. Do not equate significance with universal file-level wins.",
+    "effects": "Report each complete archive size, win/tie/loss counts, summed bytes saved, savings as a percentage of comparator bytes, median paired relative savings, and aggregate BPC.",
+    "secondary": "Report exact two-sided paired sign tests as an assumption-sensitivity check. Language/genre subgroup results are descriptive only, with no post-hoc exclusion.",
+    "assumptions": "Signed-rank sign randomization assumes independent work-level differences symmetric under the zero-effect null. This purposive convenience corpus is not a random sample of all prose, and RFC conventions/related languages may induce dependence."
+  },
+  "performance": {
+    "native": "Standalone C99 CTX1 DLL and binary; frozen Python must encode exactly identical archives and cross-decode every study sample.",
+    "timing": "Same-architecture in-process native calls, one warmup, five batches targeting 60 ms each and at most 1000 operations per batch. Randomize file/codec/direction jobs with seed 42173; run jobs sequentially.",
+    "included": "codec/model allocation, checksum, ctypes and output copy",
+    "excluded": "process startup, imports, file I/O, post-timing equality checks",
+    "ram": "Fresh process per file/codec/direction; Windows peak working set. Report total process peak including Python host and separate encode/decode peaks; not codec-only RAM.",
+    "units": "MB=1000000 uncompressed bytes; BPC=8*archive_bytes/input_bytes, not Unicode code points.",
+    "model_tuning": "None. Port engineering may use old development files only. Native implementation and harness hashes must be frozen before held-out archive measurements."
+  },
+  "documents": [
+    {"id":"pg84","pg":84,"title":"Frankenstein","author":"Mary Shelley","era":"1818","language":"en","group":"fiction"},
+    {"id":"pg1661","pg":1661,"title":"The Adventures of Sherlock Holmes","author":"Arthur Conan Doyle","era":"1892","language":"en","group":"fiction"},
+    {"id":"pg2701","pg":2701,"title":"Moby Dick","author":"Herman Melville","era":"1851","language":"en","group":"fiction"},
+    {"id":"pg345","pg":345,"title":"Dracula","author":"Bram Stoker","era":"1897","language":"en","group":"fiction"},
+    {"id":"pg174","pg":174,"title":"The Picture of Dorian Gray","author":"Oscar Wilde","era":"1890","language":"en","group":"fiction"},
+    {"id":"pg98","pg":98,"title":"A Tale of Two Cities","author":"Charles Dickens","era":"1859","language":"en","group":"fiction"},
+    {"id":"pg768","pg":768,"title":"Wuthering Heights","author":"Emily Bronte","era":"1847","language":"en","group":"fiction"},
+    {"id":"pg76","pg":76,"title":"Adventures of Huckleberry Finn","author":"Mark Twain","era":"1884","language":"en","group":"fiction"},
+    {"id":"pg145","pg":145,"title":"Middlemarch","author":"George Eliot","era":"1871-1872","language":"en","group":"fiction"},
+    {"id":"pg1228","pg":1228,"title":"On the Origin of Species","author":"Charles Darwin","era":"1859","language":"en","group":"science-philosophy"},
+    {"id":"pg14474","pg":14474,"title":"The Chemical History of a Candle","author":"Michael Faraday","era":"1861","language":"en","group":"science-philosophy"},
+    {"id":"pg2529","pg":2529,"title":"The Analysis of Mind","author":"Bertrand Russell","era":"1921","language":"en","group":"science-philosophy"},
+    {"id":"pg2000","pg":2000,"title":"Don Quijote","author":"Miguel de Cervantes","era":"1605-1615","language":"es","group":"fiction"},
+    {"id":"pg4650","pg":4650,"title":"Candide","author":"Voltaire","era":"1759","language":"fr","group":"fiction"},
+    {"id":"pg55752","pg":55752,"title":"Dom Casmurro","author":"Machado de Assis","era":"1899","language":"pt","group":"fiction"},
+    {"id":"pg2407","pg":2407,"title":"Die Leiden des jungen Werther, Band 1","author":"Johann Wolfgang von Goethe","era":"1774","language":"de","group":"fiction"},
+    {"id":"pg7205","pg":7205,"title":"Also sprach Zarathustra","author":"Friedrich Nietzsche","era":"1883-1885","language":"de","group":"science-philosophy"},
+    {"id":"pg52484","pg":52484,"title":"Le avventure di Pinocchio","author":"Carlo Collodi","era":"1883","language":"it","group":"fiction"},
+    {"id":"pg23962","pg":23962,"title":"Journey to the West (original Chinese)","author":"Wu Cheng'en","era":"16th century","language":"zh","group":"fiction"},
+    {"id":"pg30774","pg":30774,"title":"Moscovia in foreign accounts, 16th-17th centuries (Russian)","author":"Pavel Natanovich Apostol","era":"early 20th-century author/editor","language":"ru","group":"historical-prose"},
+    {"id":"rfc9110","rfc":9110,"title":"HTTP Semantics","author":"Roy Fielding; Mark Nottingham; Julian Reschke","era":"2022","language":"en","group":"technical-document"},
+    {"id":"rfc8446","rfc":8446,"title":"The Transport Layer Security Protocol Version 1.3","author":"Eric Rescorla","era":"2018","language":"en","group":"technical-document"}
+  ],
+  "source_url_rules": {
+    "gutenberg": ["https://www.gutenberg.org/ebooks/{pg}.txt.utf-8","https://www.gutenberg.org/cache/epub/{pg}/pg{pg}.txt"],
+    "rfc": ["https://www.rfc-editor.org/rfc/rfc{rfc}.txt","https://www.ietf.org/rfc/rfc{rfc}.txt"]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "batch": 200,
+  "codec": "brotli-q11",
+  "direction": "decode",
+  "file": "apache-2k.log",
+  "input_bytes": 171239,
+  "mb_per_second": 853.8000908166312,
+  "median_seconds": 0.00020056099998328136,
+  "memory_after": {
+    "peak_working_set_bytes": 26185728,
+    "private_bytes": 15585280,
+    "working_set_bytes": 26185728
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25399296,
+    "private_bytes": 14868480,
+    "working_set_bytes": 25399296
+  },
+  "samples_seconds": [
+    0.0001863785000023199,
+    0.00017743749998771818,
+    0.00020056099998328136,
+    0.00024054450001131044,
+    0.0002671345000271685
+  ]
+}

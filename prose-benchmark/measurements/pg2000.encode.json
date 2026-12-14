@@ -1,0 +1,24 @@
+{
+  "batch": 2,
+  "direction": "encode",
+  "id": "pg2000",
+  "mb_s": 3.340286316810652,
+  "median_seconds": 0.03923974999997881,
+  "memory_after": {
+    "peak_working_set_bytes": 38785024,
+    "private_bytes": 17731584,
+    "working_set_bytes": 29655040
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 28987392,
+    "private_bytes": 17084416,
+    "working_set_bytes": 28987392
+  },
+  "samples_seconds": [
+    0.03262499999982538,
+    0.04289950000020326,
+    0.03923974999997881,
+    0.03816509999887785,
+    0.03934970000045723
+  ]
+}

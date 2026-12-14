@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "ctx2-c99",
+  "direction": "decode",
+  "file": "hdfs-2k.log",
+  "input_bytes": 287848,
+  "mb_per_second": 4.339484685625817,
+  "median_seconds": 0.06633229999715695,
+  "memory_after": {
+    "peak_working_set_bytes": 34664448,
+    "private_bytes": 16367616,
+    "working_set_bytes": 26865664
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25427968,
+    "private_bytes": 14942208,
+    "working_set_bytes": 25427968
+  },
+  "samples_seconds": [
+    0.06695760000002338,
+    0.06633229999715695,
+    0.06253669999568956,
+    0.08656180000252789,
+    0.06399539999983972
+  ]
+}

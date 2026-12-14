@@ -1,0 +1,26 @@
+{
+  "batch": 473,
+  "codec": "brotli-q11",
+  "direction": "decode",
+  "file": "python-html-parser.py",
+  "input_bytes": 17054,
+  "mb_per_second": 244.8591532518993,
+  "median_seconds": 6.964820295059857e-05,
+  "memory_after": {
+    "peak_working_set_bytes": 26402816,
+    "private_bytes": 15732736,
+    "working_set_bytes": 26402816
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25309184,
+    "private_bytes": 14774272,
+    "working_set_bytes": 25309184
+  },
+  "samples_seconds": [
+    7.139429176594455e-05,
+    6.63329809777346e-05,
+    7.186469343962467e-05,
+    6.964820295059857e-05,
+    5.6560253696151896e-05
+  ]
+}

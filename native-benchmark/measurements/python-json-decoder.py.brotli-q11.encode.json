@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "brotli-q11",
+  "direction": "encode",
+  "file": "python-json-decoder.py",
+  "input_bytes": 12525,
+  "mb_per_second": 0.5537208716029869,
+  "median_seconds": 0.02261970000108704,
+  "memory_after": {
+    "peak_working_set_bytes": 27242496,
+    "private_bytes": 16609280,
+    "working_set_bytes": 27242496
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25493504,
+    "private_bytes": 14958592,
+    "working_set_bytes": 25493504
+  },
+  "samples_seconds": [
+    0.021123299993632827,
+    0.02261970000108704,
+    0.021141800003533717,
+    0.023557299995445646,
+    0.023968599998624995
+  ]
+}

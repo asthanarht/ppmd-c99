@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "zstd-19",
+  "direction": "encode",
+  "file": "hdfs-2k.log",
+  "input_bytes": 287848,
+  "mb_per_second": 1.932887997122697,
+  "median_seconds": 0.1489212000014959,
+  "memory_after": {
+    "peak_working_set_bytes": 35237888,
+    "private_bytes": 13291520,
+    "working_set_bytes": 23937024
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25563136,
+    "private_bytes": 15040512,
+    "working_set_bytes": 25563136
+  },
+  "samples_seconds": [
+    0.1489212000014959,
+    0.17589610000140965,
+    0.15474299999914365,
+    0.1446563999998034,
+    0.14873800000350457
+  ]
+}

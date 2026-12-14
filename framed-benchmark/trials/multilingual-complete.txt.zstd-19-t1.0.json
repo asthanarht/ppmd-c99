@@ -1,0 +1,35 @@
+{
+  "iteration": 0,
+  "encode": {
+    "command": [
+      "$WORKSPACE\\framed-benchmark\\bin\\zstd-native.exe",
+      "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\libzstd.dll",
+      "encode",
+      "1",
+      "$WORKSPACE\\framed-benchmark\\corpus\\multilingual-complete.txt",
+      "$WORKSPACE\\framed-benchmark\\tmp\\multilingual-complete.txt.zstd-19-t1.0.encoded"
+    ],
+    "wall_seconds": 57.08459739999671,
+    "peak_working_set_bytes": 163450880,
+    "stdout": "",
+    "stderr": "zstd 1.5.7: encode workers=1\r\n"
+  },
+  "decode": {
+    "command": [
+      "$WORKSPACE\\framed-benchmark\\bin\\zstd-native.exe",
+      "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\libzstd.dll",
+      "decode",
+      "1",
+      "$WORKSPACE\\framed-benchmark\\archives\\multilingual-complete.txt.zstd-19-t1.zst",
+      "$WORKSPACE\\framed-benchmark\\tmp\\multilingual-complete.txt.zstd-19-t1.0.decoded"
+    ],
+    "wall_seconds": 0.2649085000011837,
+    "peak_working_set_bytes": 78438400,
+    "stdout": "",
+    "stderr": "zstd 1.5.7: decode workers=1\r\n"
+  },
+  "archive_bytes": 15470843,
+  "archive_sha256": "93422cf8c5b5f6d612e8762962289894779a93db938745392db79aa826f99305",
+  "restored_sha256": "4d5d4124660191520581a86122061f2a8b78b4f2552e2ad308e1bf29aef30436",
+  "utc": "2026-12-14T07:29:48.281895+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "encode",
+  "id": "pg768",
+  "mb_s": 2.9341631033633493,
+  "median_seconds": 0.04467100000329083,
+  "memory_after": {
+    "peak_working_set_bytes": 38490112,
+    "private_bytes": 17420288,
+    "working_set_bytes": 29347840
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29093888,
+    "private_bytes": 17186816,
+    "working_set_bytes": 29093888
+  },
+  "samples_seconds": [
+    0.045605799998156726,
+    0.04595159999735188,
+    0.04467100000329083,
+    0.041572300004190765,
+    0.0395245999970939
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "comparator": "brotli",
+    "enumerated_sign_patterns": 4194304,
+    "exact_p": "5/2097152",
+    "matches_dynamic_program": true
+  },
+  {
+    "comparator": "zstd",
+    "enumerated_sign_patterns": 4194304,
+    "exact_p": "1/2097152",
+    "matches_dynamic_program": true
+  },
+  {
+    "comparator": "xz",
+    "enumerated_sign_patterns": 4194304,
+    "exact_p": "1/2097152",
+    "matches_dynamic_program": true
+  }
+]

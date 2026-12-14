@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\python-json-decoder.py.v1.bin",
+  "archive_bytes": 3630,
+  "archive_sha256": "11b71211ccf6319b18306ae8fe3135ce5b1a375b94d335ede4678bdc3dd11b97",
+  "baselines": {
+    "brotli-q11": 3098,
+    "xz-9": 3536,
+    "zstd-19": 3470
+  },
+  "bytes": 12525,
+  "decode_ms_median": 226.34,
+  "decode_ms_samples": [
+    226.3399000003119,
+    241.91860000428278,
+    201.4889000056428
+  ],
+  "encode_ms": 200.33,
+  "family": "source",
+  "file": "python-json-decoder.py",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "382cd02af6f7efede5a6d4abbcda1015e5c7a75794b0016022878f9cf32a24f6",
+  "source": "https://api.github.com/repos/python/cpython/git/blobs/5e5effeac02551c7732b88c55a870216c526dc52",
+  "source_sha256": "382cd02af6f7efede5a6d4abbcda1015e5c7a75794b0016022878f9cf32a24f6",
+  "version": "v1"
+}

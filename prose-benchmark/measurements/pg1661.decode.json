@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "decode",
+  "id": "pg1661",
+  "mb_s": 3.8942301978395317,
+  "median_seconds": 0.03365800000028685,
+  "memory_after": {
+    "peak_working_set_bytes": 37646336,
+    "private_bytes": 20029440,
+    "working_set_bytes": 31952896
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29274112,
+    "private_bytes": 17358848,
+    "working_set_bytes": 29274112
+  },
+  "samples_seconds": [
+    0.03365800000028685,
+    0.039603199998964556,
+    0.033252199995331466,
+    0.033298299997113645,
+    0.03844720000051893
+  ]
+}

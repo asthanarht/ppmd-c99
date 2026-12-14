@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 46077,
+      "sha256": "eec488e86d39e15e7f295fd3210871670c110949bc9432068dd4479963ced54d"
+    },
+    "v1": {
+      "bytes": 41662,
+      "sha256": "9c1673a61e217a781cd83efde4c3e2990431f7134ac3d6631b95c5aeb84eac94"
+    },
+    "xz": {
+      "bytes": 48548,
+      "sha256": "d7b95b7f0998b91381fb9326055d2432072b70af5cb7c88388b42359c6ad0d09"
+    },
+    "zstd": {
+      "bytes": 48989,
+      "sha256": "65d317bd70073e432e65d277b6d74248025fa8bc8619e52c39b75a0df89fab38"
+    }
+  },
+  "author": "Emily Bronte",
+  "body_bytes": 674069,
+  "body_end": 674915,
+  "body_start": 846,
+  "bytes": 131072,
+  "era": "1847",
+  "file": "pg768.txt",
+  "group": "fiction",
+  "id": "pg768",
+  "language": "en",
+  "pg": 768,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 402570,
+  "sample_start_in_body": 271498,
+  "sha256": "20ed4d6ee67f046a98afd5b515d2b31517ea55f3263aaa3c016a4b7bc91fb29a",
+  "source_sha256": "e533fe750589f0421d5d744576315f5c2b9b0d69e981179ea0551bbf134c5e02",
+  "source_url": "https://www.gutenberg.org/ebooks/768.txt.utf-8",
+  "title": "Wuthering Heights"
+}

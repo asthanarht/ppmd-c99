@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 43750,
+      "sha256": "856582eb46b486eeb7ef97bec5dc5c86c37f41b2b9f5bfa8127a5695f9035894"
+    },
+    "v1": {
+      "bytes": 39981,
+      "sha256": "d822939c631634aa2318ceed5dcab4f8a61cadd9b90a19cef4aeac487c8a0b5d"
+    },
+    "xz": {
+      "bytes": 45440,
+      "sha256": "0de66a39e20472c7660f33eec6cac0fe2b46e0a23f922bd5c78c292bacc35dc4"
+    },
+    "zstd": {
+      "bytes": 46000,
+      "sha256": "202ebdec788c8cd3ce3af51c3d4afaffce40df478f6235162c68aaaae5a37878"
+    }
+  },
+  "author": "Mark Twain",
+  "body_bytes": 602635,
+  "body_end": 603543,
+  "body_start": 908,
+  "bytes": 131072,
+  "era": "1884",
+  "file": "pg76.txt",
+  "group": "fiction",
+  "id": "pg76",
+  "language": "en",
+  "pg": 76,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 366853,
+  "sample_start_in_body": 235781,
+  "sha256": "6290280cf731c783bacbc33493cfcce87e07319ebd9eb0ec30a64c62873a7a34",
+  "source_sha256": "d617a37aa7ae1e1a93dcde2634db2bccb86824e31e29a55230bdbf77d6872d59",
+  "source_url": "https://www.gutenberg.org/ebooks/76.txt.utf-8",
+  "title": "Adventures of Huckleberry Finn"
+}

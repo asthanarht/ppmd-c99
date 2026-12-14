@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "encode",
+  "id": "pg7205",
+  "mb_s": 3.1036548545493434,
+  "median_seconds": 0.04223150000325404,
+  "memory_after": {
+    "peak_working_set_bytes": 38694912,
+    "private_bytes": 17481728,
+    "working_set_bytes": 29413376
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29224960,
+    "private_bytes": 17313792,
+    "working_set_bytes": 29224960
+  },
+  "samples_seconds": [
+    0.04223150000325404,
+    0.04295609999826411,
+    0.038124500002595596,
+    0.03886729999794625,
+    0.045845200002077036
+  ]
+}

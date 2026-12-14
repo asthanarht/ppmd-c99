@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "ctx2-c99",
+  "direction": "encode",
+  "file": "plrabn12.txt",
+  "input_bytes": 481861,
+  "mb_per_second": 3.4788494248367887,
+  "median_seconds": 0.13851160000194795,
+  "memory_after": {
+    "peak_working_set_bytes": 40972288,
+    "private_bytes": 17297408,
+    "working_set_bytes": 27660288
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25837568,
+    "private_bytes": 15351808,
+    "working_set_bytes": 25837568
+  },
+  "samples_seconds": [
+    0.14785369999299292,
+    0.13448980000248412,
+    0.13851160000194795,
+    0.13755160000437172,
+    0.1529043000045931
+  ]
+}

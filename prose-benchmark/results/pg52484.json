@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 42284,
+      "sha256": "e729a2c85c88f9ef03417e25eb94d4a800435890b3bf7e424169305b33f1d8ce"
+    },
+    "v1": {
+      "bytes": 38491,
+      "sha256": "abe71c8f245227bec8a0a6d4f691431136c71d39fb74ce1e337bff2499fdc8cc"
+    },
+    "xz": {
+      "bytes": 42908,
+      "sha256": "71dffe10a2ec79183607588b68cdfb056f9f9f1b27286b11c0879ffb93be02fc"
+    },
+    "zstd": {
+      "bytes": 43411,
+      "sha256": "b9ee7d4f24a2c17b98f592e4425e516343d39ba00a87a69701c0eda238771f08"
+    }
+  },
+  "author": "Carlo Collodi",
+  "body_bytes": 268873,
+  "body_end": 269961,
+  "body_start": 1088,
+  "bytes": 131072,
+  "era": "1883",
+  "file": "pg52484.txt",
+  "group": "fiction",
+  "id": "pg52484",
+  "language": "it",
+  "pg": 52484,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 199972,
+  "sample_start_in_body": 68900,
+  "sha256": "4efb9dcd4bfe6190babb2f359e243ae9455ab61ac8cf53662f0f5968f98a69a3",
+  "source_sha256": "b51a398da257709bfd2c0007e42980935751276cdca4178d738fa4c92f799ae6",
+  "source_url": "https://www.gutenberg.org/ebooks/52484.txt.utf-8",
+  "title": "Le avventure di Pinocchio"
+}

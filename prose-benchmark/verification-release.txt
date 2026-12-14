@@ -1,0 +1,15 @@
+test_actual_capacity_reset (test_prose_study.NativeV1Tests.test_actual_capacity_reset) ... ok
+test_cli_writes_real_archive (test_prose_study.NativeV1Tests.test_cli_writes_real_archive) ... ok
+test_edges_and_cross_decode (test_prose_study.NativeV1Tests.test_edges_and_cross_decode) ... ok
+test_exact_frozen_corpus (test_prose_study.NativeV1Tests.test_exact_frozen_corpus) ... ok
+test_independent_concurrent_calls (test_prose_study.NativeV1Tests.test_independent_concurrent_calls) ... ok
+test_malformed_and_bounds (test_prose_study.NativeV1Tests.test_malformed_and_bounds) ... ok
+test_seeded_mutation_stress (test_prose_study.NativeV1Tests.test_seeded_mutation_stress) ... ok
+test_standalone_binary_and_no_overwrite (test_prose_study.NativeV1Tests.test_standalone_binary_and_no_overwrite) ... ok
+test_exact_distribution_matches_independent_enumeration (test_prose_study.ProtocolTests.test_exact_distribution_matches_independent_enumeration) ... ok
+test_utf8_window_preserves_original_bytes (test_prose_study.ProtocolTests.test_utf8_window_preserves_original_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 35.025s
+
+OK

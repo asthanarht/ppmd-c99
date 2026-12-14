@@ -1,0 +1,31 @@
+{
+  "batch_target_seconds": 0.06,
+  "brotli_version_integer": 16785409,
+  "excluded": "interpreter startup, imports, file I/O, post-timing equality checks",
+  "included": "allocation, codec setup, CRC/checksum if in format, ctypes and result copy",
+  "job_shuffle_seed": 2801,
+  "machines": {
+    "brotli-decoder": 43620,
+    "brotli-q11": 43620,
+    "ctx2-c99": 43620,
+    "python": 43620,
+    "zstd-19": 43620
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "ram_unit": "1 MB = 1000000 bytes; total fresh-process peak working set",
+  "repeats": 5,
+  "sha256": {
+    "benchmark_native.py": "ddc0df5abce95d3739c869726d706b99f68ba4beabd269268997eaae4b748d8c",
+    "brotli-decoder": "82dde57d4ac3b5cc1f24f79ddc8ffd9a150495df08cef71047c74a60539fb7fc",
+    "brotli-q11": "fce16b32dbac910154e392b234aba936340aea4c1e10640f78ed44cae1072c25",
+    "context_native.c": "5362cb554db96fd656cf85597b272da5d78af018bc09883928c27bcd204c2cf7",
+    "ctx2-c99": "46c537d0fb1c8f82c66f6c238535919e4292878e386f8091ca125e8e99c1a0c9",
+    "native_baselines.py": "524321fc9d6029fc6d8a781aca1b25a5438a369e38d0ff039be8ac389724db1a",
+    "native_context.py": "3b1b3fef5e0a7c450fa67bffa20331529664c20e02e7435b607a0e8c691d202a",
+    "python": "7f1ebbbb04164caf8f8073aafa7f82321fb44695e10fe6a9ebaf2138b63892c4",
+    "zstd-19": "1608dbd1674847ea2329540ab19e2971fbb6ba23dfcbe5b0ccc7f565844ade2e"
+  },
+  "speed_unit": "1 MB = 1000000 uncompressed bytes",
+  "zstd_version": "1.5.7"
+}

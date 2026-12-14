@@ -1,0 +1,26 @@
+{
+  "batch": 17,
+  "codec": "zstd-19",
+  "direction": "encode",
+  "file": "fields.c",
+  "input_bytes": 11150,
+  "mb_per_second": 2.6448751098653522,
+  "median_seconds": 0.004215699999750701,
+  "memory_after": {
+    "peak_working_set_bytes": 25755648,
+    "private_bytes": 15245312,
+    "working_set_bytes": 25755648
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25169920,
+    "private_bytes": 14643200,
+    "working_set_bytes": 25169920
+  },
+  "samples_seconds": [
+    0.00425631764707813,
+    0.004215699999750701,
+    0.003754552940817495,
+    0.005896952940983123,
+    0.004070029412105214
+  ]
+}

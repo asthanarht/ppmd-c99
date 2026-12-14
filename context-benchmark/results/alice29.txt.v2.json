@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\alice29.txt.v2.bin",
+  "archive_bytes": 42796,
+  "archive_sha256": "1e1345fc0fa96421a87c3e29e9858648ad88d39bf337535e4ecfb4c2260130cc",
+  "baselines": {
+    "brotli-q11": 46487,
+    "xz-9": 48492,
+    "zstd-19": 49215
+  },
+  "bytes": 152089,
+  "decode_ms_median": 2235.705,
+  "decode_ms_samples": [
+    2389.158799996949,
+    2235.7050999999046,
+    2131.8019999962416
+  ],
+  "encode_ms": 2345.835,
+  "family": "prose",
+  "file": "alice29.txt",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "7467306ee0feed4971260f3c87421154a05be571d944e9cb021a5713700c38f0",
+  "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz",
+  "source_sha256": "7467306ee0feed4971260f3c87421154a05be571d944e9cb021a5713700c38f0",
+  "version": "v2"
+}

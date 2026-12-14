@@ -1,0 +1,26 @@
+{
+  "batch": 21,
+  "codec": "ctx2-c99",
+  "direction": "encode",
+  "file": "xargs.1",
+  "input_bytes": 4227,
+  "mb_per_second": 3.103242136263213,
+  "median_seconds": 0.0013621238093557103,
+  "memory_after": {
+    "peak_working_set_bytes": 26939392,
+    "private_bytes": 16429056,
+    "working_set_bytes": 26935296
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25346048,
+    "private_bytes": 14856192,
+    "working_set_bytes": 25346048
+  },
+  "samples_seconds": [
+    0.0013621238093557103,
+    0.0012818476191439135,
+    0.0035040142857247873,
+    0.0024654095239904045,
+    0.0010856857143586413
+  ]
+}

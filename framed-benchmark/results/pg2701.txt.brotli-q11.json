@@ -1,0 +1,110 @@
+{
+  "file": "pg2701.txt",
+  "codec": "brotli-q11",
+  "trials": [
+    {
+      "iteration": 0,
+      "encode": {
+        "command": [
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\brotli.EXE",
+          "-q",
+          "11",
+          "-o",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2701.txt.brotli-q11.0.encoded",
+          "$WORKSPACE\\framed-benchmark\\corpus\\pg2701.txt"
+        ],
+        "wall_seconds": 2.8545579999990878,
+        "peak_working_set_bytes": 33546240,
+        "stdout": "",
+        "stderr": ""
+      },
+      "decode": {
+        "command": [
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\brotli.EXE",
+          "-d",
+          "-o",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2701.txt.brotli-q11.0.decoded",
+          "$WORKSPACE\\framed-benchmark\\archives\\pg2701.txt.brotli-q11.br"
+        ],
+        "wall_seconds": 0.0557249999983469,
+        "peak_working_set_bytes": 9490432,
+        "stdout": "",
+        "stderr": ""
+      },
+      "archive_bytes": 407337,
+      "archive_sha256": "6b2adf4dafa9f759f73a33786b2985fef9b4b7486761694ae3945432a95a4827",
+      "restored_sha256": "b0413391e9c99d879d9a71965340f1f554e1749ca363045ee1683c5cd748aaee",
+      "utc": "2026-12-14T07:16:52.460189+00:00"
+    },
+    {
+      "iteration": 1,
+      "encode": {
+        "command": [
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\brotli.EXE",
+          "-q",
+          "11",
+          "-o",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2701.txt.brotli-q11.1.encoded",
+          "$WORKSPACE\\framed-benchmark\\corpus\\pg2701.txt"
+        ],
+        "wall_seconds": 2.9544481999982963,
+        "peak_working_set_bytes": 33529856,
+        "stdout": "",
+        "stderr": ""
+      },
+      "decode": {
+        "command": [
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\brotli.EXE",
+          "-d",
+          "-o",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2701.txt.brotli-q11.1.decoded",
+          "$WORKSPACE\\framed-benchmark\\archives\\pg2701.txt.brotli-q11.br"
+        ],
+        "wall_seconds": 0.04416040000069188,
+        "peak_working_set_bytes": 9486336,
+        "stdout": "",
+        "stderr": ""
+      },
+      "archive_bytes": 407337,
+      "archive_sha256": "6b2adf4dafa9f759f73a33786b2985fef9b4b7486761694ae3945432a95a4827",
+      "restored_sha256": "b0413391e9c99d879d9a71965340f1f554e1749ca363045ee1683c5cd748aaee",
+      "utc": "2026-12-14T07:16:55.483946+00:00"
+    },
+    {
+      "iteration": 2,
+      "encode": {
+        "command": [
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\brotli.EXE",
+          "-q",
+          "11",
+          "-o",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2701.txt.brotli-q11.2.encoded",
+          "$WORKSPACE\\framed-benchmark\\corpus\\pg2701.txt"
+        ],
+        "wall_seconds": 3.0300717999998596,
+        "peak_working_set_bytes": 33538048,
+        "stdout": "",
+        "stderr": ""
+      },
+      "decode": {
+        "command": [
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\brotli.EXE",
+          "-d",
+          "-o",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2701.txt.brotli-q11.2.decoded",
+          "$WORKSPACE\\framed-benchmark\\archives\\pg2701.txt.brotli-q11.br"
+        ],
+        "wall_seconds": 0.04643969999597175,
+        "peak_working_set_bytes": 9465856,
+        "stdout": "",
+        "stderr": ""
+      },
+      "archive_bytes": 407337,
+      "archive_sha256": "6b2adf4dafa9f759f73a33786b2985fef9b4b7486761694ae3945432a95a4827",
+      "restored_sha256": "b0413391e9c99d879d9a71965340f1f554e1749ca363045ee1683c5cd748aaee",
+      "utc": "2026-12-14T07:16:58.581924+00:00"
+    }
+  ],
+  "archive_bytes": 407337,
+  "archive_sha256": "6b2adf4dafa9f759f73a33786b2985fef9b4b7486761694ae3945432a95a4827"
+}

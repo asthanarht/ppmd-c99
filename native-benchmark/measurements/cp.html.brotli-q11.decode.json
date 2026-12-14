@@ -1,0 +1,26 @@
+{
+  "batch": 301,
+  "codec": "brotli-q11",
+  "direction": "decode",
+  "file": "cp.html",
+  "input_bytes": 24603,
+  "mb_per_second": 181.86938218999325,
+  "median_seconds": 0.00013527840532442134,
+  "memory_after": {
+    "peak_working_set_bytes": 26173440,
+    "private_bytes": 15511552,
+    "working_set_bytes": 26173440
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25419776,
+    "private_bytes": 14888960,
+    "working_set_bytes": 25419776
+  },
+  "samples_seconds": [
+    0.00012478604651693613,
+    0.00013527840532442134,
+    0.00015559202658424023,
+    0.00015037873754257714,
+    0.00010768172755722185
+  ]
+}

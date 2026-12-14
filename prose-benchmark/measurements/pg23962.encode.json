@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "encode",
+  "id": "pg23962",
+  "mb_s": 2.502725708575381,
+  "median_seconds": 0.05237170000327751,
+  "memory_after": {
+    "peak_working_set_bytes": 40148992,
+    "private_bytes": 17735680,
+    "working_set_bytes": 29671424
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29020160,
+    "private_bytes": 17104896,
+    "working_set_bytes": 29020160
+  },
+  "samples_seconds": [
+    0.06031700000312412,
+    0.04894689999491675,
+    0.04850319999968633,
+    0.05237170000327751,
+    0.05328690000169445
+  ]
+}

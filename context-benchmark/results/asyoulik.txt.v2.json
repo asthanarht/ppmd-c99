@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\asyoulik.txt.v2.bin",
+  "archive_bytes": 39234,
+  "archive_sha256": "e240df095955b822ceb1dd5f1d678355bea1d40e35cfb236dc654cb4d0d3ff31",
+  "baselines": {
+    "brotli-q11": 42713,
+    "xz-9": 44536,
+    "zstd-19": 45141
+  },
+  "bytes": 125179,
+  "decode_ms_median": 2211.314,
+  "decode_ms_samples": [
+    2069.116099999519,
+    2242.905900006008,
+    2211.3135999970837
+  ],
+  "encode_ms": 1916.923,
+  "family": "prose",
+  "file": "asyoulik.txt",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "eaa3526fe53859f34ecdf255712f9ecf0b2c903451d4755b2edaa2e2599cb0fc",
+  "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz",
+  "source_sha256": "eaa3526fe53859f34ecdf255712f9ecf0b2c903451d4755b2edaa2e2599cb0fc",
+  "version": "v2"
+}

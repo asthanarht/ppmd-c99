@@ -1,0 +1,22 @@
+[
+  {
+    "file": "v1-framed-corpus-evidence-part1.zip",
+    "bytes": 56588333,
+    "sha256": "fa776f16c7bee0a9800cb572c1a180698db230113963a549120ab3be25d8b9ff"
+  },
+  {
+    "file": "v1-framed-corpus-evidence-part2.zip",
+    "bytes": 16093670,
+    "sha256": "6b5fb78efa2172d98cf0ed78f7d85ff48cf5dda82516ae2001232857e2b7fe78"
+  },
+  {
+    "file": "v1-framed-archive-evidence-part1.zip",
+    "bytes": 49077691,
+    "sha256": "22a013fad305011bcea188eb5419a3520d03b67e92d98f1286c1c1ebd49a545c"
+  },
+  {
+    "file": "v1-framed-archive-evidence-part2.zip",
+    "bytes": 47757574,
+    "sha256": "7daeb203942525a560d33e85de5ca20fc179d9277b8454eb0fbee6880606e6c1"
+  }
+]

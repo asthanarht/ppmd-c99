@@ -1,0 +1,26 @@
+{
+  "archives": [
+    {
+      "bytes": 4207,
+      "codec": "brotli-q11",
+      "path": "baselines\\maven-pom.xml.brotli-q11.br",
+      "sha256": "0b373c6f4f1208bc90672e4980cfaca8116164b443181c5880e1aaa44b1ae215",
+      "version": "brotli 1.2.1"
+    },
+    {
+      "bytes": 4811,
+      "codec": "zstd-19",
+      "path": "baselines\\maven-pom.xml.zstd-19.zst",
+      "sha256": "854e2f78f3ddf2abcc4fe8d7db11c2670f9ab438a31d0b64faf353e95c398ee9",
+      "version": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+    },
+    {
+      "bytes": 4848,
+      "codec": "xz-9",
+      "path": "baselines\\maven-pom.xml.xz-9.xz",
+      "sha256": "7e020e2d6fdf422d3355f93e723fa9bd51ef91a4782c90945b34a2e09d6e7b9d",
+      "version": "Python 3.12.10 liblzma; XZ preset 9 CRC64"
+    }
+  ],
+  "source_sha256": "d24ed68923df210d085bb5d386d4336d12ede5473392e159d5e6e64497af6f39"
+}

@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 40767,
+      "sha256": "35904cc535a57241b6aec278fd90cf9c08313bf647a9a767c3f0f5b31bf626da"
+    },
+    "v1": {
+      "bytes": 35462,
+      "sha256": "594c63bafe81069ea63d562ff5ed31fddf18d4423a399359ed46524ae829aaf7"
+    },
+    "xz": {
+      "bytes": 41024,
+      "sha256": "d4d1c9857e614693b235611d603507557fbb1f371d855cc1671d6aee83e78c67"
+    },
+    "zstd": {
+      "bytes": 41545,
+      "sha256": "c1a6efa2aa1c5e9d4bfaecba35457785c3f08744fdddf4e0793023ac9f2152a6"
+    }
+  },
+  "author": "Johann Wolfgang von Goethe",
+  "body_bytes": 112732,
+  "body_end": 113750,
+  "body_start": 1018,
+  "bytes": 112732,
+  "era": "1774",
+  "file": "pg2407.txt",
+  "group": "fiction",
+  "id": "pg2407",
+  "language": "de",
+  "pg": 2407,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 112732,
+  "sample_start_in_body": 0,
+  "sha256": "35baac64d3de9a123c775cf3fb0091a809e3ecdb8d33750b870cd5485212ed08",
+  "source_sha256": "3642f9c98c1bbca55adf25296f4f623bda69c6d47cff46ed5f423053816a19c4",
+  "source_url": "https://www.gutenberg.org/ebooks/2407.txt.utf-8",
+  "title": "Die Leiden des jungen Werther, Band 1"
+}

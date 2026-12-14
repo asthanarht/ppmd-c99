@@ -1,0 +1,7 @@
+Audited frame-128-t1: 16899379 bytes; capacity resets 0
+Audited frame-128-t12: 16899379 bytes; capacity resets 0
+Audited frame-512-t12: 15220251 bytes; capacity resets 0
+Audited frame-1024-t12: 14711812 bytes; capacity resets 0
+Audited frame-2048-t12: 14431695 bytes; capacity resets 1
+Audited frame-4096-t12: 14287264 bytes; capacity resets 1
+Audited continuous-t1: 14605686 bytes; capacity resets 3

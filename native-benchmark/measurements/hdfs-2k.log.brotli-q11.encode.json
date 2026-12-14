@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "brotli-q11",
+  "direction": "encode",
+  "file": "hdfs-2k.log",
+  "input_bytes": 287848,
+  "mb_per_second": 0.447685031600995,
+  "median_seconds": 0.6429699000000255,
+  "memory_after": {
+    "peak_working_set_bytes": 41398272,
+    "private_bytes": 13983744,
+    "working_set_bytes": 24969216
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25509888,
+    "private_bytes": 14974976,
+    "working_set_bytes": 25509888
+  },
+  "samples_seconds": [
+    0.6527077999999165,
+    0.6673177999982727,
+    0.6304893999986234,
+    0.6053812000027392,
+    0.6429699000000255
+  ]
+}

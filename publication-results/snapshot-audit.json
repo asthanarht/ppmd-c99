@@ -1,0 +1,11 @@
+{
+  "audited_tree_before_this_report": "1a2e97cff72cba974d14e9f62b1c939dca756a37",
+  "staged_files": 584,
+  "staged_uncompressed_bytes": 1680129,
+  "historical_export_hashes_verified": 561,
+  "byte_identical_historical_source_files": 44,
+  "sample_archive_files": 5,
+  "json_records_parse": true,
+  "excluded_binaries_and_external_payloads_absent": true,
+  "publication_adjustment": "Ignore patterns explicitly retain baseline JSON metadata. CRLF is preserved and checked with cr-at-eol."
+}

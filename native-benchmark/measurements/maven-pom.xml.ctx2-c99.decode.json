@@ -1,0 +1,26 @@
+{
+  "batch": 6,
+  "codec": "ctx2-c99",
+  "direction": "decode",
+  "file": "maven-pom.xml",
+  "input_bytes": 28489,
+  "mb_per_second": 5.296649428244421,
+  "median_seconds": 0.005378683332916505,
+  "memory_after": {
+    "peak_working_set_bytes": 27340800,
+    "private_bytes": 15601664,
+    "working_set_bytes": 26095616
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25092096,
+    "private_bytes": 14598144,
+    "working_set_bytes": 25092096
+  },
+  "samples_seconds": [
+    0.005378683332916505,
+    0.005375266666912164,
+    0.005137349999131402,
+    0.0057625333332301425,
+    0.0060193499994056765
+  ]
+}

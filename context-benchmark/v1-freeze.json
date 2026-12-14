@@ -1,0 +1,12 @@
+{
+  "alphabet": 256,
+  "codec_sha256": "3c08d6630fae3c27e1d1f61aec48c1f4e28329bf0a29a4f4a1d9d2609a58b9ca",
+  "grammar": false,
+  "legacy_compatibility": "GCX1 rule_limit=0/order=4 payload identical; only magic differs",
+  "manifest_sha256": "82fe6c5a9a054256ecd6e76c9c21d1e5d95296abdc34745ba8053090e8ea5610",
+  "max_contexts": 262144,
+  "name": "v1-context",
+  "order": 4,
+  "raw_fallback": false,
+  "rescale": 32768
+}

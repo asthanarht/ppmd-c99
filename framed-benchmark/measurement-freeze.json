@@ -1,0 +1,46 @@
+{
+  "sha256": {
+    "context_v1_native.c": "6bd6b371050910e3a8b03f0471ce54c1055d3702be963a8ecd673744aadf4059",
+    "context_v1_framed.c": "9c1b59d3364fc178cded6444235b5f502d22f8a6aba5b9362df2813e74665764",
+    "zstd_native_cli.c": "15f0033bbe7991495f8ae52941616f6634c9c914f3125341eb788a39f33dd974",
+    "benchmark_framed.py": "292b74d1bd04f9e2b5e38484f064a8abed82425133ac852a598f2117eeffae2e",
+    "prepare_framed_corpus.py": "20e3a5d4c4ebd4eddd72030daa7feb85e1d1cea568d3d0b971218af26767cfe2",
+    "framed_spec.md": "c9c52d2e532bbbeb331b41bd1c22e9bfd462374c586d164bb48b7989e9bdbdb2"
+  },
+  "binary_sha256": {
+    "ctx1f": "13fe8f17093313ab4a1521b4a498b0e95ff9c242a5fff8a4783b9ee002a0acb7",
+    "brotli": "6eba0fadf385a6ae24eb6b155f1031ca1fed2d33f44c545e9fc0f4bdd8fbb481",
+    "zstd-driver": "342cf6e10f98893fdf06260404f519af49d9dbeea496aa39456f92d7ef33dcce",
+    "zstd-library": "1608dbd1674847ea2329540ab19e2971fbb6ba23dfcbe5b0ccc7f565844ade2e",
+    "brotli-library": "fce16b32dbac910154e392b234aba936340aea4c1e10640f78ed44cae1072c25",
+    "brotli-decoder": "82dde57d4ac3b5cc1f24f79ddc8ffd9a150495df08cef71047c74a60539fb7fc",
+    "brotli-common": "52b8ad5440ab536f1f51fab53b959b578eeb983eb5204ba8f007437cb25806fb"
+  },
+  "machines": {
+    "ctx1f": 43620,
+    "brotli": 43620,
+    "zstd-driver": 43620,
+    "zstd-library": 43620,
+    "brotli-library": 43620,
+    "brotli-decoder": 43620,
+    "brotli-common": 43620
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "logical_cpu_count": 12,
+  "repetitions": 3,
+  "chunk_bytes": 131072,
+  "variants": [
+    "ctx1f-t1",
+    "ctx1f-t12",
+    "brotli-q11",
+    "zstd-19-t1",
+    "zstd-19-t12"
+  ],
+  "corpus_manifest_sha256": "6e19c0feffd0a16c369a7e4d73997bad8339517511add1c356ff6319add491dd",
+  "method": "Each trial is a fresh native CLI process; wall time includes process startup, allocation, I/O, checksums, and thread joins. SHA256/round-trip comparisons occur outside timing.",
+  "memory": "GetProcessMemoryInfo after exit, before closing process handle: lifetime PeakWorkingSetSize of native child; no Python host.",
+  "units": "MB=1,000,000 bytes. Ratio=original_bytes/archive_bytes.",
+  "caching": "Normal filesystem cache; no cache flush, CPU affinity or clock control. First and subsequent trials all retained.",
+  "order_seed": 18473,
+  "interpretation": "Engineering scale test; corpus overlaps earlier study and individual books, no new p-value or pooled independent units."
+}

@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\pride-and-prejudice.txt.v1.bin",
+  "archive_bytes": 189251,
+  "archive_sha256": "b3837bc61f75e32eb5baba690f94291d17be5561b508dcb35ba050831e88691e",
+  "baselines": {
+    "brotli-q11": 219371,
+    "xz-9": 223512,
+    "zstd-19": 226032
+  },
+  "bytes": 772386,
+  "decode_ms_median": 12380.345,
+  "decode_ms_samples": [
+    12087.940999997954,
+    12534.824199996365,
+    12380.345499994291
+  ],
+  "encode_ms": 10486.402,
+  "family": "prose",
+  "file": "pride-and-prejudice.txt",
+  "role": "held-out",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+  "source": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+  "source_sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+  "version": "v1"
+}

@@ -1,0 +1,10 @@
+{
+  "codec_sha256": "bed13a1c0bd87fa9a15a77e2ccda092d7fc22fed964978168d40fd4959519060",
+  "development": "asyoulik.txt",
+  "development_sha256": "eaa3526fe53859f34ecdf255712f9ecf0b2c903451d4755b2edaa2e2599cb0fc",
+  "diagnostic_not_holdout": "alice29.txt",
+  "held_out": "plrabn12.txt",
+  "order": 4,
+  "rules": 16,
+  "selection": "minimum complete on-disk size among the six preregistered grammar settings"
+}

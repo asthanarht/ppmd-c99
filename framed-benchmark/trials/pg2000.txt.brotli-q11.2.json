@@ -1,0 +1,34 @@
+{
+  "iteration": 2,
+  "encode": {
+    "command": [
+      "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\brotli.EXE",
+      "-q",
+      "11",
+      "-o",
+      "$WORKSPACE\\framed-benchmark\\tmp\\pg2000.txt.brotli-q11.2.encoded",
+      "$WORKSPACE\\framed-benchmark\\corpus\\pg2000.txt"
+    ],
+    "wall_seconds": 5.68469379999442,
+    "peak_working_set_bytes": 44093440,
+    "stdout": "",
+    "stderr": ""
+  },
+  "decode": {
+    "command": [
+      "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\brotli.EXE",
+      "-d",
+      "-o",
+      "$WORKSPACE\\framed-benchmark\\tmp\\pg2000.txt.brotli-q11.2.decoded",
+      "$WORKSPACE\\framed-benchmark\\archives\\pg2000.txt.brotli-q11.br"
+    ],
+    "wall_seconds": 0.08818210000026738,
+    "peak_working_set_bytes": 10383360,
+    "stdout": "",
+    "stderr": ""
+  },
+  "archive_bytes": 626767,
+  "archive_sha256": "fe34b0082ea3675e49413231147585ad39d2063590b7b76b573fcaf1ee6e4e1e",
+  "restored_sha256": "9b8fe67372c5c98c3472168edaa5b24bd3dbb3e16de907b9b81c557330715851",
+  "utc": "2026-12-14T07:19:06.017939+00:00"
+}

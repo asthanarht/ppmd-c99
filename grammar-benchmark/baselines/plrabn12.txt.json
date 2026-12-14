@@ -1,0 +1,25 @@
+{
+  "brotli_args": [
+    "-q",
+    "11",
+    "-c",
+    "<source>"
+  ],
+  "brotli_version": "brotli 1.2.1",
+  "files": [
+    {
+      "bytes": 163267,
+      "path": "grammar-benchmark\\baselines\\plrabn12.txt.brotli-q11.br",
+      "sha256": "e0c80be829da57d45c195d36507dee26e30d27e3f10a11cd4b40a84749bb364c"
+    },
+    {
+      "bytes": 167442,
+      "path": "grammar-benchmark\\baselines\\plrabn12.txt.zstd-19.zst",
+      "sha256": "a7e9c1e08572402edd300161000c4821deab5dce1c4442a5c83bca8cf7bca80b"
+    }
+  ],
+  "source": "plrabn12.txt",
+  "source_bytes": 481861,
+  "source_sha256": "07e2e0b461af78c7c647cb53dab39de560198e16f799b4516eccf0fbd69f764c",
+  "zstd_version_and_settings": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***; CLI -19 -q -c <source>"
+}

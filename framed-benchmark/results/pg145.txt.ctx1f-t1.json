@@ -1,0 +1,113 @@
+{
+  "file": "pg145.txt",
+  "codec": "ctx1f-t1",
+  "trials": [
+    {
+      "iteration": 0,
+      "encode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "encode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\corpus\\pg145.txt",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg145.txt.ctx1f-t1.0.encoded"
+        ],
+        "wall_seconds": 0.638256199999887,
+        "peak_working_set_bytes": 14233600,
+        "stdout": "",
+        "stderr": "ctx1f: encode original=1845984 frames=15 workers=1\r\n"
+      },
+      "decode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "decode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\archives\\pg145.txt.ctx1f-t1.bin",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg145.txt.ctx1f-t1.0.decoded"
+        ],
+        "wall_seconds": 0.5660113999983878,
+        "peak_working_set_bytes": 14221312,
+        "stdout": "",
+        "stderr": "ctx1f: decode original=1845984 frames=15 workers=1\r\n"
+      },
+      "archive_bytes": 563730,
+      "archive_sha256": "b23565dbecc5d21747f289d27e6d01aac2ed3d179d9d933abb7934f970b747c3",
+      "restored_sha256": "567fd6a83a58baa81eb6b522797fc77f20c64218b980c6462ff5bd0eeafc3c31",
+      "utc": "2026-12-14T07:19:07.303178+00:00"
+    },
+    {
+      "iteration": 1,
+      "encode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "encode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\corpus\\pg145.txt",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg145.txt.ctx1f-t1.1.encoded"
+        ],
+        "wall_seconds": 0.5703342999986489,
+        "peak_working_set_bytes": 14229504,
+        "stdout": "",
+        "stderr": "ctx1f: encode original=1845984 frames=15 workers=1\r\n"
+      },
+      "decode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "decode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\archives\\pg145.txt.ctx1f-t1.bin",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg145.txt.ctx1f-t1.1.decoded"
+        ],
+        "wall_seconds": 0.531751800001075,
+        "peak_working_set_bytes": 14225408,
+        "stdout": "",
+        "stderr": "ctx1f: decode original=1845984 frames=15 workers=1\r\n"
+      },
+      "archive_bytes": 563730,
+      "archive_sha256": "b23565dbecc5d21747f289d27e6d01aac2ed3d179d9d933abb7934f970b747c3",
+      "restored_sha256": "567fd6a83a58baa81eb6b522797fc77f20c64218b980c6462ff5bd0eeafc3c31",
+      "utc": "2026-12-14T07:19:08.456603+00:00"
+    },
+    {
+      "iteration": 2,
+      "encode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "encode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\corpus\\pg145.txt",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg145.txt.ctx1f-t1.2.encoded"
+        ],
+        "wall_seconds": 0.6477000999948359,
+        "peak_working_set_bytes": 14233600,
+        "stdout": "",
+        "stderr": "ctx1f: encode original=1845984 frames=15 workers=1\r\n"
+      },
+      "decode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "decode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\archives\\pg145.txt.ctx1f-t1.bin",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg145.txt.ctx1f-t1.2.decoded"
+        ],
+        "wall_seconds": 0.5173523999983445,
+        "peak_working_set_bytes": 14221312,
+        "stdout": "",
+        "stderr": "ctx1f: decode original=1845984 frames=15 workers=1\r\n"
+      },
+      "archive_bytes": 563730,
+      "archive_sha256": "b23565dbecc5d21747f289d27e6d01aac2ed3d179d9d933abb7934f970b747c3",
+      "restored_sha256": "567fd6a83a58baa81eb6b522797fc77f20c64218b980c6462ff5bd0eeafc3c31",
+      "utc": "2026-12-14T07:19:09.662431+00:00"
+    }
+  ],
+  "archive_bytes": 563730,
+  "archive_sha256": "b23565dbecc5d21747f289d27e6d01aac2ed3d179d9d933abb7934f970b747c3"
+}

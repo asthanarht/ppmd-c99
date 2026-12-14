@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "encode",
+  "id": "pg76",
+  "mb_s": 3.3698933026660214,
+  "median_seconds": 0.03889499999786494,
+  "memory_after": {
+    "peak_working_set_bytes": 38854656,
+    "private_bytes": 17580032,
+    "working_set_bytes": 29511680
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29368320,
+    "private_bytes": 17457152,
+    "working_set_bytes": 29368320
+  },
+  "samples_seconds": [
+    0.03671040000335779,
+    0.03459110000403598,
+    0.040771899999526795,
+    0.03889499999786494,
+    0.04049630000372417
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 42930,
+      "sha256": "ed1d70cc8fd4178048c2421e7c037b0de8f689b9aa437debeb0653029314b896"
+    },
+    "v1": {
+      "bytes": 39832,
+      "sha256": "b370a19a52bbbf136555f46e046ff8d32a997b20a413233ae8c77b90981c9676"
+    },
+    "xz": {
+      "bytes": 45572,
+      "sha256": "568421d617fa8d0be20d68aaf8db4f7c6bc80cdd08d4b10ee370fd07881b7786"
+    },
+    "zstd": {
+      "bytes": 46034,
+      "sha256": "88651436f56cc422ca89724ac433cc5ffb03c658242a661df0c8e4e524a9b19b"
+    }
+  },
+  "author": "Charles Dickens",
+  "body_bytes": 787413,
+  "body_end": 788290,
+  "body_start": 877,
+  "bytes": 131072,
+  "era": "1859",
+  "file": "pg98.txt",
+  "group": "fiction",
+  "id": "pg98",
+  "language": "en",
+  "pg": 98,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 459242,
+  "sample_start_in_body": 328170,
+  "sha256": "5d24839b012d9f455b71dd73f24e089e875426f10352428e803ed23cad56cf97",
+  "source_sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+  "source_url": "https://www.gutenberg.org/ebooks/98.txt.utf-8",
+  "title": "A Tale of Two Cities"
+}

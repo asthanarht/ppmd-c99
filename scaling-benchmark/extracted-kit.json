@@ -1,0 +1,15 @@
+{
+  "checks": [
+    {
+      "name": "unit-tests",
+      "returncode": 0
+    },
+    {
+      "name": "archive-audit",
+      "returncode": 0
+    }
+  ],
+  "standalone_kit_and_archives_extracted": true,
+  "exact_prior_corpus_and_references_supplied": true,
+  "temporary_directory_cleaned_on_exit": true
+}

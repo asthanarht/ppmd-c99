@@ -1,0 +1,26 @@
+{
+  "archives": [
+    {
+      "bytes": 3023,
+      "codec": "brotli-q11",
+      "path": "baselines\\zstd-entropy-common.c.brotli-q11.br",
+      "sha256": "f826e0cdefde2faef4ebe27c40b5aed5b0d2a0a39b974fb89f16499758015385",
+      "version": "brotli 1.2.1"
+    },
+    {
+      "bytes": 3458,
+      "codec": "zstd-19",
+      "path": "baselines\\zstd-entropy-common.c.zstd-19.zst",
+      "sha256": "0cd6ee8e7f9b4b1cdda977ba11cac39403cd51bc2745721c128fc24a8b2a9fa0",
+      "version": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+    },
+    {
+      "bytes": 3496,
+      "codec": "xz-9",
+      "path": "baselines\\zstd-entropy-common.c.xz-9.xz",
+      "sha256": "078e79ee3a9e1aad6e00ceda07b44cba649b69f387db5d7e41830698e195668d",
+      "version": "Python 3.12.10 liblzma; XZ preset 9 CRC64"
+    }
+  ],
+  "source_sha256": "7dfce29c6bc807645b1f0c373dad94bbb49603b175a84e72d1739bf9df65feb8"
+}

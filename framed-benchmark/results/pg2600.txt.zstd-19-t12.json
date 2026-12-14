@@ -1,0 +1,113 @@
+{
+  "file": "pg2600.txt",
+  "codec": "zstd-19-t12",
+  "trials": [
+    {
+      "iteration": 0,
+      "encode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\zstd-native.exe",
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\libzstd.dll",
+          "encode",
+          "12",
+          "$WORKSPACE\\framed-benchmark\\corpus\\pg2600.txt",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2600.txt.zstd-19-t12.0.encoded"
+        ],
+        "wall_seconds": 2.369348300002457,
+        "peak_working_set_bytes": 67252224,
+        "stdout": "",
+        "stderr": "zstd 1.5.7: encode workers=12\r\n"
+      },
+      "decode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\zstd-native.exe",
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\libzstd.dll",
+          "decode",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\archives\\pg2600.txt.zstd-19-t12.zst",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2600.txt.zstd-19-t12.0.decoded"
+        ],
+        "wall_seconds": 0.05142189999605762,
+        "peak_working_set_bytes": 11198464,
+        "stdout": "",
+        "stderr": "zstd 1.5.7: decode workers=1\r\n"
+      },
+      "archive_bytes": 937152,
+      "archive_sha256": "bb721f6b564b5999946f96088142f4b63fa0b51fce75fff23c309e7f892f7ab4",
+      "restored_sha256": "a5cc99893d57434df2cebf9be20762da4767f6c2963dd4b57a68608f99535566",
+      "utc": "2026-12-14T07:32:41.491764+00:00"
+    },
+    {
+      "iteration": 1,
+      "encode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\zstd-native.exe",
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\libzstd.dll",
+          "encode",
+          "12",
+          "$WORKSPACE\\framed-benchmark\\corpus\\pg2600.txt",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2600.txt.zstd-19-t12.1.encoded"
+        ],
+        "wall_seconds": 2.137075400001777,
+        "peak_working_set_bytes": 67235840,
+        "stdout": "",
+        "stderr": "zstd 1.5.7: encode workers=12\r\n"
+      },
+      "decode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\zstd-native.exe",
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\libzstd.dll",
+          "decode",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\archives\\pg2600.txt.zstd-19-t12.zst",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2600.txt.zstd-19-t12.1.decoded"
+        ],
+        "wall_seconds": 0.038410000001022127,
+        "peak_working_set_bytes": 11206656,
+        "stdout": "",
+        "stderr": "zstd 1.5.7: decode workers=1\r\n"
+      },
+      "archive_bytes": 937152,
+      "archive_sha256": "bb721f6b564b5999946f96088142f4b63fa0b51fce75fff23c309e7f892f7ab4",
+      "restored_sha256": "a5cc99893d57434df2cebf9be20762da4767f6c2963dd4b57a68608f99535566",
+      "utc": "2026-12-14T07:32:43.737795+00:00"
+    },
+    {
+      "iteration": 2,
+      "encode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\zstd-native.exe",
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\libzstd.dll",
+          "encode",
+          "12",
+          "$WORKSPACE\\framed-benchmark\\corpus\\pg2600.txt",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2600.txt.zstd-19-t12.2.encoded"
+        ],
+        "wall_seconds": 2.194416199999978,
+        "peak_working_set_bytes": 67239936,
+        "stdout": "",
+        "stderr": "zstd 1.5.7: encode workers=12\r\n"
+      },
+      "decode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\zstd-native.exe",
+          "$HOME\\AppData\\Local\\github-copilot-git-2.56.1-82e699082e6811530709e333256d3ad7d0eefbbe3b27e6f039730ced9cc43b2f\\clangarm64\\bin\\libzstd.dll",
+          "decode",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\archives\\pg2600.txt.zstd-19-t12.zst",
+          "$WORKSPACE\\framed-benchmark\\tmp\\pg2600.txt.zstd-19-t12.2.decoded"
+        ],
+        "wall_seconds": 0.048826799997186754,
+        "peak_working_set_bytes": 11202560,
+        "stdout": "",
+        "stderr": "zstd 1.5.7: decode workers=1\r\n"
+      },
+      "archive_bytes": 937152,
+      "archive_sha256": "bb721f6b564b5999946f96088142f4b63fa0b51fce75fff23c309e7f892f7ab4",
+      "restored_sha256": "a5cc99893d57434df2cebf9be20762da4767f6c2963dd4b57a68608f99535566",
+      "utc": "2026-12-14T07:32:46.063506+00:00"
+    }
+  ],
+  "archive_bytes": 937152,
+  "archive_sha256": "bb721f6b564b5999946f96088142f4b63fa0b51fce75fff23c309e7f892f7ab4"
+}

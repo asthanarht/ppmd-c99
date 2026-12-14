@@ -1,0 +1,26 @@
+{
+  "batch": 2,
+  "codec": "zstd-19",
+  "direction": "encode",
+  "file": "maven-pom.xml",
+  "input_bytes": 28489,
+  "mb_per_second": 1.6892981665033386,
+  "median_seconds": 0.016864400000486057,
+  "memory_after": {
+    "peak_working_set_bytes": 26169344,
+    "private_bytes": 15679488,
+    "working_set_bytes": 26169344
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25202688,
+    "private_bytes": 14675968,
+    "working_set_bytes": 25202688
+  },
+  "samples_seconds": [
+    0.018131000000721542,
+    0.01673974999721395,
+    0.016864400000486057,
+    0.017148200000519864,
+    0.015964700000040466
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 46180,
+      "sha256": "7577db643709cb2a857e8e638d6083846f75235fe4db6003ad2502be00f0c74e"
+    },
+    "v1": {
+      "bytes": 42883,
+      "sha256": "35fff0bb789cdd76527f5399de0088806c3bacac36d85b8821f1a59bf3fbd855"
+    },
+    "xz": {
+      "bytes": 48928,
+      "sha256": "b03aaea705ef6826b060b6b36e71a8f8dd24a00ada5361c6ebda4eb468c08fd4"
+    },
+    "zstd": {
+      "bytes": 49336,
+      "sha256": "b51a5a6eb336eb74c8bee3d3310d5e02509bf7841a155e9719b2bae759abf873"
+    }
+  },
+  "author": "Herman Melville",
+  "body_bytes": 1256503,
+  "body_end": 1257404,
+  "body_start": 901,
+  "bytes": 131072,
+  "era": "1851",
+  "file": "pg2701.txt",
+  "group": "fiction",
+  "id": "pg2701",
+  "language": "en",
+  "pg": 2701,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 693787,
+  "sample_start_in_body": 562715,
+  "sha256": "507f5ba0c58ceb02ed3e6403983ee893d03ef743e70d9be36c57709cb8b83cea",
+  "source_sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+  "source_url": "https://www.gutenberg.org/ebooks/2701.txt.utf-8",
+  "title": "Moby Dick"
+}

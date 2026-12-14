@@ -1,0 +1,26 @@
+{
+  "batch": 2,
+  "codec": "ctx2-c99",
+  "direction": "decode",
+  "file": "asyoulik.txt",
+  "input_bytes": 125179,
+  "mb_per_second": 3.6068766901561964,
+  "median_seconds": 0.0347056499995233,
+  "memory_after": {
+    "peak_working_set_bytes": 33468416,
+    "private_bytes": 17244160,
+    "working_set_bytes": 27738112
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25378816,
+    "private_bytes": 14888960,
+    "working_set_bytes": 25378816
+  },
+  "samples_seconds": [
+    0.028247800000826828,
+    0.03414180000254419,
+    0.0347056499995233,
+    0.04266479999932926,
+    0.03844014999776846
+  ]
+}

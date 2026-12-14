@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\cp.html.v2.bin",
+  "archive_bytes": 7704,
+  "archive_sha256": "263cf79bd8e7e9e96c7b89c7dc3d79340c600b14bae01a29328573a3783148ac",
+  "baselines": {
+    "brotli-q11": 6895,
+    "xz-9": 7644,
+    "zstd-19": 7717
+  },
+  "bytes": 24603,
+  "decode_ms_median": 401.224,
+  "decode_ms_samples": [
+    404.6691999974428,
+    397.1536999961245,
+    401.22409999457886
+  ],
+  "encode_ms": 379.231,
+  "family": "markup",
+  "file": "cp.html",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "e0cd21cef5b6c4069461e949be100080c3ce887de6f1dd8626c480528efaaf61",
+  "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz",
+  "source_sha256": "e0cd21cef5b6c4069461e949be100080c3ce887de6f1dd8626c480528efaaf61",
+  "version": "v2"
+}

@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 37960,
+      "sha256": "672288dae802b2a71d3543f28b84f7f642c1dffa330e6734690699cf5a670528"
+    },
+    "v1": {
+      "bytes": 34538,
+      "sha256": "c30a423b4ac88dabf9d3a080fef5721da882cf4f8827f3b3017bd6ba93d028cc"
+    },
+    "xz": {
+      "bytes": 40104,
+      "sha256": "b9a1a229ee790c5a8cb451c9184e8d968927775815dc2287c5125e289fca06a6"
+    },
+    "zstd": {
+      "bytes": 40533,
+      "sha256": "c652a884af72c3855950cbe86c96e3842c5d90a6fba484b5698b0578e5743469"
+    }
+  },
+  "author": "Michael Faraday",
+  "body_bytes": 226974,
+  "body_end": 228017,
+  "body_start": 1043,
+  "bytes": 131072,
+  "era": "1861",
+  "file": "pg14474.txt",
+  "group": "science-philosophy",
+  "id": "pg14474",
+  "language": "en",
+  "pg": 14474,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 179023,
+  "sample_start_in_body": 47951,
+  "sha256": "825f67ad2f81cb18fa21b1a206e00687590376ddc1a2a14b906937dc8c2d73fa",
+  "source_sha256": "ee17c709443e87dd8d36e2f8d7065e54344bc5182e0dc856c08f058fbd9b013f",
+  "source_url": "https://www.gutenberg.org/ebooks/14474.txt.utf-8",
+  "title": "The Chemical History of a Candle"
+}

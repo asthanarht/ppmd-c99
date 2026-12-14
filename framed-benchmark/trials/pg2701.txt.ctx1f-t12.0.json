@@ -1,0 +1,35 @@
+{
+  "iteration": 0,
+  "encode": {
+    "command": [
+      "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+      "encode",
+      "--threads",
+      "12",
+      "$WORKSPACE\\framed-benchmark\\corpus\\pg2701.txt",
+      "$WORKSPACE\\framed-benchmark\\tmp\\pg2701.txt.ctx1f-t12.0.encoded"
+    ],
+    "wall_seconds": 0.12453110000205925,
+    "peak_working_set_bytes": 86306816,
+    "stdout": "",
+    "stderr": "ctx1f: encode original=1256503 frames=10 workers=12\r\n"
+  },
+  "decode": {
+    "command": [
+      "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+      "decode",
+      "--threads",
+      "12",
+      "$WORKSPACE\\framed-benchmark\\archives\\pg2701.txt.ctx1f-t12.bin",
+      "$WORKSPACE\\framed-benchmark\\tmp\\pg2701.txt.ctx1f-t12.0.decoded"
+    ],
+    "wall_seconds": 0.14692830000421964,
+    "peak_working_set_bytes": 70045696,
+    "stdout": "",
+    "stderr": "ctx1f: decode original=1256503 frames=10 workers=12\r\n"
+  },
+  "archive_bytes": 417204,
+  "archive_sha256": "26085cfecb4d7f37188000472c61a9b77f3640f2d7377cd4d5ae623178a01f6b",
+  "restored_sha256": "b0413391e9c99d879d9a71965340f1f554e1749ca363045ee1683c5cd748aaee",
+  "utc": "2026-12-14T07:34:41.462613+00:00"
+}

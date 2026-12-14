@@ -1,0 +1,26 @@
+{
+  "batch": 67,
+  "codec": "zstd-19",
+  "direction": "decode",
+  "file": "plrabn12.txt",
+  "input_bytes": 481861,
+  "mb_per_second": 514.0308946840056,
+  "median_seconds": 0.0009374164179299346,
+  "memory_after": {
+    "peak_working_set_bytes": 27635712,
+    "private_bytes": 17039360,
+    "working_set_bytes": 27635712
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 26103808,
+    "private_bytes": 15581184,
+    "working_set_bytes": 26103808
+  },
+  "samples_seconds": [
+    0.0009374164179299346,
+    0.0009272940298968079,
+    0.0009594328358114363,
+    0.0009891283582181864,
+    0.0009037805969849465
+  ]
+}

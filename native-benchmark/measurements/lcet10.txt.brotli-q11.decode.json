@@ -1,0 +1,26 @@
+{
+  "batch": 25,
+  "codec": "brotli-q11",
+  "direction": "decode",
+  "file": "lcet10.txt",
+  "input_bytes": 426754,
+  "mb_per_second": 196.0590997113441,
+  "median_seconds": 0.0021766600001137705,
+  "memory_after": {
+    "peak_working_set_bytes": 27947008,
+    "private_bytes": 17403904,
+    "working_set_bytes": 27947008
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25870336,
+    "private_bytes": 15400960,
+    "working_set_bytes": 25870336
+  },
+  "samples_seconds": [
+    0.0022471759998006747,
+    0.002373283999913838,
+    0.0021766600001137705,
+    0.002094132000056561,
+    0.0021042920000036245
+  ]
+}

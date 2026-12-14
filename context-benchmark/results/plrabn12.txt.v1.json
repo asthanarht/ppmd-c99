@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\plrabn12.txt.v1.bin",
+  "archive_bytes": 139726,
+  "archive_sha256": "7548a80b83485727da9146b574f9e1eb097d6c67dd16a9697cb52eaa31cb033d",
+  "baselines": {
+    "brotli-q11": 163267,
+    "xz-9": 165412,
+    "zstd-19": 167442
+  },
+  "bytes": 481861,
+  "decode_ms_median": 8452.73,
+  "decode_ms_samples": [
+    8452.730100005283,
+    8560.415100000682,
+    8421.529799998098
+  ],
+  "encode_ms": 7225.94,
+  "family": "prose",
+  "file": "plrabn12.txt",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "07e2e0b461af78c7c647cb53dab39de560198e16f799b4516eccf0fbd69f764c",
+  "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz",
+  "source_sha256": "07e2e0b461af78c7c647cb53dab39de560198e16f799b4516eccf0fbd69f764c",
+  "version": "v1"
+}

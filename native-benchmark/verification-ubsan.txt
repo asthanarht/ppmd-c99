@@ -1,0 +1,19 @@
+test_actual_capacity_reset (test_native_context.NativeTests.test_actual_capacity_reset) ... ok
+test_cli_writes_real_archive (test_native_context.NativeTests.test_cli_writes_real_archive) ... ok
+test_edges_and_cross_decode (test_native_context.NativeTests.test_edges_and_cross_decode) ... ok
+test_exact_frozen_corpus (test_native_context.NativeTests.test_exact_frozen_corpus) ... ok
+test_independent_concurrent_calls (test_native_context.NativeTests.test_independent_concurrent_calls) ... ok
+test_malformed_and_bounds (test_native_context.NativeTests.test_malformed_and_bounds) ... ok
+test_seeded_mutation_stress (test_native_context.NativeTests.test_seeded_mutation_stress) ... ok
+test_cli_measures_disk (test_context_codecs.ContextTests.test_cli_measures_disk) ... ok
+test_deterministic_context_not_aged_early (test_context_codecs.ContextTests.test_deterministic_context_not_aged_early) ... ok
+test_identical_model_capacity (test_context_codecs.ContextTests.test_identical_model_capacity) ... ok
+test_malformed_and_wrong_version (test_context_codecs.ContextTests.test_malformed_and_wrong_version) ... ok
+test_paired_timing_harness (test_context_codecs.ContextTests.test_paired_timing_harness) ... ok
+test_reset_synchronization (test_context_codecs.ContextTests.test_reset_synchronization) ... ok
+test_roundtrip_full_archive (test_context_codecs.ContextTests.test_roundtrip_full_archive) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 39.312s
+
+OK

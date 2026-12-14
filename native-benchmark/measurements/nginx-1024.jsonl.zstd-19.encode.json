@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "zstd-19",
+  "direction": "encode",
+  "file": "nginx-1024.jsonl",
+  "input_bytes": 238963,
+  "mb_per_second": 0.9699346755321603,
+  "median_seconds": 0.24637020000227494,
+  "memory_after": {
+    "peak_working_set_bytes": 30736384,
+    "private_bytes": 13082624,
+    "working_set_bytes": 23719936
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25415680,
+    "private_bytes": 14897152,
+    "working_set_bytes": 25415680
+  },
+  "samples_seconds": [
+    0.24876470000162954,
+    0.24637020000227494,
+    0.2485789999991539,
+    0.24208220000582514,
+    0.2428241999950842
+  ]
+}

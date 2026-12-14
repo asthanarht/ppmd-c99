@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "brotli-q11",
+  "direction": "encode",
+  "file": "nginx-1024.jsonl",
+  "input_bytes": 238963,
+  "mb_per_second": 0.3346464053353615,
+  "median_seconds": 0.7140760999973281,
+  "memory_after": {
+    "peak_working_set_bytes": 43565056,
+    "private_bytes": 16617472,
+    "working_set_bytes": 27594752
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25571328,
+    "private_bytes": 15036416,
+    "working_set_bytes": 25571328
+  },
+  "samples_seconds": [
+    0.7496319999991101,
+    0.69719449999684,
+    0.7214601000014227,
+    0.702121200003603,
+    0.7140760999973281
+  ]
+}

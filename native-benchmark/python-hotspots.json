@@ -1,0 +1,208 @@
+[
+  {
+    "file": "alice29.txt",
+    "profiled_seconds": 5.368589699999999,
+    "calls": 7289727,
+    "top": [
+      {
+        "file": "context_v2.py",
+        "line": 13,
+        "function": "update",
+        "calls": 152089,
+        "self_seconds": 1.2025244000000002,
+        "cumulative_seconds": 1.9193701
+      },
+      {
+        "file": "context_v1.py",
+        "line": 149,
+        "function": "process",
+        "calls": 152089,
+        "self_seconds": 1.1556384000000002,
+        "cumulative_seconds": 5.2055813
+      },
+      {
+        "file": "context_v1.py",
+        "line": 106,
+        "function": "interval",
+        "calls": 185293,
+        "self_seconds": 0.5252172,
+        "cumulative_seconds": 1.0404806
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<method 'get' of 'dict' objects>",
+        "calls": 1520870,
+        "self_seconds": 0.4237322,
+        "cumulative_seconds": 0.4237322
+      },
+      {
+        "file": "context_v1.py",
+        "line": 46,
+        "function": "get",
+        "calls": 342077,
+        "self_seconds": 0.36701490000000003,
+        "cumulative_seconds": 0.5152760000000001
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method builtins.sum>",
+        "calls": 196087,
+        "self_seconds": 0.308392,
+        "cumulative_seconds": 0.5694219
+      },
+      {
+        "file": "context_v1.py",
+        "line": 132,
+        "function": "contexts",
+        "calls": 152089,
+        "self_seconds": 0.2928561,
+        "cumulative_seconds": 0.3373011
+      },
+      {
+        "file": "context_v1.py",
+        "line": 160,
+        "function": "<genexpr>",
+        "calls": 1403409,
+        "self_seconds": 0.26102990000000004,
+        "cumulative_seconds": 0.26102990000000004
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method builtins.len>",
+        "calls": 1250058,
+        "self_seconds": 0.1819442,
+        "cumulative_seconds": 0.1819442
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method builtins.max>",
+        "calls": 669346,
+        "self_seconds": 0.171332,
+        "cumulative_seconds": 0.171332
+      },
+      {
+        "file": "context_v1.py",
+        "line": 214,
+        "function": "<genexpr>",
+        "calls": 152090,
+        "self_seconds": 0.12295260000000001,
+        "cumulative_seconds": 5.3285339
+      },
+      {
+        "file": "context_v1.py",
+        "line": 103,
+        "function": "target",
+        "calls": 185293,
+        "self_seconds": 0.10543670000000001,
+        "cumulative_seconds": 0.10543670000000001
+      }
+    ]
+  },
+  {
+    "file": "nginx-1024.jsonl",
+    "profiled_seconds": 5.338679700000001,
+    "calls": 7841119,
+    "top": [
+      {
+        "file": "context_v2.py",
+        "line": 13,
+        "function": "update",
+        "calls": 238963,
+        "self_seconds": 1.6968533000000001,
+        "cumulative_seconds": 2.6226357
+      },
+      {
+        "file": "context_v1.py",
+        "line": 149,
+        "function": "process",
+        "calls": 238963,
+        "self_seconds": 1.0000202,
+        "cumulative_seconds": 5.111161500000001
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<method 'get' of 'dict' objects>",
+        "calls": 2389610,
+        "self_seconds": 0.5844358000000001,
+        "cumulative_seconds": 0.5844358000000001
+      },
+      {
+        "file": "context_v1.py",
+        "line": 132,
+        "function": "contexts",
+        "calls": 238963,
+        "self_seconds": 0.4654689,
+        "cumulative_seconds": 0.5350623
+      },
+      {
+        "file": "context_v1.py",
+        "line": 106,
+        "function": "interval",
+        "calls": 240354,
+        "self_seconds": 0.30587770000000003,
+        "cumulative_seconds": 0.428833
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method builtins.len>",
+        "calls": 1913203,
+        "self_seconds": 0.2669163,
+        "cumulative_seconds": 0.2669163
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method builtins.sum>",
+        "calls": 256645,
+        "self_seconds": 0.1985963,
+        "cumulative_seconds": 0.3048409
+      },
+      {
+        "file": "context_v1.py",
+        "line": 214,
+        "function": "<genexpr>",
+        "calls": 238964,
+        "self_seconds": 0.171658,
+        "cumulative_seconds": 5.2828195000000004
+      },
+      {
+        "file": "~",
+        "line": 0,
+        "function": "<built-in method builtins.max>",
+        "calls": 670016,
+        "self_seconds": 0.1651112,
+        "cumulative_seconds": 0.1651112
+      },
+      {
+        "file": "context_v1.py",
+        "line": 103,
+        "function": "target",
+        "calls": 240354,
+        "self_seconds": 0.1465716,
+        "cumulative_seconds": 0.1465716
+      },
+      {
+        "file": "context_v1.py",
+        "line": 160,
+        "function": "<genexpr>",
+        "calls": 668368,
+        "self_seconds": 0.10624460000000001,
+        "cumulative_seconds": 0.10624460000000001
+      },
+      {
+        "file": "context_v1.py",
+        "line": 46,
+        "function": "get",
+        "calls": 77332,
+        "self_seconds": 0.09091980000000001,
+        "cumulative_seconds": 0.12297380000000001
+      }
+    ]
+  }
+]

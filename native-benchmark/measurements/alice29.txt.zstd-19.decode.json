@@ -1,0 +1,26 @@
+{
+  "batch": 108,
+  "codec": "zstd-19",
+  "direction": "decode",
+  "file": "alice29.txt",
+  "input_bytes": 152089,
+  "mb_per_second": 487.38229814103977,
+  "median_seconds": 0.0003120527778298344,
+  "memory_after": {
+    "peak_working_set_bytes": 26001408,
+    "private_bytes": 15474688,
+    "working_set_bytes": 26001408
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25423872,
+    "private_bytes": 14897152,
+    "working_set_bytes": 25423872
+  },
+  "samples_seconds": [
+    0.00030331944449076047,
+    0.00031874074071917374,
+    0.0003400898147918741,
+    0.0002999787037104532,
+    0.0003120527778298344
+  ]
+}

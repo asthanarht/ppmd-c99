@@ -1,0 +1,163 @@
+{
+  "excluded_canterbury_binary": [
+    "kennedy.xls",
+    "ptt5",
+    "sum"
+  ],
+  "inputs": [
+    {
+      "bytes": 152089,
+      "family": "prose",
+      "file": "alice29.txt",
+      "role": "development",
+      "selection": "whole file",
+      "sha256": "7467306ee0feed4971260f3c87421154a05be571d944e9cb021a5713700c38f0",
+      "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz"
+    },
+    {
+      "bytes": 125179,
+      "family": "prose",
+      "file": "asyoulik.txt",
+      "role": "development",
+      "selection": "whole file",
+      "sha256": "eaa3526fe53859f34ecdf255712f9ecf0b2c903451d4755b2edaa2e2599cb0fc",
+      "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz"
+    },
+    {
+      "bytes": 24603,
+      "family": "markup",
+      "file": "cp.html",
+      "role": "development",
+      "selection": "whole file",
+      "sha256": "e0cd21cef5b6c4069461e949be100080c3ce887de6f1dd8626c480528efaaf61",
+      "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz"
+    },
+    {
+      "bytes": 11150,
+      "family": "source",
+      "file": "fields.c",
+      "role": "development",
+      "selection": "whole file",
+      "sha256": "85d73e354cc50cec76cb5a50537cf8dc035f8cbb8480f9e1cbe2f7d6c23393c7",
+      "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz"
+    },
+    {
+      "bytes": 3721,
+      "family": "source",
+      "file": "grammar.lsp",
+      "role": "development",
+      "selection": "whole file",
+      "sha256": "1b0805dfc0ae706b35aac2bb4e15f02485efd24dda5dbd29de7b2f84d1a88c15",
+      "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz"
+    },
+    {
+      "bytes": 426754,
+      "family": "prose",
+      "file": "lcet10.txt",
+      "role": "development",
+      "selection": "whole file",
+      "sha256": "5314ba1dbb03f471df88bec6cd120a938ef60d0fd3511c5c1dce61bf7463245f",
+      "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz"
+    },
+    {
+      "bytes": 481861,
+      "family": "prose",
+      "file": "plrabn12.txt",
+      "role": "development",
+      "selection": "whole file",
+      "sha256": "07e2e0b461af78c7c647cb53dab39de560198e16f799b4516eccf0fbd69f764c",
+      "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz"
+    },
+    {
+      "bytes": 4227,
+      "family": "markup",
+      "file": "xargs.1",
+      "role": "development",
+      "selection": "whole file",
+      "sha256": "c58aeb5d2d1e12751d47e7412b45784405fc30a5671b03d480fa05776e183619",
+      "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz"
+    },
+    {
+      "bytes": 12525,
+      "family": "source",
+      "file": "python-json-decoder.py",
+      "role": "development",
+      "selection": "whole file",
+      "sha256": "382cd02af6f7efede5a6d4abbcda1015e5c7a75794b0016022878f9cf32a24f6",
+      "source": "https://api.github.com/repos/python/cpython/git/blobs/5e5effeac02551c7732b88c55a870216c526dc52"
+    },
+    {
+      "bytes": 28489,
+      "family": "markup",
+      "file": "maven-pom.xml",
+      "role": "development",
+      "selection": "whole file",
+      "sha256": "d24ed68923df210d085bb5d386d4336d12ede5473392e159d5e6e64497af6f39",
+      "source": "https://api.github.com/repos/apache/maven/git/blobs/5b92ec717c0466f71b4d562c3782f36c8172b954"
+    },
+    {
+      "bytes": 238963,
+      "family": "logs",
+      "file": "nginx-1024.jsonl",
+      "role": "development",
+      "selection": "first 1024 lines, original line endings",
+      "sha256": "83fd40c406beee47512b522358f2e86d1c150dadde4fcf32d4b749c829483531",
+      "source": "https://api.github.com/repos/elastic/examples/git/blobs/52e5e22da5ecd7e89e85921d69549e1ee82a95a4"
+    },
+    {
+      "bytes": 17054,
+      "family": "source",
+      "file": "python-html-parser.py",
+      "role": "held-out",
+      "selection": "whole file",
+      "sha256": "ab5a0a2fce2bec75d969dbe057b490ef574f9ac57cce9e0eaaf7a220b301e838",
+      "source": "https://api.github.com/repos/python/cpython/git/blobs/13c95c34e505c8958444799fbafa83e774669fb1"
+    },
+    {
+      "bytes": 13308,
+      "family": "source",
+      "file": "zstd-entropy-common.c",
+      "role": "held-out",
+      "selection": "whole file",
+      "sha256": "7dfce29c6bc807645b1f0c373dad94bbb49603b175a84e72d1739bf9df65feb8",
+      "source": "https://api.github.com/repos/meta/zstd/git/blobs/e2173afb0a8b0c8c070033ac404f830157c27c6a"
+    },
+    {
+      "bytes": 15170,
+      "family": "markup",
+      "file": "petclinic-pom.xml",
+      "role": "held-out",
+      "selection": "whole file",
+      "sha256": "42f37b3bd06f0c9bcce21aae6b6e573532a183367749745c3771fe581c81b87f",
+      "source": "https://api.github.com/repos/spring-projects/spring-petclinic/git/blobs/0e4628fe12dd286c79f3d0840e95de05208166c0"
+    },
+    {
+      "bytes": 171239,
+      "family": "logs",
+      "file": "apache-2k.log",
+      "role": "held-out",
+      "selection": "whole file",
+      "sha256": "c7efa3eb686e3a96bd2f8f4457b2a7887e9cf2f3649327f1b4e87af841363ce8",
+      "source": "https://api.github.com/repos/logpai/loghub/git/blobs/dd8a218ed474579f146960846f45a50f55ca0de0"
+    },
+    {
+      "bytes": 287848,
+      "family": "logs",
+      "file": "hdfs-2k.log",
+      "role": "held-out",
+      "selection": "whole file",
+      "sha256": "7c967000980c086ed55fa6544ba4f05fe66d44622795e890c68caf8bbb635035",
+      "source": "https://api.github.com/repos/logpai/loghub/git/blobs/08f7fd73e8cc48ad3fa6a6a7ae97a726a6e66634"
+    },
+    {
+      "bytes": 772386,
+      "family": "prose",
+      "file": "pride-and-prejudice.txt",
+      "role": "held-out",
+      "selection": "whole file",
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+      "source": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt"
+    }
+  ],
+  "protocol": "all eight Canterbury text members plus three supplementary development files; six fresh held-out files reserved until v2 freeze"
+}

@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 51976,
+      "sha256": "3a5daf29305ed3d3199abeb2df8ca194c5f9c906cb58dbc60063b06e15ef0253"
+    },
+    "v1": {
+      "bytes": 47543,
+      "sha256": "abd943fe313b7de0eb5fee78762bbe9a87b8d5b823fc856e6697a964312c203b"
+    },
+    "xz": {
+      "bytes": 52080,
+      "sha256": "41b8209699b1799508d43fc4621a3dc2d4436934cc65c4a0ccadb75d7545cbb1"
+    },
+    "zstd": {
+      "bytes": 52905,
+      "sha256": "065fdfc4cf3cce71b35cb48d6222d9a4114b0986308df832405de8c7638f480b"
+    }
+  },
+  "author": "Wu Cheng'en",
+  "body_bytes": 2243462,
+  "body_end": 2244313,
+  "body_start": 851,
+  "bytes": 131072,
+  "era": "16th century",
+  "file": "pg23962.txt",
+  "group": "fiction",
+  "id": "pg23962",
+  "language": "zh",
+  "pg": 23962,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 1187268,
+  "sample_start_in_body": 1056196,
+  "sha256": "5ee96be137750de06640115146ba586158603f79459c332b89c194d1080e30b7",
+  "source_sha256": "bd18088ccb70d3164e3a4bc9805a6ea72095d6cc3891e4f172ed0a3d281292bb",
+  "source_url": "https://www.gutenberg.org/ebooks/23962.txt.utf-8",
+  "title": "Journey to the West (original Chinese)"
+}

@@ -1,0 +1,26 @@
+{
+  "batch": 58,
+  "codec": "brotli-q11",
+  "direction": "decode",
+  "file": "asyoulik.txt",
+  "input_bytes": 125179,
+  "mb_per_second": 180.93959029115794,
+  "median_seconds": 0.0006918275862047047,
+  "memory_after": {
+    "peak_working_set_bytes": 26005504,
+    "private_bytes": 15327232,
+    "working_set_bytes": 26005504
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25473024,
+    "private_bytes": 14938112,
+    "working_set_bytes": 25473024
+  },
+  "samples_seconds": [
+    0.00048187931039639554,
+    0.0006591206896199106,
+    0.0006918275862047047,
+    0.0008483448276318336,
+    0.0008119844828013748
+  ]
+}

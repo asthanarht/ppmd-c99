@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\grammar.lsp.v1.bin",
+  "archive_bytes": 1279,
+  "archive_sha256": "ccb84d003e87bce3adf99051f8f6862297aa29a4405d322d38f02faa673b7a69",
+  "baselines": {
+    "brotli-q11": 1125,
+    "xz-9": 1292,
+    "zstd-19": 1215
+  },
+  "bytes": 3721,
+  "decode_ms_median": 44.632,
+  "decode_ms_samples": [
+    44.63209999812534,
+    54.21629999909783,
+    31.258099996193778
+  ],
+  "encode_ms": 54.885,
+  "family": "source",
+  "file": "grammar.lsp",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "1b0805dfc0ae706b35aac2bb4e15f02485efd24dda5dbd29de7b2f84d1a88c15",
+  "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz",
+  "source_sha256": "1b0805dfc0ae706b35aac2bb4e15f02485efd24dda5dbd29de7b2f84d1a88c15",
+  "version": "v1"
+}

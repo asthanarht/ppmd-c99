@@ -1,0 +1,10 @@
+test_actual_capacity_reset (test_prose_study.NativeV1Tests.test_actual_capacity_reset) ... ok
+test_edges_and_cross_decode (test_prose_study.NativeV1Tests.test_edges_and_cross_decode) ... ok
+test_malformed_and_bounds (test_prose_study.NativeV1Tests.test_malformed_and_bounds) ... ok
+test_seeded_mutation_stress (test_prose_study.NativeV1Tests.test_seeded_mutation_stress) ... ok
+test_independent_concurrent_calls (test_prose_study.NativeV1Tests.test_independent_concurrent_calls) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 32.297s
+
+OK

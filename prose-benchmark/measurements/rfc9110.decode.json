@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "decode",
+  "id": "rfc9110",
+  "mb_s": 4.32378225421501,
+  "median_seconds": 0.03031419999751961,
+  "memory_after": {
+    "peak_working_set_bytes": 37031936,
+    "private_bytes": 20164608,
+    "working_set_bytes": 32083968
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29360128,
+    "private_bytes": 17448960,
+    "working_set_bytes": 29360128
+  },
+  "samples_seconds": [
+    0.03031419999751961,
+    0.03820399999676738,
+    0.0402410000024247,
+    0.024899800002458505,
+    0.025812300002144184
+  ]
+}

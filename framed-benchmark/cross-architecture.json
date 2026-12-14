@@ -1,0 +1,13 @@
+{
+  "file": "pg23962.txt",
+  "bytes": 2243462,
+  "x64_arm64_framed_identical": true,
+  "archive_sha256": "d711926f8e1a6d9cd29a6dabe986667d75f6d85065370ec98ebdaca1a24c3fc0",
+  "single_and_mt_zstd_book_hashes_identical": [
+    "pg2701.txt",
+    "pg145.txt",
+    "pg2000.txt",
+    "pg23962.txt",
+    "pg2600.txt"
+  ]
+}

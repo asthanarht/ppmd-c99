@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "decode",
+  "id": "pg1228",
+  "mb_s": 3.832200872290029,
+  "median_seconds": 0.034202800001366995,
+  "memory_after": {
+    "peak_working_set_bytes": 37711872,
+    "private_bytes": 20439040,
+    "working_set_bytes": 32358400
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29401088,
+    "private_bytes": 17489920,
+    "working_set_bytes": 29401088
+  },
+  "samples_seconds": [
+    0.031215299997711554,
+    0.0284142000018619,
+    0.040382200000749435,
+    0.03708610000467161,
+    0.034202800001366995
+  ]
+}

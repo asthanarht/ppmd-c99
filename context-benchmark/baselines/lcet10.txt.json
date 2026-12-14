@@ -1,0 +1,26 @@
+{
+  "archives": [
+    {
+      "bytes": 113416,
+      "codec": "brotli-q11",
+      "path": "baselines\\lcet10.txt.brotli-q11.br",
+      "sha256": "b56d9bf94d1dfb8887cccad5892a428afb5f695be501c8138ca6683a89161e6e",
+      "version": "brotli 1.2.1"
+    },
+    {
+      "bytes": 121340,
+      "codec": "zstd-19",
+      "path": "baselines\\lcet10.txt.zstd-19.zst",
+      "sha256": "7e93f47cde38d91d675ec5d2698ef1bafa3d1f2dd4291984856d8cda0404c0a9",
+      "version": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+    },
+    {
+      "bytes": 119500,
+      "codec": "xz-9",
+      "path": "baselines\\lcet10.txt.xz-9.xz",
+      "sha256": "b0d53c1acdea8cdd873eafc5d9e0ad1159916394769a6f3898ae496e06690f1f",
+      "version": "Python 3.12.10 liblzma; XZ preset 9 CRC64"
+    }
+  ],
+  "source_sha256": "5314ba1dbb03f471df88bec6cd120a938ef60d0fd3511c5c1dce61bf7463245f"
+}

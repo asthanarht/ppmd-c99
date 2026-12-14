@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "$WORKSPACE\benchmark_scaling.py", line 158, in <module>
+    main()
+  File "$WORKSPACE\benchmark_scaling.py", line 147, in main
+    stage("trial", "done", name=name, trial=number, archive_bytes=archive.stat().st_size,
+TypeError: stage() got multiple values for argument 'name'

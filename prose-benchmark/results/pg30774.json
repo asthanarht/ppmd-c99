@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 21918,
+      "sha256": "c1094db493069b0e6335a566805ee5b0039fb0021cef626792aaf7abeb6858c8"
+    },
+    "v1": {
+      "bytes": 20676,
+      "sha256": "d54415a2342d3fc84f60172d8505cf2ac1262b3241123f46d79853a2fab2bc2c"
+    },
+    "xz": {
+      "bytes": 22436,
+      "sha256": "4c12d154dd63c3166ee8236a8225334328f2a15660400afdcef46a9d89235354"
+    },
+    "zstd": {
+      "bytes": 23196,
+      "sha256": "bcad2cc98b8d9c5264a68aa92dda2f120c2da62a5fd7f5f51f3677a660e4c04b"
+    }
+  },
+  "author": "Pavel Natanovich Apostol",
+  "body_bytes": 82184,
+  "body_end": 83412,
+  "body_start": 1228,
+  "bytes": 82184,
+  "era": "early 20th-century author/editor",
+  "file": "pg30774.txt",
+  "group": "historical-prose",
+  "id": "pg30774",
+  "language": "ru",
+  "pg": 30774,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 82184,
+  "sample_start_in_body": 0,
+  "sha256": "2ade489275a6aa910f91a8c4360e009603562bfae07c5c1ee4606454f088c590",
+  "source_sha256": "46aa60d1dd9d3145748e1040e67c51f212fac3c3e5be6e6096fd0359e99a92a8",
+  "source_url": "https://www.gutenberg.org/ebooks/30774.txt.utf-8",
+  "title": "Moscovia in foreign accounts, 16th-17th centuries (Russian)"
+}

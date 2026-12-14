@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "encode",
+  "id": "pg84",
+  "mb_s": 3.328702798752547,
+  "median_seconds": 0.039376299995637964,
+  "memory_after": {
+    "peak_working_set_bytes": 38367232,
+    "private_bytes": 17391616,
+    "working_set_bytes": 29319168
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29036544,
+    "private_bytes": 17129472,
+    "working_set_bytes": 29036544
+  },
+  "samples_seconds": [
+    0.0423921000037808,
+    0.04101259999879403,
+    0.039376299995637964,
+    0.03815359999862267,
+    0.03698660000372911
+  ]
+}

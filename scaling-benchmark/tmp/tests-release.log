@@ -1,0 +1,10 @@
+test_large_frames_and_worker_identity (test_scaling.ScalingTests.test_large_frames_and_worker_identity) ... ok
+test_legacy_block_identity (test_scaling.ScalingTests.test_legacy_block_identity) ... ok
+test_random_stream_buffer_and_reset_boundaries (test_scaling.ScalingTests.test_random_stream_buffer_and_reset_boundaries) ... ok
+test_stream_corruption_and_no_overwrite (test_scaling.ScalingTests.test_stream_corruption_and_no_overwrite) ... ok
+test_stream_payload_matches_monolithic_blocks (test_scaling.ScalingTests.test_stream_payload_matches_monolithic_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 38.096s
+
+OK

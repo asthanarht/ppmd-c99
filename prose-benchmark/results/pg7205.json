@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 45461,
+      "sha256": "1b5e33189609883a9125149d53ec7367e19999f2595db61622441f7174bb93c5"
+    },
+    "v1": {
+      "bytes": 40272,
+      "sha256": "8725a90da1773bb419db2b76ae1dd8963ed26cf69b7fc9b8bceb6bef9514dc88"
+    },
+    "xz": {
+      "bytes": 45896,
+      "sha256": "b01155058257d4d4584e74de83b632c7bf6f3eddaf4dc9faad95a478335e75d2"
+    },
+    "zstd": {
+      "bytes": 46333,
+      "sha256": "3a6194914c12f644ba4787f551ae37f0a6b08a3bd04cd6d10f7489c5dda6de99"
+    }
+  },
+  "author": "Friedrich Nietzsche",
+  "body_bytes": 545380,
+  "body_end": 546358,
+  "body_start": 978,
+  "bytes": 131072,
+  "era": "1883-1885",
+  "file": "pg7205.txt",
+  "group": "science-philosophy",
+  "id": "pg7205",
+  "language": "de",
+  "pg": 7205,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 338226,
+  "sample_start_in_body": 207154,
+  "sha256": "aeafc75d5108910bd88dff2a85056060ecfc52620e17bb6c5a471278cb4f6c93",
+  "source_sha256": "4f71adfeeb39e64055acc2fc3f58964cf39f03d27bf2264d25313bc45d8658ec",
+  "source_url": "https://www.gutenberg.org/ebooks/7205.txt.utf-8",
+  "title": "Also sprach Zarathustra"
+}

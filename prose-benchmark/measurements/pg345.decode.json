@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "decode",
+  "id": "pg345",
+  "mb_s": 3.6895499531845677,
+  "median_seconds": 0.03552520000084769,
+  "memory_after": {
+    "peak_working_set_bytes": 37806080,
+    "private_bytes": 18276352,
+    "working_set_bytes": 30105600
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29417472,
+    "private_bytes": 17510400,
+    "working_set_bytes": 29417472
+  },
+  "samples_seconds": [
+    0.03552520000084769,
+    0.03380509999988135,
+    0.03622370000084629,
+    0.03530579999642214,
+    0.040065499997581355
+  ]
+}

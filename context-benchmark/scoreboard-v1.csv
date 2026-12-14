@@ -1,0 +1,12 @@
+role,family,file,input_bytes,v1_bytes,v2_bytes,brotli_q11_bytes,zstd_19_bytes,xz_9_bytes,v1_decode_ms,v2_decode_ms
+development,prose,alice29.txt,152089,42655,,46487,49215,48492,2559.554,
+development,prose,asyoulik.txt,125179,39053,,42713,45141,44536,2136.41,
+development,markup,cp.html,24603,7771,,6895,7717,7644,450.128,
+development,source,fields.c,11150,3086,,2717,3019,3028,178.228,
+development,source,grammar.lsp,3721,1279,,1125,1215,1292,44.632,
+development,prose,lcet10.txt,426754,107139,,113416,121340,119500,6797.741,
+development,prose,plrabn12.txt,481861,139726,,163267,167442,165412,8452.73,
+development,markup,xargs.1,4227,1694,,1464,1728,1812,95.48,
+development,source,python-json-decoder.py,12525,3630,,3098,3470,3536,226.34,
+development,markup,maven-pom.xml,28489,5376,,4207,4811,4848,438.087,
+development,logs,nginx-1024.jsonl,238963,9693,,6339,6467,7688,2135.932,

@@ -1,0 +1,39 @@
+{
+  "baseline_machines": {
+    "brotli": 43620,
+    "xz": 34404,
+    "zstd": 34404
+  },
+  "baseline_sha256": {
+    "brotli": "6eba0fadf385a6ae24eb6b155f1031ca1fed2d33f44c545e9fc0f4bdd8fbb481",
+    "xz": "a12a6d835f7a6badc2d67969592fb195b4fca123d727eba596ce89c3a09e1e2f",
+    "zstd": "8076aae03feac7c66b319579e82172eed168deed2a3f25e5e2d3c60f55e84111"
+  },
+  "baseline_versions": {
+    "brotli": "brotli 1.2.1",
+    "xz": "xz (XZ Utils) 5.8.5\r\nliblzma 5.8.5",
+    "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+  },
+  "frozen_at_utc": "2026-12-14T06:50:20.664882+00:00",
+  "note": "Baseline CLIs measure archive sizes only; no emulated CLI timing is reported.",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "source_sha256": {
+    "analyze_prose.py": "728df43d15c758e4bf02bb2db684c1b4a24d24e30d9d18f5d1d11042488a506a",
+    "benchmark_contexts.py": "151bede69b858501a1fdfc12b66ea4c9674ba6c9b5e09f88d28f2d39b5b6ea15",
+    "benchmark_native.py": "ddc0df5abce95d3739c869726d706b99f68ba4beabd269268997eaae4b748d8c",
+    "benchmark_prose.py": "5a1432c0e6d7db59670c6752b547f58d00d72cb3ffd0680f25b8ead2f64c794d",
+    "context_v1.py": "3c08d6630fae3c27e1d1f61aec48c1f4e28329bf0a29a4f4a1d9d2609a58b9ca",
+    "context_v1_cli.c": "7092ffa85f1c8d8ba2fe8b7ae02f0341d1b116be664cf6e6a326ea384036c339",
+    "context_v1_native.c": "6bd6b371050910e3a8b03f0471ce54c1055d3702be963a8ecd673744aadf4059",
+    "fetch_prose_corpus.py": "487ade3eebacd2ef74c362f5620ab6ff377bc5c3aad9ca6c300fb9b4d9b5e7ad",
+    "native_baselines.py": "524321fc9d6029fc6d8a781aca1b25a5438a369e38d0ff039be8ac389724db1a",
+    "native_context.py": "3b1b3fef5e0a7c450fa67bffa20331529664c20e02e7435b607a0e8c691d202a",
+    "native_v1.py": "cf82e036ff9d5263cba24dbb699d615fbb3597371e0117692c87f80ba5c73c38",
+    "prose-benchmark/bin/context_v1.dll": "90175c53585cdd8c79096b94e330e2bd7d1c00cc1a478bcb0b322818cefa91f7",
+    "prose-benchmark/bin/ctx1.exe": "6236986ea8933cc379b8447f7ba7b83723b678f1102ebd13323a91f1140dd5ac",
+    "prose-benchmark/bin/ctx1.x64.exe": "a0d2d7f788ed7f0e42e3b43f15164f92fe7b8367b4a50f725e2639c198938d77",
+    "prose_statistics.py": "994ca8b0311534ca40bd9ba743ea3c3c156f723809365cc319e483889c2c4bc2"
+  },
+  "timed_machine": 43620
+}

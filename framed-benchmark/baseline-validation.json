@@ -1,0 +1,8 @@
+{
+  "native_library_version": "1.5.7",
+  "standard_cli_q19_identity": true,
+  "file": "pg2701.txt",
+  "bytes": 416398,
+  "sha256": "ca22c2d0b7eb7e2b5d5d424d7fc2d009f308df507d6e1dee2ff7ad859ba612bc",
+  "multiworker_support": true
+}

@@ -1,0 +1,83 @@
+{
+  "corpus_bytes": 56077044,
+  "corpus_sha256": "4d5d4124660191520581a86122061f2a8b78b4f2552e2ad308e1bf29aef30436",
+  "source_sha256": {
+    "context_v1_native.c": "6bd6b371050910e3a8b03f0471ce54c1055d3702be963a8ecd673744aadf4059",
+    "context_v1_framed.c": "9c1b59d3364fc178cded6444235b5f502d22f8a6aba5b9362df2813e74665764",
+    "generate_scaling_sources.py": "18f228052d92eef5b199c821f4f426a0960baebf58a6f0a27399f18ea8372079",
+    "context_scaling_core.c": "43ec96194b7b81a61ea752c47823ebf4e84a1f74eaade4a0b1b0a904a26c6045",
+    "context_scaling_framed.c": "8b3466852134678bda2d776cd8e878efc10a461549cb045df47eddd5bdc1fb39",
+    "context_scaling_stream.c": "26de26da872ac9cc0d49f269857189c9f653d68de8273e332984cff5d4c15d20",
+    "scaling_plan.md": "a76044263ab189317267a63c8bfffde876c6740be4d010e64de3adb682d74312",
+    "benchmark_scaling.py": "227692ddf4f28da4b8ccc5cb71a00ad5e52de714f9eb3a06d9f2e7552bb5ccb1",
+    "benchmark_framed.py": "292b74d1bd04f9e2b5e38484f064a8abed82425133ac852a598f2117eeffae2e",
+    "prepare_framed_corpus.py": "20e3a5d4c4ebd4eddd72030daa7feb85e1d1cea568d3d0b971218af26767cfe2",
+    "test_scaling.py": "1c22f8e83e6426b4e50a151b77621d38024a38574baa5384963bcd12ad54224d"
+  },
+  "binary_sha256": {
+    "ctx1-scale.exe": "bda9bf248525f6945c604dc5a8730a7123562f23fc136121463929de6ea784f8",
+    "ctx1-stream.exe": "c7bb7b835d183225f8b2deead6220436a3c98649b2ad9beb6a0a4bed41c6b999",
+    "scaling-core.dll": "38e941cfa8a5993949a4fd85b04f4884ca352aea541645ee36ba23474d3ec42a"
+  },
+  "machines": {
+    "ctx1-scale.exe": 43620,
+    "ctx1-stream.exe": 43620,
+    "scaling-core.dll": 43620
+  },
+  "configurations": [
+    {
+      "name": "frame-128-t1",
+      "kib": 128,
+      "workers": 1
+    },
+    {
+      "name": "frame-128-t12",
+      "kib": 128,
+      "workers": 12
+    },
+    {
+      "name": "frame-512-t12",
+      "kib": 512,
+      "workers": 12
+    },
+    {
+      "name": "frame-1024-t12",
+      "kib": 1024,
+      "workers": 12
+    },
+    {
+      "name": "frame-2048-t12",
+      "kib": 2048,
+      "workers": 12
+    },
+    {
+      "name": "frame-4096-t12",
+      "kib": 4096,
+      "workers": 12
+    },
+    {
+      "name": "continuous-t1",
+      "kib": null,
+      "workers": 1
+    }
+  ],
+  "repeats": 3,
+  "baselines": {
+    "brotli-q11": {
+      "bytes": 15262990,
+      "sha256": "4abc09f7e8240ccaea099d7e4a252357dd88ce21aec4cc0dcfca07641a29edfe",
+      "source": "framed-benchmark\\archives\\multilingual-complete.txt.brotli-q11.br"
+    },
+    "zstd-19-t1": {
+      "bytes": 15470843,
+      "sha256": "93422cf8c5b5f6d612e8762962289894779a93db938745392db79aa826f99305",
+      "source": "framed-benchmark\\archives\\multilingual-complete.txt.zstd-19-t1.zst"
+    }
+  },
+  "order_seed": 56077044,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "logical_cpus": 12,
+  "method": "Fresh native processes, interleaved trial order; median end-to-end wall rates and maximum lifetime native-process peak working set. Same method as framed study, no host-Python RAM.",
+  "caching": "Shared machine; no affinity, frequency control or cache flush.",
+  "interpretation": "Only frame/history boundaries change. The existing capacity-triggered global clears remain enabled; no guarantee of monotonic archive sizes or a crossover."
+}

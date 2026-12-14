@@ -1,0 +1,26 @@
+{
+  "batch": 21,
+  "codec": "ctx2-c99",
+  "direction": "decode",
+  "file": "zstd-entropy-common.c",
+  "input_bytes": 13308,
+  "mb_per_second": 4.785976425288382,
+  "median_seconds": 0.0027806238095287143,
+  "memory_after": {
+    "peak_working_set_bytes": 27537408,
+    "private_bytes": 16805888,
+    "working_set_bytes": 27275264
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25149440,
+    "private_bytes": 14663680,
+    "working_set_bytes": 25149440
+  },
+  "samples_seconds": [
+    0.0027806238095287143,
+    0.0027121952381483944,
+    0.0031461428571631024,
+    0.002782238095061898,
+    0.002657823809602719
+  ]
+}

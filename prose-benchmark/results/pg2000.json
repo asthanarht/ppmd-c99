@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 44762,
+      "sha256": "e77e990c59ebcecbf9d6461cd1fc726dc42e7db1135f3f09a77287a37777504d"
+    },
+    "v1": {
+      "bytes": 40317,
+      "sha256": "a42f9629e00f0b64d4897a8964ef872d498370de5755a127383f66add0225253"
+    },
+    "xz": {
+      "bytes": 45720,
+      "sha256": "d7e3447e86de1c79f6ff50890308b992d8dd59b8c737a2f921e6b4cf00ebe9f0"
+    },
+    "zstd": {
+      "bytes": 46295,
+      "sha256": "7d8b593225d4831ee9b403558aa0fa9271855b26415a314ed3093dbbf5739144"
+    }
+  },
+  "author": "Miguel de Cervantes",
+  "body_bytes": 2205975,
+  "body_end": 2206879,
+  "body_start": 904,
+  "bytes": 131072,
+  "era": "1605-1615",
+  "file": "pg2000.txt",
+  "group": "fiction",
+  "id": "pg2000",
+  "language": "es",
+  "pg": 2000,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 1168523,
+  "sample_start_in_body": 1037451,
+  "sha256": "79b4c73e5af1d462ebe4ae458c4648998ddd349da02be1c42038212806558535",
+  "source_sha256": "8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321",
+  "source_url": "https://www.gutenberg.org/ebooks/2000.txt.utf-8",
+  "title": "Don Quijote"
+}

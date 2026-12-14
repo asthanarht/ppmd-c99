@@ -1,0 +1,26 @@
+{
+  "batch": 8,
+  "codec": "zstd-19",
+  "direction": "encode",
+  "file": "python-html-parser.py",
+  "input_bytes": 17054,
+  "mb_per_second": 2.065508497076495,
+  "median_seconds": 0.008256562499809661,
+  "memory_after": {
+    "peak_working_set_bytes": 26243072,
+    "private_bytes": 15765504,
+    "working_set_bytes": 26243072
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25366528,
+    "private_bytes": 14848000,
+    "working_set_bytes": 25366528
+  },
+  "samples_seconds": [
+    0.008694687499883003,
+    0.009411612500116462,
+    0.008256562499809661,
+    0.007168475000071339,
+    0.007163037499594793
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "batch": 331,
+  "codec": "brotli-q11",
+  "direction": "decode",
+  "file": "petclinic-pom.xml",
+  "input_bytes": 15170,
+  "mb_per_second": 288.83104785056724,
+  "median_seconds": 5.252205437362993e-05,
+  "memory_after": {
+    "peak_working_set_bytes": 26316800,
+    "private_bytes": 15679488,
+    "working_set_bytes": 26316800
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25296896,
+    "private_bytes": 14770176,
+    "working_set_bytes": 25296896
+  },
+  "samples_seconds": [
+    4.066072509545282e-05,
+    4.468640484273845e-05,
+    5.363262840722521e-05,
+    5.252205437362993e-05,
+    6.577220544999105e-05
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 44244,
+      "sha256": "b24e16313f1012ee8c76ece43a4497bbe0e110d1eef2d6a65eca12da679d75a7"
+    },
+    "v1": {
+      "bytes": 39279,
+      "sha256": "30511c91427fdea7e62c41997265633b8e879ddebe39598916a67c7e9d5e6366"
+    },
+    "xz": {
+      "bytes": 44908,
+      "sha256": "07bb3babb2609ad2557ad4445090ed66d29670067ffabb171c06e2873bce0842"
+    },
+    "zstd": {
+      "bytes": 45405,
+      "sha256": "3cbcdaf3939041c1b49bf36ef1c2168e4697ea3cc03ef132936533d1b01c02d7"
+    }
+  },
+  "author": "Voltaire",
+  "body_bytes": 214341,
+  "body_end": 215210,
+  "body_start": 869,
+  "bytes": 131071,
+  "era": "1759",
+  "file": "pg4650.txt",
+  "group": "fiction",
+  "id": "pg4650",
+  "language": "fr",
+  "pg": 4650,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 172706,
+  "sample_start_in_body": 41635,
+  "sha256": "3e9b7222688e4b961cd5bee787ff16948b3ce683751db9c5e77388f390531746",
+  "source_sha256": "1cc10ab3268a76aa01bd3f9722ae2ae0e5e36b869a18b0bb0832b75bc0327806",
+  "source_url": "https://www.gutenberg.org/ebooks/4650.txt.utf-8",
+  "title": "Candide"
+}

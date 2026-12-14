@@ -1,0 +1,26 @@
+{
+  "batch": 298,
+  "codec": "brotli-q11",
+  "direction": "decode",
+  "file": "fields.c",
+  "input_bytes": 11150,
+  "mb_per_second": 184.04843413532905,
+  "median_seconds": 6.058187917970284e-05,
+  "memory_after": {
+    "peak_working_set_bytes": 26157056,
+    "private_bytes": 15511552,
+    "working_set_bytes": 26157056
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25546752,
+    "private_bytes": 15007744,
+    "working_set_bytes": 25546752
+  },
+  "samples_seconds": [
+    7.826879192979681e-05,
+    5.255469798630779e-05,
+    6.058187917970284e-05,
+    6.436711409083887e-05,
+    5.688087248744212e-05
+  ]
+}

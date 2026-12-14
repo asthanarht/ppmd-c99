@@ -1,0 +1,26 @@
+{
+  "batch": 592,
+  "codec": "zstd-19",
+  "direction": "decode",
+  "file": "xargs.1",
+  "input_bytes": 4227,
+  "mb_per_second": 287.10234063389083,
+  "median_seconds": 1.4722972967295366e-05,
+  "memory_after": {
+    "peak_working_set_bytes": 25448448,
+    "private_bytes": 14925824,
+    "working_set_bytes": 25448448
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25288704,
+    "private_bytes": 14766080,
+    "working_set_bytes": 25288704
+  },
+  "samples_seconds": [
+    1.4719087839448303e-05,
+    1.6527195950058394e-05,
+    1.8643243247179026e-05,
+    1.4641047294611093e-05,
+    1.4722972967295366e-05
+  ]
+}

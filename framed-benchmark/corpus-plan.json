@@ -1,0 +1,49 @@
+{
+  "old_complete_pg_ids": [
+    84,
+    1661,
+    2701,
+    345,
+    174,
+    98,
+    768,
+    76,
+    145,
+    1228,
+    14474,
+    2529,
+    2000,
+    4650,
+    55752,
+    2407,
+    7205,
+    52484,
+    23962,
+    30774
+  ],
+  "new_complete_pg_ids": [
+    100,
+    2600,
+    1184,
+    135,
+    3600,
+    1399,
+    1727,
+    4300,
+    2554,
+    10,
+    25717,
+    28054
+  ],
+  "preprocessing": "Remove Gutenberg wrapper only; retain entire body, byte order, UTF-8 and line endings.",
+  "aggregate": "Concatenate each complete body exactly once, in listed order, separated by one LF.",
+  "individuals": [
+    2701,
+    145,
+    2000,
+    23962,
+    2600
+  ],
+  "minimum_aggregate_bytes": 50000000,
+  "interpretation": "Engineering scale test, not a new held-out or independent statistical study."
+}

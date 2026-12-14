@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "zstd-19",
+  "direction": "encode",
+  "file": "pride-and-prejudice.txt",
+  "input_bytes": 772386,
+  "mb_per_second": 2.2393893813148393,
+  "median_seconds": 0.34490920000098413,
+  "memory_after": {
+    "peak_working_set_bytes": 45289472,
+    "private_bytes": 15323136,
+    "working_set_bytes": 25968640
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 26206208,
+    "private_bytes": 15683584,
+    "working_set_bytes": 26206208
+  },
+  "samples_seconds": [
+    0.34910300000046846,
+    0.37256840000191005,
+    0.32275359999766806,
+    0.32191859999875305,
+    0.34490920000098413
+  ]
+}

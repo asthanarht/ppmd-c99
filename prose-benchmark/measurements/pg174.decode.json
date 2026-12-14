@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "decode",
+  "id": "pg174",
+  "mb_s": 3.026249258330951,
+  "median_seconds": 0.04331169999932172,
+  "memory_after": {
+    "peak_working_set_bytes": 37429248,
+    "private_bytes": 19800064,
+    "working_set_bytes": 31719424
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29057024,
+    "private_bytes": 17149952,
+    "working_set_bytes": 29057024
+  },
+  "samples_seconds": [
+    0.043794199998956174,
+    0.04599009999947157,
+    0.033114699996076524,
+    0.04331169999932172,
+    0.03178219999972498
+  ]
+}

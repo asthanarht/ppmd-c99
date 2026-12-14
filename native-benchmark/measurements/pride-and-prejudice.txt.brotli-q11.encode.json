@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "brotli-q11",
+  "direction": "encode",
+  "file": "pride-and-prejudice.txt",
+  "input_bytes": 772386,
+  "mb_per_second": 0.4183047950501015,
+  "median_seconds": 1.846466999995755,
+  "memory_after": {
+    "peak_working_set_bytes": 46239744,
+    "private_bytes": 15937536,
+    "working_set_bytes": 26914816
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 26210304,
+    "private_bytes": 15679488,
+    "working_set_bytes": 26210304
+  },
+  "samples_seconds": [
+    1.7595260000016424,
+    1.8799432000014349,
+    1.846466999995755,
+    1.8545854999974836,
+    1.7612974000003305
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\hdfs-2k.log.v2.bin",
+  "archive_bytes": 46693,
+  "archive_sha256": "0b62239007ea74231fab444eef02ec1983fc1bb105e14da5c65599ef3c2e55cf",
+  "baselines": {
+    "brotli-q11": 41027,
+    "xz-9": 42768,
+    "zstd-19": 42811
+  },
+  "bytes": 287848,
+  "decode_ms_median": 3780.936,
+  "decode_ms_samples": [
+    3780.9364999993704,
+    3677.0105000032345,
+    3969.2562999989605
+  ],
+  "encode_ms": 3298.568,
+  "family": "logs",
+  "file": "hdfs-2k.log",
+  "role": "held-out",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "7c967000980c086ed55fa6544ba4f05fe66d44622795e890c68caf8bbb635035",
+  "source": "https://api.github.com/repos/logpai/loghub/git/blobs/08f7fd73e8cc48ad3fa6a6a7ae97a726a6e66634",
+  "source_sha256": "7c967000980c086ed55fa6544ba4f05fe66d44622795e890c68caf8bbb635035",
+  "version": "v2"
+}

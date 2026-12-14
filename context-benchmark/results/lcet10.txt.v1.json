@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\lcet10.txt.v1.bin",
+  "archive_bytes": 107139,
+  "archive_sha256": "ee0ec88718cfafffd009e7b58f92a70089a3c7c05da8a202e556088a059c0dfd",
+  "baselines": {
+    "brotli-q11": 113416,
+    "xz-9": 119500,
+    "zstd-19": 121340
+  },
+  "bytes": 426754,
+  "decode_ms_median": 6797.741,
+  "decode_ms_samples": [
+    6603.516800001671,
+    6797.740799993335,
+    6950.042899996333
+  ],
+  "encode_ms": 6061.889,
+  "family": "prose",
+  "file": "lcet10.txt",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "5314ba1dbb03f471df88bec6cd120a938ef60d0fd3511c5c1dce61bf7463245f",
+  "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz",
+  "source_sha256": "5314ba1dbb03f471df88bec6cd120a938ef60d0fd3511c5c1dce61bf7463245f",
+  "version": "v1"
+}

@@ -1,0 +1,12 @@
+test_boundaries_and_thread_identity (test_framed.FramedTests.test_boundaries_and_thread_identity) ... ok
+test_defaults_and_aliases (test_framed.FramedTests.test_defaults_and_aliases) ... ok
+test_frozen_core_unchanged (test_framed.FramedTests.test_frozen_core_unchanged) ... ok
+test_multi_megabyte_and_max_chunk (test_framed.FramedTests.test_multi_megabyte_and_max_chunk) ... ok
+test_no_overwrite_and_invalid_options (test_framed.FramedTests.test_no_overwrite_and_invalid_options) ... ok
+test_python_block_identity_and_utf8_splits (test_framed.FramedTests.test_python_block_identity_and_utf8_splits) ... ok
+test_truncation_checksums_and_framing (test_framed.FramedTests.test_truncation_checksums_and_framing) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 4.675s
+
+OK

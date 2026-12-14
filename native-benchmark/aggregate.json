@@ -1,0 +1,41 @@
+[
+  {
+    "codec": "ctx2-c99",
+    "input_bytes": 2786566,
+    "archive_bytes": 624481,
+    "bpc": 1.79283318607921,
+    "encode_mb_s": 3.9458707048164965,
+    "decode_mb_s": 4.496616039718387,
+    "peak_ram_mb": 45.175,
+    "decode_range_mb_s": [
+      3.607,
+      9.376
+    ]
+  },
+  {
+    "codec": "brotli-q11",
+    "input_bytes": 2786566,
+    "archive_bytes": 668112,
+    "bpc": 1.918094170387495,
+    "encode_mb_s": 0.4309068883686411,
+    "decode_mb_s": 219.4336517336147,
+    "peak_ram_mb": 46.24,
+    "decode_range_mb_s": [
+      122.677,
+      853.8
+    ]
+  },
+  {
+    "codec": "zstd-19",
+    "input_bytes": 2786566,
+    "archive_bytes": 698054,
+    "bpc": 2.004055170414051,
+    "encode_mb_s": 1.8179471925107962,
+    "decode_mb_s": 674.8440375859731,
+    "peak_ram_mb": 45.289,
+    "decode_range_mb_s": [
+      287.102,
+      2614.49
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "batch": 2,
+  "direction": "encode",
+  "id": "pg98",
+  "mb_s": 3.408145674197726,
+  "median_seconds": 0.03845844999887049,
+  "memory_after": {
+    "peak_working_set_bytes": 38715392,
+    "private_bytes": 17551360,
+    "working_set_bytes": 29474816
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29171712,
+    "private_bytes": 17268736,
+    "working_set_bytes": 29171712
+  },
+  "samples_seconds": [
+    0.03031869999904302,
+    0.03545094999935827,
+    0.04026635000263923,
+    0.03845844999887049,
+    0.04085605000000214
+  ]
+}

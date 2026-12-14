@@ -1,0 +1,42 @@
+{
+  "config": {
+    "name": "frame-2048-t12",
+    "kib": 2048,
+    "workers": 12
+  },
+  "trial": 1,
+  "encode": {
+    "command": [
+      "$WORKSPACE\\scaling-benchmark\\bin\\ctx1-scale.exe",
+      "encode",
+      "--threads",
+      "12",
+      "--chunk-kib",
+      "2048",
+      "$WORKSPACE\\framed-benchmark\\corpus\\multilingual-complete.txt",
+      "$WORKSPACE\\scaling-benchmark\\tmp\\frame-2048-t12.1.encoded"
+    ],
+    "wall_seconds": 2.6569547000035527,
+    "peak_working_set_bytes": 190570496,
+    "stdout": "",
+    "stderr": "ctx1f: encode original=56077044 frames=27 workers=12 capacity_resets=1\r\n"
+  },
+  "decode": {
+    "command": [
+      "$WORKSPACE\\scaling-benchmark\\bin\\ctx1-scale.exe",
+      "decode",
+      "--threads",
+      "12",
+      "$WORKSPACE\\scaling-benchmark\\archives\\frame-2048-t12.bin",
+      "$WORKSPACE\\scaling-benchmark\\tmp\\frame-2048-t12.1.decoded"
+    ],
+    "wall_seconds": 2.155803100002231,
+    "peak_working_set_bytes": 189067264,
+    "stdout": "",
+    "stderr": "ctx1f: decode original=56077044 frames=27 workers=12 capacity_resets=1\r\n"
+  },
+  "archive_bytes": 14431695,
+  "archive_sha256": "49673b8eddd2ad743428586cdda44bf7c6b414eea407d69613ddbed94675318c",
+  "restored_sha256": "4d5d4124660191520581a86122061f2a8b78b4f2552e2ad308e1bf29aef30436",
+  "capacity_resets": 1
+}

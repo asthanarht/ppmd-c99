@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\python-html-parser.py.v1.bin",
+  "archive_bytes": 4400,
+  "archive_sha256": "00851074fe8ff492d252c46391f27c8a9f0e081c0e5499fe0cefbc98c10c22b8",
+  "baselines": {
+    "brotli-q11": 3848,
+    "xz-9": 4332,
+    "zstd-19": 4320
+  },
+  "bytes": 17054,
+  "decode_ms_median": 264.446,
+  "decode_ms_samples": [
+    259.0577000009944,
+    271.14630000141915,
+    264.4462000025669
+  ],
+  "encode_ms": 209.09,
+  "family": "source",
+  "file": "python-html-parser.py",
+  "role": "held-out",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "ab5a0a2fce2bec75d969dbe057b490ef574f9ac57cce9e0eaaf7a220b301e838",
+  "source": "https://api.github.com/repos/python/cpython/git/blobs/13c95c34e505c8958444799fbafa83e774669fb1",
+  "source_sha256": "ab5a0a2fce2bec75d969dbe057b490ef574f9ac57cce9e0eaaf7a220b301e838",
+  "version": "v1"
+}

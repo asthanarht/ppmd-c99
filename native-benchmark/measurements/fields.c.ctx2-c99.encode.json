@@ -1,0 +1,26 @@
+{
+  "batch": 21,
+  "codec": "ctx2-c99",
+  "direction": "encode",
+  "file": "fields.c",
+  "input_bytes": 11150,
+  "mb_per_second": 3.9390146656635623,
+  "median_seconds": 0.0028306571430654175,
+  "memory_after": {
+    "peak_working_set_bytes": 27381760,
+    "private_bytes": 16609280,
+    "working_set_bytes": 26955776
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25112576,
+    "private_bytes": 14622720,
+    "working_set_bytes": 25112576
+  },
+  "samples_seconds": [
+    0.0028306571430654175,
+    0.003104485714478263,
+    0.0028098333333175453,
+    0.003309328571222501,
+    0.0023841428573221145
+  ]
+}

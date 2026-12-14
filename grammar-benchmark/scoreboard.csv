@@ -1,0 +1,4 @@
+role,source,input_bytes,grammar_bytes,context_only_bytes,brotli_q11_bytes,zstd_19_bytes,grammar_decode_ms_median
+development,asyoulik.txt,125179,40317,39053,42713,45141,2957.348
+held-out,plrabn12.txt,481861,143087,139726,163267,167442,4908.266
+diagnostic,alice29.txt,152089,43330,42655,46487,49215,2595.157

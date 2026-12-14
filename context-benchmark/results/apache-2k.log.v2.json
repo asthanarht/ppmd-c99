@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\apache-2k.log.v2.bin",
+  "archive_bytes": 8310,
+  "archive_sha256": "400cd8daa1e6252cb3ed98259d3b76708bc5c73360236b77eeab1d58f3c724b5",
+  "baselines": {
+    "brotli-q11": 6705,
+    "xz-9": 7236,
+    "zstd-19": 7165
+  },
+  "bytes": 171239,
+  "decode_ms_median": 1627.422,
+  "decode_ms_samples": [
+    1627.4223000000347,
+    1682.2156999987783,
+    1609.2979000022751
+  ],
+  "encode_ms": 1622.427,
+  "family": "logs",
+  "file": "apache-2k.log",
+  "role": "held-out",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "c7efa3eb686e3a96bd2f8f4457b2a7887e9cf2f3649327f1b4e87af841363ce8",
+  "source": "https://api.github.com/repos/logpai/loghub/git/blobs/dd8a218ed474579f146960846f45a50f55ca0de0",
+  "source_sha256": "c7efa3eb686e3a96bd2f8f4457b2a7887e9cf2f3649327f1b4e87af841363ce8",
+  "version": "v2"
+}

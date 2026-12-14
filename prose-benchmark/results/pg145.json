@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 43968,
+      "sha256": "1529b75eab79def1cbe365c154fef02468cd2cd6305eb5644a62781394169490"
+    },
+    "v1": {
+      "bytes": 40761,
+      "sha256": "f3de98f6547ea2bbbb6c2b4ed23f2bb7b23fcef327a5d17347a6a9f589c4fb79"
+    },
+    "xz": {
+      "bytes": 46844,
+      "sha256": "e9600f21feea16139d078b820ac5ff99713ebad4d51e66bc16dc14617c64349e"
+    },
+    "zstd": {
+      "bytes": 47168,
+      "sha256": "4dd988c75a1be9fcabbe3351e705620e9de10688d045336516fc7c03237bf4b4"
+    }
+  },
+  "author": "George Eliot",
+  "body_bytes": 1845984,
+  "body_end": 1846786,
+  "body_start": 802,
+  "bytes": 131072,
+  "era": "1871-1872",
+  "file": "pg145.txt",
+  "group": "fiction",
+  "id": "pg145",
+  "language": "en",
+  "pg": 145,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 988528,
+  "sample_start_in_body": 857456,
+  "sha256": "a83beba3e6fab339d7198577b0ac21d2c187a16fc860b46cb0618291a8fbc5f3",
+  "source_sha256": "dc2e0107e6ae07e8e33da934b2ec4e8e600826a2e0cd48df265119cd02e5fb50",
+  "source_url": "https://www.gutenberg.org/ebooks/145.txt.utf-8",
+  "title": "Middlemarch"
+}

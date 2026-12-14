@@ -1,0 +1,8 @@
+{
+  "reason": "Correct stage logger argument collision after first fully saved trial; no timed code, configurations, codec binary or model changed.",
+  "old_harness_sha256": "2b446d5a69fa137c1144961841f812e075733ffe52d2c1f69ccbcc73717f6865",
+  "new_harness_sha256": "227692ddf4f28da4b8ccc5cb71a00ad5e52de714f9eb3a06d9f2e7552bb5ccb1",
+  "retained_trial_files": [
+    "frame-128-t1.1.json"
+  ]
+}

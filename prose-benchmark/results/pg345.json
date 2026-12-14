@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 43509,
+      "sha256": "9b4c13d3e71a915300b30a6d4241a0b2ee922dca9e0edd0ab5e533da509e7904"
+    },
+    "v1": {
+      "bytes": 39827,
+      "sha256": "6bea9ff8ce6de0461d8dc6b08ffa58210d4c7b4bb6117bf014ca3ce2e559425e"
+    },
+    "xz": {
+      "bytes": 45720,
+      "sha256": "139c75977984894559679139a181bd117d3c7351752b0ed217e012d9c0155d06"
+    },
+    "zstd": {
+      "bytes": 46368,
+      "sha256": "1829e2a2a0dfbddc5d5cde96f6c1169e986ab7ad37d7110e38acbf903de8b1bd"
+    }
+  },
+  "author": "Bram Stoker",
+  "body_bytes": 870589,
+  "body_end": 871454,
+  "body_start": 865,
+  "bytes": 131072,
+  "era": "1897",
+  "file": "pg345.txt",
+  "group": "fiction",
+  "id": "pg345",
+  "language": "en",
+  "pg": 345,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 500830,
+  "sample_start_in_body": 369758,
+  "sha256": "4793ecda17b58ad608ceefc967e47849f1b573c39ee4aaa6079b862939c12ba1",
+  "source_sha256": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28",
+  "source_url": "https://www.gutenberg.org/ebooks/345.txt.utf-8",
+  "title": "Dracula"
+}

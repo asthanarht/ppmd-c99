@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 29805,
+      "sha256": "9c9c91bad3272f796e4840eb0face8708386227e268736d3b4e88c207dd00fc8"
+    },
+    "v1": {
+      "bytes": 30503,
+      "sha256": "01327c9c24a57686f04b54872873784eddc913e1e87bdc6ef085bfdfdd61d745"
+    },
+    "xz": {
+      "bytes": 32196,
+      "sha256": "cf645f3314215bf1f1b3d21e8c878b064779818a9c847e7da1eea5d1abe6d136"
+    },
+    "zstd": {
+      "bytes": 32664,
+      "sha256": "a15033ef5aaed63c8d01b44f67a5939e44ae9b9e4dda7b8742f916f05f7d5277"
+    }
+  },
+  "author": "Roy Fielding; Mark Nottingham; Julian Reschke",
+  "body_bytes": 502941,
+  "body_end": 502941,
+  "body_start": 0,
+  "bytes": 131072,
+  "era": "2022",
+  "file": "rfc9110.txt",
+  "group": "technical-document",
+  "id": "rfc9110",
+  "language": "en",
+  "python_native_bit_identical": true,
+  "rfc": 9110,
+  "sample_end_in_body": 317006,
+  "sample_start_in_body": 185934,
+  "sha256": "a74441f94f89ff9a4e3229fe39de4013bbddd988f0a88a0b832c3afd39254fd7",
+  "source_sha256": "21c1cdce6ab0e5509b04d84a28000836c7a087cf786efe6f04877ebfff47232a",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+  "title": "HTTP Semantics"
+}

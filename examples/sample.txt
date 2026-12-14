@@ -1,0 +1,16 @@
+The archivist opened a small notebook and wrote down the order of the boxes.
+Each box held a different story, but the labels followed a familiar pattern.
+On the next morning she read the notebook again and found every label intact.
+
+A useful experiment keeps both its successes and its failures. The size of an
+archive includes its header, its checksums, and every byte needed to restore
+the original. A smaller prediction error is not itself a smaller file.
+
+The engineer repeated the experiment with another book. No spelling was
+corrected, no spaces were removed, and no punctuation was silently changed.
+The restored bytes had to match the original bytes exactly.
+
+This short passage was written for the ppmd-c99 repository. It is an original
+interoperability fixture, not a held-out natural-language benchmark. Repeating
+it in a test checks stream boundaries; it does not demonstrate compression
+performance on independent books.

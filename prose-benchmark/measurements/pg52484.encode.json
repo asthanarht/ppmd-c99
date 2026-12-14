@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "encode",
+  "id": "pg52484",
+  "mb_s": 3.166120347669834,
+  "median_seconds": 0.041398300003493205,
+  "memory_after": {
+    "peak_working_set_bytes": 38461440,
+    "private_bytes": 17756160,
+    "working_set_bytes": 29691904
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29245440,
+    "private_bytes": 17330176,
+    "working_set_bytes": 29245440
+  },
+  "samples_seconds": [
+    0.041398300003493205,
+    0.03539740000269376,
+    0.03848469999502413,
+    0.043759899999713525,
+    0.047336199997516815
+  ]
+}

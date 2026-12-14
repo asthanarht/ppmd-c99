@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 43656,
+      "sha256": "e495e0194094fd2ace02735f90d2389ba24e50a6be6875c2e2f9f3978e1cf803"
+    },
+    "v1": {
+      "bytes": 40487,
+      "sha256": "fb6940cb1cd65fe6b8c0b0646c112249a34c1fd7cf57a226a6c406d8e69d2d8b"
+    },
+    "xz": {
+      "bytes": 46136,
+      "sha256": "8dcab5857afa57bb199dff1f63a0421a73d0857df18b82a45d13ee37f839b192"
+    },
+    "zstd": {
+      "bytes": 46646,
+      "sha256": "1256db06dbedb3b41cd1b019dfa40dae530cb1e8fbadccce0c83682cf7ad4244"
+    }
+  },
+  "author": "Oscar Wilde",
+  "body_bytes": 445996,
+  "body_end": 446901,
+  "body_start": 905,
+  "bytes": 131072,
+  "era": "1890",
+  "file": "pg174.txt",
+  "group": "fiction",
+  "id": "pg174",
+  "language": "en",
+  "pg": 174,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 288534,
+  "sample_start_in_body": 157462,
+  "sha256": "b0a96430ab03a207c14161acc7fa64e7109e823a90ecd0da1e345ddab34c96e1",
+  "source_sha256": "38f36b510417177aa87a6a24c968e3ec63a447b7df36a9c1a7c5a3f2d9e51547",
+  "source_url": "https://www.gutenberg.org/ebooks/174.txt.utf-8",
+  "title": "The Picture of Dorian Gray"
+}

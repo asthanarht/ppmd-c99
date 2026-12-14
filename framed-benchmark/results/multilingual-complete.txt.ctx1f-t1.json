@@ -1,0 +1,113 @@
+{
+  "file": "multilingual-complete.txt",
+  "codec": "ctx1f-t1",
+  "trials": [
+    {
+      "iteration": 0,
+      "encode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "encode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\corpus\\multilingual-complete.txt",
+          "$WORKSPACE\\framed-benchmark\\tmp\\multilingual-complete.txt.ctx1f-t1.0.encoded"
+        ],
+        "wall_seconds": 15.972843600000488,
+        "peak_working_set_bytes": 15912960,
+        "stdout": "",
+        "stderr": "ctx1f: encode original=56077044 frames=428 workers=1\r\n"
+      },
+      "decode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "decode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\archives\\multilingual-complete.txt.ctx1f-t1.bin",
+          "$WORKSPACE\\framed-benchmark\\tmp\\multilingual-complete.txt.ctx1f-t1.0.decoded"
+        ],
+        "wall_seconds": 14.831802400003653,
+        "peak_working_set_bytes": 15781888,
+        "stdout": "",
+        "stderr": "ctx1f: decode original=56077044 frames=428 workers=1\r\n"
+      },
+      "archive_bytes": 16899379,
+      "archive_sha256": "4d7335865a83e2609103760f7b1fe114f8449244dfafb16614b436e7194fff20",
+      "restored_sha256": "4d5d4124660191520581a86122061f2a8b78b4f2552e2ad308e1bf29aef30436",
+      "utc": "2026-12-14T07:17:39.173913+00:00"
+    },
+    {
+      "iteration": 1,
+      "encode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "encode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\corpus\\multilingual-complete.txt",
+          "$WORKSPACE\\framed-benchmark\\tmp\\multilingual-complete.txt.ctx1f-t1.1.encoded"
+        ],
+        "wall_seconds": 17.354613499999687,
+        "peak_working_set_bytes": 15937536,
+        "stdout": "",
+        "stderr": "ctx1f: encode original=56077044 frames=428 workers=1\r\n"
+      },
+      "decode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "decode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\archives\\multilingual-complete.txt.ctx1f-t1.bin",
+          "$WORKSPACE\\framed-benchmark\\tmp\\multilingual-complete.txt.ctx1f-t1.1.decoded"
+        ],
+        "wall_seconds": 15.6583918000033,
+        "peak_working_set_bytes": 15933440,
+        "stdout": "",
+        "stderr": "ctx1f: decode original=56077044 frames=428 workers=1\r\n"
+      },
+      "archive_bytes": 16899379,
+      "archive_sha256": "4d7335865a83e2609103760f7b1fe114f8449244dfafb16614b436e7194fff20",
+      "restored_sha256": "4d5d4124660191520581a86122061f2a8b78b4f2552e2ad308e1bf29aef30436",
+      "utc": "2026-12-14T07:18:13.277488+00:00"
+    },
+    {
+      "iteration": 2,
+      "encode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "encode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\corpus\\multilingual-complete.txt",
+          "$WORKSPACE\\framed-benchmark\\tmp\\multilingual-complete.txt.ctx1f-t1.2.encoded"
+        ],
+        "wall_seconds": 17.830936399994243,
+        "peak_working_set_bytes": 15732736,
+        "stdout": "",
+        "stderr": "ctx1f: encode original=56077044 frames=428 workers=1\r\n"
+      },
+      "decode": {
+        "command": [
+          "$WORKSPACE\\framed-benchmark\\bin\\ctx1f.exe",
+          "decode",
+          "--threads",
+          "1",
+          "$WORKSPACE\\framed-benchmark\\archives\\multilingual-complete.txt.ctx1f-t1.bin",
+          "$WORKSPACE\\framed-benchmark\\tmp\\multilingual-complete.txt.ctx1f-t1.2.decoded"
+        ],
+        "wall_seconds": 15.974170000001322,
+        "peak_working_set_bytes": 15863808,
+        "stdout": "",
+        "stderr": "ctx1f: decode original=56077044 frames=428 workers=1\r\n"
+      },
+      "archive_bytes": 16899379,
+      "archive_sha256": "4d7335865a83e2609103760f7b1fe114f8449244dfafb16614b436e7194fff20",
+      "restored_sha256": "4d5d4124660191520581a86122061f2a8b78b4f2552e2ad308e1bf29aef30436",
+      "utc": "2026-12-14T07:18:48.121383+00:00"
+    }
+  ],
+  "archive_bytes": 16899379,
+  "archive_sha256": "4d7335865a83e2609103760f7b1fe114f8449244dfafb16614b436e7194fff20"
+}

@@ -1,0 +1,26 @@
+{
+  "batch": 5,
+  "codec": "ctx2-c99",
+  "direction": "decode",
+  "file": "python-html-parser.py",
+  "input_bytes": 17054,
+  "mb_per_second": 4.332230841517909,
+  "median_seconds": 0.003936540000722744,
+  "memory_after": {
+    "peak_working_set_bytes": 27324416,
+    "private_bytes": 15650816,
+    "working_set_bytes": 26144768
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25198592,
+    "private_bytes": 14708736,
+    "working_set_bytes": 25198592
+  },
+  "samples_seconds": [
+    0.004870700000901706,
+    0.003936540000722744,
+    0.003170500000123866,
+    0.003835659999458585,
+    0.0042175599999609405
+  ]
+}

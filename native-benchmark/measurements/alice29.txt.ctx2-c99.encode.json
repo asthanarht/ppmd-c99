@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "ctx2-c99",
+  "direction": "encode",
+  "file": "alice29.txt",
+  "input_bytes": 152089,
+  "mb_per_second": 3.224396945478236,
+  "median_seconds": 0.04716819999885047,
+  "memory_after": {
+    "peak_working_set_bytes": 35184640,
+    "private_bytes": 15355904,
+    "working_set_bytes": 25686016
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25288704,
+    "private_bytes": 14807040,
+    "working_set_bytes": 25288704
+  },
+  "samples_seconds": [
+    0.05331129999831319,
+    0.04911720000382047,
+    0.036410199994861614,
+    0.03872579999733716,
+    0.04716819999885047
+  ]
+}

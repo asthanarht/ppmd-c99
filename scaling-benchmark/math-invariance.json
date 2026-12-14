@@ -1,0 +1,21 @@
+{
+  "frozen_core_sha256": "6bd6b371050910e3a8b03f0471ce54c1055d3702be963a8ecd673744aadf4059",
+  "frozen_framed_sha256": "9c1b59d3364fc178cded6444235b5f502d22f8a6aba5b9362df2813e74665764",
+  "unchanged_function_bodies": {
+    "model_init": "60d8bc7fdafce5ed86df31cb77ada0d7597b58bf58812e245526b783f5ed4b0b",
+    "context_id": "f2e7e11070242c81c50f16e5f0d0f8d6693753f1e81d4add0f782c13da8f2286",
+    "append_symbol": "ac8b3640166898c549fb782fc27b7aae1f1aa4d7216890c0a271ce90a957386b",
+    "update_context": "843d60885a69f2ee6dcc1088abf4972a649eb583bebadce49ebf96aaaffb2fc2",
+    "excluded": "0e217aa2c565bf9e72bd155ce31ff6248326d1839507811147a22496817fb5ac",
+    "process": "e86da389668aa1d7961dec1fb22b3c482bbcf0fcd0ff5bd459f4e93b4d757069",
+    "emit": "f2d7df528f7137344b3f60f9314ec5b766b275f0d8c58f52769b99b732575f4a",
+    "encode_renormalize": "1c8d62adb55aae88cc4c9da1e63b8c62e65164dc3680801effdffaf7f31d858e",
+    "encode_interval": "9e91dc7462952b76f142dc4df2760b5e8afc274ebcf84c5998a933bb66333d05",
+    "decode_target": "d3695859a6d585dc9831e8a455939529dbdda7846e7a2c8bd7b2a92f9e42c838",
+    "decode_renormalize": "d222402fc7fc1ff5ed626b65bd7e88f7d2fb79c5e34d8586e70cbec995feb5a3",
+    "decode_interval": "6b36497d458e1e4a7de78834ed06a52918050faeb4c77b84a23efcf08e0db207"
+  },
+  "normalization": "CRLF converted to LF before comparing function bodies",
+  "model_reset": "only a diagnostic counter added; clearing policy and history retention unchanged",
+  "other_changes": "4 MiB block guard; 64-bit bit/pending counters; optional bounded byte I/O callbacks; stats output; zero-initialized guard reader; framing version 2"
+}

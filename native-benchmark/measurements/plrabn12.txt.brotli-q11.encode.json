@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "brotli-q11",
+  "direction": "encode",
+  "file": "plrabn12.txt",
+  "input_bytes": 481861,
+  "mb_per_second": 0.45434714535512544,
+  "median_seconds": 1.0605568999962998,
+  "memory_after": {
+    "peak_working_set_bytes": 42725376,
+    "private_bytes": 14983168,
+    "working_set_bytes": 25944064
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25858048,
+    "private_bytes": 15327232,
+    "working_set_bytes": 25858048
+  },
+  "samples_seconds": [
+    1.0418869999994058,
+    0.9878690999976243,
+    1.0605568999962998,
+    1.0990183999965666,
+    1.0671541999981855
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "archives": [
+    {
+      "bytes": 2410,
+      "codec": "brotli-q11",
+      "path": "baselines\\petclinic-pom.xml.brotli-q11.br",
+      "sha256": "fa1259970cbce28e449dcacedc71b5919d72dfe9095d9956a2f283c14224f6de",
+      "version": "brotli 1.2.1"
+    },
+    {
+      "bytes": 2703,
+      "codec": "zstd-19",
+      "path": "baselines\\petclinic-pom.xml.zstd-19.zst",
+      "sha256": "f1089495bfc18394393df58c6f3d62f1252eb93a1a8039eb229587ad69ff22b7",
+      "version": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+    },
+    {
+      "bytes": 2764,
+      "codec": "xz-9",
+      "path": "baselines\\petclinic-pom.xml.xz-9.xz",
+      "sha256": "77ecd38886146047b12dc5cda0638d4e445b6384494ec84c3645705c67c0700b",
+      "version": "Python 3.12.10 liblzma; XZ preset 9 CRC64"
+    }
+  ],
+  "source_sha256": "42f37b3bd06f0c9bcce21aae6b6e573532a183367749745c3771fe581c81b87f"
+}

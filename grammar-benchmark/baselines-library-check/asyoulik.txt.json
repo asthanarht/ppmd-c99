@@ -1,0 +1,24 @@
+{
+  "brotli_args": [
+    "-q",
+    "11",
+    "-c"
+  ],
+  "brotli_version": "brotli 1.2.1",
+  "files": [
+    {
+      "bytes": 42712,
+      "path": "grammar-benchmark\\baselines\\asyoulik.txt.brotli-q11.br",
+      "sha256": "3e7dea30da020aa792d2d5d5efdc85629244041c006f13bc416cfc1c11a7df39"
+    },
+    {
+      "bytes": 45141,
+      "path": "grammar-benchmark\\baselines\\asyoulik.txt.zstd-19.zst",
+      "sha256": "df6f55795c5ca9373aa7a85f1003b3ea1528e6670af6954454564a95cf0fc008"
+    }
+  ],
+  "source": "asyoulik.txt",
+  "source_bytes": 125179,
+  "source_sha256": "eaa3526fe53859f34ecdf255712f9ecf0b2c903451d4755b2edaa2e2599cb0fc",
+  "zstd_version_and_settings": "libzstd 1.5.7; level=19 checksum=1"
+}

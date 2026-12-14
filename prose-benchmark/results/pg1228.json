@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 37022,
+      "sha256": "f46ddef5f391d106d25042540e0d7b1323617b355be5a8f6122e9592af6c1657"
+    },
+    "v1": {
+      "bytes": 35221,
+      "sha256": "861ba5eba89d1e651001357f396e31239b55f982b591d1851f5b41567d9a943d"
+    },
+    "xz": {
+      "bytes": 39604,
+      "sha256": "e3af08b5c931054e100edd4783efd42a8f9481cc473d81ebe39e66748ae84786"
+    },
+    "zstd": {
+      "bytes": 39905,
+      "sha256": "6c61b1f025806be3524bbbdb189bf2e10100e92b47cc8012cabce5c31e8fbc73"
+    }
+  },
+  "author": "Charles Darwin",
+  "body_bytes": 950692,
+  "body_end": 951670,
+  "body_start": 978,
+  "bytes": 131072,
+  "era": "1859",
+  "file": "pg1228.txt",
+  "group": "science-philosophy",
+  "id": "pg1228",
+  "language": "en",
+  "pg": 1228,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 540882,
+  "sample_start_in_body": 409810,
+  "sha256": "8c60f9223fcc02e8a12267f2542f21f27d033196e2cfbff69290533ef5a76461",
+  "source_sha256": "362142cb7c6f90850477520cfe2a62fe423ae92ea8eb6d9cd8b30ddb39de60b9",
+  "source_url": "https://www.gutenberg.org/ebooks/1228.txt.utf-8",
+  "title": "On the Origin of Species"
+}

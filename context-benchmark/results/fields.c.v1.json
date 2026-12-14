@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\fields.c.v1.bin",
+  "archive_bytes": 3086,
+  "archive_sha256": "85d441f6bf5d7134d690778c6aa6c84b1584bd42bde9565d925a874c4c891e2a",
+  "baselines": {
+    "brotli-q11": 2717,
+    "xz-9": 3028,
+    "zstd-19": 3019
+  },
+  "bytes": 11150,
+  "decode_ms_median": 178.228,
+  "decode_ms_samples": [
+    178.22809999779565,
+    184.32860000029905,
+    172.94810000021243
+  ],
+  "encode_ms": 173.586,
+  "family": "source",
+  "file": "fields.c",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "85d73e354cc50cec76cb5a50537cf8dc035f8cbb8480f9e1cbe2f7d6c23393c7",
+  "source": "https://corpus.canterbury.ac.nz/resources/cantrbry.tar.gz",
+  "source_sha256": "85d73e354cc50cec76cb5a50537cf8dc035f8cbb8480f9e1cbe2f7d6c23393c7",
+  "version": "v1"
+}

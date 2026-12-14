@@ -1,0 +1,21 @@
+{
+  "native-kit": {
+    "file": "v1-framed-native-kit.zip",
+    "bytes": 1600122,
+    "sha256": "510484001760b3ca1bd7b5c4a4b8803863fb48df7b288caecd2da327341320e3",
+    "members": 197
+  },
+  "corpus-evidence": {
+    "file": "v1-framed-corpus-evidence.zip",
+    "bytes": 72676283,
+    "sha256": "ffea8fd7d0b60b828c8c74bd68c2fd95515722a6035e3dcbee449a117e65487e",
+    "members": 143
+  },
+  "archive-evidence": {
+    "file": "v1-framed-archive-evidence.zip",
+    "bytes": 96833804,
+    "sha256": "4dea14091fa196ae15a49bde4adea562781b3a020a7d2833ad03765da9dcc155",
+    "members": 31
+  },
+  "extracted_kit_tests": 7
+}

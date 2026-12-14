@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 42785,
+      "sha256": "3946d3c691d3cf3cf64fd68d75cbed8b4cd28229a2baabe4d099e07277c27d82"
+    },
+    "v1": {
+      "bytes": 39122,
+      "sha256": "851142b885fc9cba833db0f0024b79529e2214ab886f417ea8e3a9cfecbcf0e6"
+    },
+    "xz": {
+      "bytes": 45264,
+      "sha256": "d0d2dd3b2ca654c4fefe242e6e67386b213101421f2a07587f0f4246c3ee061b"
+    },
+    "zstd": {
+      "bytes": 45656,
+      "sha256": "253f78b25985619210c86af253e28c37b7f4f71c8b3cd7a6fda4a4e2d1cb6ada"
+    }
+  },
+  "author": "Mary Shelley",
+  "body_bytes": 428903,
+  "body_end": 429959,
+  "body_start": 1056,
+  "bytes": 131072,
+  "era": "1818",
+  "file": "pg84.txt",
+  "group": "fiction",
+  "id": "pg84",
+  "language": "en",
+  "pg": 84,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 279987,
+  "sample_start_in_body": 148915,
+  "sha256": "f782e797a891731667b60108b321e394972cb6dc26e7e8dd40ef27e80c971d3b",
+  "source_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+  "source_url": "https://www.gutenberg.org/ebooks/84.txt.utf-8",
+  "title": "Frankenstein"
+}

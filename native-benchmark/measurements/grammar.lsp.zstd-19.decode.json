@@ -1,0 +1,26 @@
+{
+  "batch": 543,
+  "codec": "zstd-19",
+  "direction": "decode",
+  "file": "grammar.lsp",
+  "input_bytes": 3721,
+  "mb_per_second": 306.42931906719264,
+  "median_seconds": 1.2143093915840586e-05,
+  "memory_after": {
+    "peak_working_set_bytes": 25518080,
+    "private_bytes": 14995456,
+    "working_set_bytes": 25518080
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25317376,
+    "private_bytes": 14794752,
+    "working_set_bytes": 25317376
+  },
+  "samples_seconds": [
+    1.1136095767624635e-05,
+    1.2143093915840586e-05,
+    1.276316758556957e-05,
+    1.119023941092375e-05,
+    1.219281767618038e-05
+  ]
+}

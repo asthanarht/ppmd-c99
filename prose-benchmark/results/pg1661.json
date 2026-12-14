@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 43325,
+      "sha256": "34635408b5c11146d9091cf045c9e9b4cb0537e2c12565d51aa3942694cf922d"
+    },
+    "v1": {
+      "bytes": 39912,
+      "sha256": "de21a5dcb5b7220d827065ee9788d22feed72055764f8567c5e9f57d0e4e9dbd"
+    },
+    "xz": {
+      "bytes": 46060,
+      "sha256": "67416b1db04977ae4a893e2b8c1eefcb5f56d7e3b6cabc8e68d716c4d88a215b"
+    },
+    "zstd": {
+      "bytes": 46502,
+      "sha256": "2d3686e2aed8f286c710dcd20cd1bccf7682056f8f437eb8fa1f4c8e46d98ea3"
+    }
+  },
+  "author": "Arthur Conan Doyle",
+  "body_bytes": 587736,
+  "body_end": 588686,
+  "body_start": 950,
+  "bytes": 131072,
+  "era": "1892",
+  "file": "pg1661.txt",
+  "group": "fiction",
+  "id": "pg1661",
+  "language": "en",
+  "pg": 1661,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 359404,
+  "sample_start_in_body": 228332,
+  "sha256": "24f6a53a89534699bddf9c063b44db1c0aeb96b36a9cd225f14b3de114b3ecb1",
+  "source_sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+  "source_url": "https://www.gutenberg.org/ebooks/1661.txt.utf-8",
+  "title": "The Adventures of Sherlock Holmes"
+}

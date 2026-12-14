@@ -1,0 +1,26 @@
+{
+  "batch": 16,
+  "codec": "zstd-19",
+  "direction": "encode",
+  "file": "python-json-decoder.py",
+  "input_bytes": 12525,
+  "mb_per_second": 2.3918790693137857,
+  "median_seconds": 0.005236468749899359,
+  "memory_after": {
+    "peak_working_set_bytes": 25780224,
+    "private_bytes": 15286272,
+    "working_set_bytes": 25780224
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25202688,
+    "private_bytes": 14680064,
+    "working_set_bytes": 25202688
+  },
+  "samples_seconds": [
+    0.004695962500136375,
+    0.004801443750238832,
+    0.006117843749962049,
+    0.005332624999937252,
+    0.005236468749899359
+  ]
+}

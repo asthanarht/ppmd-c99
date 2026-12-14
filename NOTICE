@@ -1,0 +1,18 @@
+ppmd-c99
+Copyright 2026 asthanarht and contributors
+
+The original project source code, documentation, research records, and original
+example text are licensed under the Apache License, Version 2.0.
+
+This is an experimental, independent PPM method-D-style implementation. It is
+not Dmitry Shkarin's PPMd implementation, is not a 7-Zip component, and is not
+compatible with PPMd archives. Academic lineage is documented in
+CONTEXT_NOVELTY_REVIEW.md. No algorithmic novelty is claimed.
+
+External datasets, papers, compiler distributions, and baseline compressors
+retain their respective rights and licenses. Their acquisition references and
+measurements do not relicense those materials. See THIRD_PARTY.md.
+
+Historical source files retain their exact bytes rather than receiving new
+per-file license headers. This notice and LICENSE apply to those original
+project files as well.

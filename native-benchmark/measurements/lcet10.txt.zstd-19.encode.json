@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "zstd-19",
+  "direction": "encode",
+  "file": "lcet10.txt",
+  "input_bytes": 426754,
+  "mb_per_second": 2.24781041354623,
+  "median_seconds": 0.1898531999977422,
+  "memory_after": {
+    "peak_working_set_bytes": 36114432,
+    "private_bytes": 13959168,
+    "working_set_bytes": 24604672
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 26087424,
+    "private_bytes": 15564800,
+    "working_set_bytes": 26087424
+  },
+  "samples_seconds": [
+    0.17447440000250936,
+    0.19221130000369158,
+    0.1898531999977422,
+    0.19600239999999758,
+    0.17292640000232495
+  ]
+}

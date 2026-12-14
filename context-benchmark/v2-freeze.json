@@ -1,0 +1,15 @@
+{
+  "codec_sha256": "8b8190861a3133c0376b8d0630a18e1a274936457d10be7105af7b5f59df0bcf",
+  "manifest_sha256": "82fe6c5a9a054256ecd6e76c9c21d1e5d95296abdc34745ba8053090e8ea5610",
+  "name": "v2-context",
+  "policy": "No parameter selection or further model changes after held-out results; report negative outcomes.",
+  "primary_endpoint": "pooled complete archive bytes on all six fresh held-out files; v2 < v1",
+  "secondary_endpoints": [
+    "per-file and family paired sizes",
+    "paired decode time",
+    "identical context/symbol record sets"
+  ],
+  "single_change": "For contexts with d>1 distinct symbols, rescale at max(64,4*d); retain 32768 for deterministic contexts.",
+  "thresholds_selected_before_v2_results": true,
+  "v1_sha256": "3c08d6630fae3c27e1d1f61aec48c1f4e28329bf0a29a4f4a1d9d2609a58b9ca"
+}

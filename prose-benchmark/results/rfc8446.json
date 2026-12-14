@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 30017,
+      "sha256": "eadb0e1670280cb09a25c5397caa4242522ea8c621efc952a5d4c5df4fddd41b"
+    },
+    "v1": {
+      "bytes": 30667,
+      "sha256": "6035bd8c632b48d83ccdff43a79b9dcd0c891d502b4b68838ce6649f852f3b20"
+    },
+    "xz": {
+      "bytes": 32304,
+      "sha256": "f76bc5a03ce9b5b11595a925d13d3c9f526264b58b3c93a1012512bb99fa8eb5"
+    },
+    "zstd": {
+      "bytes": 32647,
+      "sha256": "8dfe4792c8701ccc6751672da1a8734a5b7d01dfe6eb0bda5577bdb1ca8ac518"
+    }
+  },
+  "author": "Eric Rescorla",
+  "body_bytes": 337736,
+  "body_end": 337736,
+  "body_start": 0,
+  "bytes": 131072,
+  "era": "2018",
+  "file": "rfc8446.txt",
+  "group": "technical-document",
+  "id": "rfc8446",
+  "language": "en",
+  "python_native_bit_identical": true,
+  "rfc": 8446,
+  "sample_end_in_body": 234404,
+  "sample_start_in_body": 103332,
+  "sha256": "56ce6ba0fb21113b4c77dcb90e5bce927903d618d7515660393d16ac21263253",
+  "source_sha256": "47871bc8820a2c3b6ea89f061055577058862cf543686b82d10131239702b3bd",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc8446.txt",
+  "title": "The Transport Layer Security Protocol Version 1.3"
+}

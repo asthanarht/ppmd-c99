@@ -1,0 +1,26 @@
+{
+  "batch": 163,
+  "codec": "zstd-19",
+  "direction": "decode",
+  "file": "asyoulik.txt",
+  "input_bytes": 125179,
+  "mb_per_second": 485.6691936706865,
+  "median_seconds": 0.0002577453987845048,
+  "memory_after": {
+    "peak_working_set_bytes": 25862144,
+    "private_bytes": 15257600,
+    "working_set_bytes": 25862144
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25534464,
+    "private_bytes": 15003648,
+    "working_set_bytes": 25534464
+  },
+  "samples_seconds": [
+    0.0002577453987845048,
+    0.0002579668711673074,
+    0.0002494570552325019,
+    0.00026414539877281016,
+    0.0002538895705304868
+  ]
+}

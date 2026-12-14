@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "brotli-q11",
+  "direction": "encode",
+  "file": "maven-pom.xml",
+  "input_bytes": 28489,
+  "mb_per_second": 0.519149432479404,
+  "median_seconds": 0.05487629999697674,
+  "memory_after": {
+    "peak_working_set_bytes": 27668480,
+    "private_bytes": 15945728,
+    "working_set_bytes": 26611712
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25202688,
+    "private_bytes": 14667776,
+    "working_set_bytes": 25202688
+  },
+  "samples_seconds": [
+    0.05553340000187745,
+    0.054037599998991936,
+    0.05487629999697674,
+    0.05550050000601914,
+    0.052869399994960986
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "config": {
+    "name": "continuous-t1",
+    "kib": null,
+    "workers": 1
+  },
+  "trial": 0,
+  "encode": {
+    "command": [
+      "$WORKSPACE\\scaling-benchmark\\bin\\ctx1-stream.exe",
+      "encode",
+      "$WORKSPACE\\framed-benchmark\\corpus\\multilingual-complete.txt",
+      "$WORKSPACE\\scaling-benchmark\\tmp\\continuous-t1.0.encoded"
+    ],
+    "wall_seconds": 14.1973816000027,
+    "peak_working_set_bytes": 32288768,
+    "stdout": "",
+    "stderr": "ctx1s: encode original=56077044 bits=116844715 workers=1 capacity_resets=3\r\n"
+  },
+  "decode": {
+    "command": [
+      "$WORKSPACE\\scaling-benchmark\\bin\\ctx1-stream.exe",
+      "decode",
+      "$WORKSPACE\\scaling-benchmark\\archives\\continuous-t1.bin",
+      "$WORKSPACE\\scaling-benchmark\\tmp\\continuous-t1.0.decoded"
+    ],
+    "wall_seconds": 13.286445799996727,
+    "peak_working_set_bytes": 32284672,
+    "stdout": "",
+    "stderr": "ctx1s: decode original=56077044 bits=116844715 workers=1 capacity_resets=3\r\n"
+  },
+  "archive_bytes": 14605686,
+  "archive_sha256": "98ed08da354aeef32fd79f75b3a794e4e85f66467e1857f8bcb1ed60a8a47acb",
+  "restored_sha256": "4d5d4124660191520581a86122061f2a8b78b4f2552e2ad308e1bf29aef30436",
+  "capacity_resets": 3
+}

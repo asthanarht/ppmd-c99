@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "codec": "ctx2-c99",
+  "direction": "encode",
+  "file": "lcet10.txt",
+  "input_bytes": 426754,
+  "mb_per_second": 3.6304318790087398,
+  "median_seconds": 0.11754910000308882,
+  "memory_after": {
+    "peak_working_set_bytes": 40198144,
+    "private_bytes": 17190912,
+    "working_set_bytes": 27422720
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25853952,
+    "private_bytes": 15368192,
+    "working_set_bytes": 25853952
+  },
+  "samples_seconds": [
+    0.11754910000308882,
+    0.12408800000412157,
+    0.11862939999991795,
+    0.11339000000589294,
+    0.1057658000063384
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "scoreboard_rows": 30,
+  "trial_pairs": 90,
+  "all_frozen_fingerprints_match": true,
+  "worker_count_identity": true,
+  "all_native_inner_blocks_identical": true,
+  "full_size_python_frame_checks": [
+    "pg2701.txt:first",
+    "pg23962.txt:first"
+  ],
+  "frames": {
+    "pg2701.txt": {
+      "frames": 10,
+      "input_bytes": 1256503,
+      "archive_bytes": 417204,
+      "outer_framing_bytes": 392,
+      "payload_bytes": 416812
+    },
+    "pg145.txt": {
+      "frames": 15,
+      "input_bytes": 1845984,
+      "archive_bytes": 563730,
+      "outer_framing_bytes": 552,
+      "payload_bytes": 563178
+    },
+    "pg2000.txt": {
+      "frames": 17,
+      "input_bytes": 2205975,
+      "archive_bytes": 662418,
+      "outer_framing_bytes": 616,
+      "payload_bytes": 661802
+    },
+    "pg23962.txt": {
+      "frames": 18,
+      "input_bytes": 2243462,
+      "archive_bytes": 819164,
+      "outer_framing_bytes": 648,
+      "payload_bytes": 818516
+    },
+    "pg2600.txt": {
+      "frames": 26,
+      "input_bytes": 3339794,
+      "archive_bytes": 996744,
+      "outer_framing_bytes": 904,
+      "payload_bytes": 995840
+    },
+    "multilingual-complete.txt": {
+      "frames": 428,
+      "input_bytes": 56077044,
+      "archive_bytes": 16899379,
+      "outer_framing_bytes": 13768,
+      "payload_bytes": 16885611
+    }
+  }
+}

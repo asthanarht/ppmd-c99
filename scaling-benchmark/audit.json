@@ -1,0 +1,77 @@
+{
+  "physical_archives": 7,
+  "trial_pairs": 21,
+  "all_hashes_and_metrics_match": true,
+  "checks": [
+    {
+      "name": "frame-128-t1",
+      "frames": 428,
+      "framing_bytes": 13768,
+      "independent_block_rechecks": [
+        0,
+        214,
+        427
+      ]
+    },
+    {
+      "name": "frame-128-t12",
+      "frames": 428,
+      "framing_bytes": 13768,
+      "independent_block_rechecks": [
+        0,
+        214,
+        427
+      ]
+    },
+    {
+      "name": "frame-512-t12",
+      "frames": 107,
+      "framing_bytes": 3496,
+      "independent_block_rechecks": [
+        0,
+        53,
+        106
+      ]
+    },
+    {
+      "name": "frame-1024-t12",
+      "frames": 54,
+      "framing_bytes": 1800,
+      "independent_block_rechecks": [
+        0,
+        27,
+        53
+      ]
+    },
+    {
+      "name": "frame-2048-t12",
+      "frames": 27,
+      "framing_bytes": 936,
+      "independent_block_rechecks": [
+        0,
+        13,
+        26
+      ]
+    },
+    {
+      "name": "frame-4096-t12",
+      "frames": 14,
+      "framing_bytes": 520,
+      "independent_block_rechecks": [
+        0,
+        7,
+        13
+      ]
+    },
+    {
+      "name": "continuous-t1",
+      "framing_bytes": 96,
+      "meaningful_bits": 116844715
+    }
+  ],
+  "first_tested_parallel_crossover_kib": {
+    "brotli-q11": 512,
+    "zstd-19-t1": 512
+  },
+  "not_a_global_minimum_proof": true
+}

@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\zstd-entropy-common.c.v2.bin",
+  "archive_bytes": 3602,
+  "archive_sha256": "7b8c4ecbaf06e08c55f311f3b7f4e27494519c7246ed5155071a96842d8db2c6",
+  "baselines": {
+    "brotli-q11": 3023,
+    "xz-9": 3496,
+    "zstd-19": 3458
+  },
+  "bytes": 13308,
+  "decode_ms_median": 201.335,
+  "decode_ms_samples": [
+    229.73890000139363,
+    199.15580000088084,
+    201.33530000020983
+  ],
+  "encode_ms": 175.555,
+  "family": "source",
+  "file": "zstd-entropy-common.c",
+  "role": "held-out",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "7dfce29c6bc807645b1f0c373dad94bbb49603b175a84e72d1739bf9df65feb8",
+  "source": "https://api.github.com/repos/meta/zstd/git/blobs/e2173afb0a8b0c8c070033ac404f830157c27c6a",
+  "source_sha256": "7dfce29c6bc807645b1f0c373dad94bbb49603b175a84e72d1739bf9df65feb8",
+  "version": "v2"
+}

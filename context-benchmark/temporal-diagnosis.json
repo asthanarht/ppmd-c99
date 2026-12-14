@@ -1,0 +1,36 @@
+{
+  "history_hex": "31353a31",
+  "observations": 788,
+  "runs": [
+    {
+      "length": 123,
+      "symbol": "0"
+    },
+    {
+      "length": 118,
+      "symbol": "1"
+    },
+    {
+      "length": 115,
+      "symbol": "2"
+    },
+    {
+      "length": 128,
+      "symbol": "3"
+    },
+    {
+      "length": 123,
+      "symbol": "4"
+    },
+    {
+      "length": 130,
+      "symbol": "5"
+    },
+    {
+      "length": 51,
+      "symbol": "6"
+    }
+  ],
+  "v1_rescale_limit": 32768,
+  "v1_rescales_for_this_context": 0
+}

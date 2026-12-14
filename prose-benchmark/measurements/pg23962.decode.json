@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "decode",
+  "id": "pg23962",
+  "mb_s": 2.766346776679498,
+  "median_seconds": 0.04738090000319062,
+  "memory_after": {
+    "peak_working_set_bytes": 38776832,
+    "private_bytes": 19918848,
+    "working_set_bytes": 31834112
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 29184000,
+    "private_bytes": 17281024,
+    "working_set_bytes": 29184000
+  },
+  "samples_seconds": [
+    0.06755939999857219,
+    0.04738090000319062,
+    0.041669300000648946,
+    0.0431518999976106,
+    0.05171330000302987
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 36769,
+      "sha256": "3b95006b8ec8e597a67ec3ae8e2cd24099a8f2952221f127a63edc2200e40631"
+    },
+    "v1": {
+      "bytes": 35376,
+      "sha256": "91b48ecb2f656b43b8974e3bae7794ab6be0949d674c159404dfe6aec8125123"
+    },
+    "xz": {
+      "bytes": 39932,
+      "sha256": "673ddc698f4fefc4104427de45268b4c2c723b0bc699b5f026dc012a0036ebc4"
+    },
+    "zstd": {
+      "bytes": 40345,
+      "sha256": "d580e621a5390644bea5e37020ff72c3833452082e62e7833e3b0fc8fc9edec0"
+    }
+  },
+  "author": "Bertrand Russell",
+  "body_bytes": 529480,
+  "body_end": 530375,
+  "body_start": 895,
+  "bytes": 131072,
+  "era": "1921",
+  "file": "pg2529.txt",
+  "group": "science-philosophy",
+  "id": "pg2529",
+  "language": "en",
+  "pg": 2529,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 330276,
+  "sample_start_in_body": 199204,
+  "sha256": "1e6b9e987f2062801c665980ceca6ffe9456ef8182efecede62574e61eafb88d",
+  "source_sha256": "35516b0cbfd35f872976ea4f795f06b11979970b3619286fac9fcb3601b6364d",
+  "source_url": "https://www.gutenberg.org/ebooks/2529.txt.utf-8",
+  "title": "The Analysis of Mind"
+}

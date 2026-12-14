@@ -1,0 +1,100 @@
+[
+  {
+    "baseline_bytes_brotli_zstd": [
+      163267,
+      167442
+    ],
+    "context_only": {
+      "actual_rules": 0,
+      "archive": "grammar-benchmark\\results\\plrabn12.txt.g0.h4.bin",
+      "archive_bytes": 139726,
+      "archive_sha256": "6349d97661b08043a6a27afeed45900f1d0f1d1f16aae68ac28d54676fea9eb8",
+      "coded_bits": 1117546,
+      "coded_bytes": 139694,
+      "context_order": 4,
+      "decode_ms_median": 4920.319,
+      "decode_repeats": 3,
+      "encode_ms": 4182.272,
+      "grammar_bits": 0,
+      "grammar_bytes": 0,
+      "header_bytes": 32,
+      "roundtrip": true,
+      "rules_limit": 0,
+      "source": "plrabn12.txt",
+      "source_bytes": 481861,
+      "source_sha256": "07e2e0b461af78c7c647cb53dab39de560198e16f799b4516eccf0fbd69f764c",
+      "tokens": 481861
+    },
+    "grammar": {
+      "actual_rules": 16,
+      "archive": "grammar-benchmark\\results\\plrabn12.txt.g16.h4.bin",
+      "archive_bytes": 143087,
+      "archive_sha256": "5a98efb55f09752d39b33362cb446229757a13b3119cc2e0d15f19b665dee88b",
+      "coded_bits": 1144149,
+      "coded_bytes": 143019,
+      "context_order": 4,
+      "decode_ms_median": 4908.266,
+      "decode_repeats": 3,
+      "encode_ms": 6207.738,
+      "grammar_bits": 286,
+      "grammar_bytes": 36,
+      "header_bytes": 32,
+      "roundtrip": true,
+      "rules_limit": 16,
+      "source": "plrabn12.txt",
+      "source_bytes": 481861,
+      "source_sha256": "07e2e0b461af78c7c647cb53dab39de560198e16f799b4516eccf0fbd69f764c",
+      "tokens": 378430
+    },
+    "role": "held-out"
+  },
+  {
+    "baseline_bytes_brotli_zstd": [
+      46487,
+      49215
+    ],
+    "context_only": {
+      "actual_rules": 0,
+      "archive": "grammar-benchmark\\results\\alice29.txt.g0.h4.bin",
+      "archive_bytes": 42655,
+      "archive_sha256": "f18b496cc256a71716613185376c1eae192e0dab118c045f3a0d5e6887175d13",
+      "coded_bits": 340980,
+      "coded_bytes": 42623,
+      "context_order": 4,
+      "decode_ms_median": 2677.889,
+      "decode_repeats": 3,
+      "encode_ms": 2299.431,
+      "grammar_bits": 0,
+      "grammar_bytes": 0,
+      "header_bytes": 32,
+      "roundtrip": true,
+      "rules_limit": 0,
+      "source": "alice29.txt",
+      "source_bytes": 152089,
+      "source_sha256": "7467306ee0feed4971260f3c87421154a05be571d944e9cb021a5713700c38f0",
+      "tokens": 152089
+    },
+    "grammar": {
+      "actual_rules": 16,
+      "archive": "grammar-benchmark\\results\\alice29.txt.g16.h4.bin",
+      "archive_bytes": 43330,
+      "archive_sha256": "8022398fc76e9cf46c2f6149ba1ca9591121f575d61b26db229ab064f58d8d20",
+      "coded_bits": 346092,
+      "coded_bytes": 43262,
+      "context_order": 4,
+      "decode_ms_median": 2595.157,
+      "decode_repeats": 3,
+      "encode_ms": 3016.76,
+      "grammar_bits": 286,
+      "grammar_bytes": 36,
+      "header_bytes": 32,
+      "roundtrip": true,
+      "rules_limit": 16,
+      "source": "alice29.txt",
+      "source_bytes": 152089,
+      "source_sha256": "7467306ee0feed4971260f3c87421154a05be571d944e9cb021a5713700c38f0",
+      "tokens": 119250
+    },
+    "role": "diagnostic"
+  }
+]

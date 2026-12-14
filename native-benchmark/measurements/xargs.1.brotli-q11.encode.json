@@ -1,0 +1,26 @@
+{
+  "batch": 6,
+  "codec": "brotli-q11",
+  "direction": "encode",
+  "file": "xargs.1",
+  "input_bytes": 4227,
+  "mb_per_second": 0.4800245292810649,
+  "median_seconds": 0.008805800000118325,
+  "memory_after": {
+    "peak_working_set_bytes": 26644480,
+    "private_bytes": 15659008,
+    "working_set_bytes": 26644480
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25321472,
+    "private_bytes": 14790656,
+    "working_set_bytes": 25321472
+  },
+  "samples_seconds": [
+    0.009350700000747262,
+    0.008561933333112393,
+    0.008805800000118325,
+    0.009644883333142692,
+    0.007698550000592756
+  ]
+}

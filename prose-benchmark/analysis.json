@@ -1,0 +1,490 @@
+{
+  "comparisons": [
+    {
+      "baseline_bytes": 905407,
+      "bytes_saved": 71318,
+      "comparator": "brotli",
+      "differences_bytes": [
+        3663,
+        3413,
+        3297,
+        3682,
+        3169,
+        3098,
+        4415,
+        3769,
+        3207,
+        1801,
+        3422,
+        1393,
+        4445,
+        4965,
+        4965,
+        5305,
+        5189,
+        3793,
+        4433,
+        1242,
+        -698,
+        -650
+      ],
+      "holm_adjusted_p": {
+        "decimal": 2.384185791015625e-06,
+        "denominator": 2097152,
+        "fraction": "5/2097152",
+        "numerator": 5
+      },
+      "losses": 2,
+      "median_relative_savings_percent": 8.495776681015043,
+      "percent_saved": 7.876899560087342,
+      "sign_test_two_sided_p": {
+        "decimal": 0.00012111663818359375,
+        "denominator": 1048576,
+        "fraction": "127/1048576",
+        "numerator": 127
+      },
+      "signed_rank": {
+        "lower_tail_assignments": 4194301,
+        "nonzero_pairs": 22,
+        "one_sided_savings_p": {
+          "decimal": 1.1920928955078125e-06,
+          "denominator": 4194304,
+          "fraction": "5/4194304",
+          "numerator": 5
+        },
+        "sign_assignments": 4194304,
+        "twice_ranks": [
+          24,
+          20,
+          18,
+          26,
+          14,
+          12,
+          32,
+          28,
+          16,
+          10,
+          22,
+          8,
+          36,
+          39,
+          39,
+          44,
+          42,
+          30,
+          34,
+          6,
+          4,
+          2
+        ],
+        "two_sided_p": {
+          "decimal": 2.384185791015625e-06,
+          "denominator": 2097152,
+          "fraction": "5/2097152",
+          "numerator": 5
+        },
+        "upper_tail_assignments": 5,
+        "w_minus": {
+          "decimal": 3.0,
+          "denominator": 1,
+          "fraction": "3",
+          "numerator": 3
+        },
+        "w_plus": {
+          "decimal": 250.0,
+          "denominator": 1,
+          "fraction": "250",
+          "numerator": 250
+        },
+        "zeros": 0
+      },
+      "superiority_passed": true,
+      "ties": 0,
+      "v1_bytes": 834089,
+      "wins": 20
+    },
+    {
+      "baseline_bytes": 955412,
+      "bytes_saved": 121323,
+      "comparator": "zstd",
+      "differences_bytes": [
+        6534,
+        6590,
+        6453,
+        6541,
+        6159,
+        6202,
+        7327,
+        6019,
+        6407,
+        4684,
+        5995,
+        4969,
+        5978,
+        6126,
+        6252,
+        6083,
+        6061,
+        4920,
+        5362,
+        2520,
+        2161,
+        1980
+      ],
+      "holm_adjusted_p": {
+        "decimal": 1.430511474609375e-06,
+        "denominator": 2097152,
+        "fraction": "3/2097152",
+        "numerator": 3
+      },
+      "losses": 0,
+      "median_relative_savings_percent": 13.119428481650104,
+      "percent_saved": 12.69850075150825,
+      "sign_test_two_sided_p": {
+        "decimal": 4.76837158203125e-07,
+        "denominator": 2097152,
+        "fraction": "1/2097152",
+        "numerator": 1
+      },
+      "signed_rank": {
+        "lower_tail_assignments": 4194304,
+        "nonzero_pairs": 22,
+        "one_sided_savings_p": {
+          "decimal": 2.384185791015625e-07,
+          "denominator": 4194304,
+          "fraction": "1/4194304",
+          "numerator": 1
+        },
+        "sign_assignments": 4194304,
+        "twice_ranks": [
+          38,
+          42,
+          36,
+          40,
+          28,
+          30,
+          44,
+          20,
+          34,
+          8,
+          18,
+          12,
+          16,
+          26,
+          32,
+          24,
+          22,
+          10,
+          14,
+          6,
+          4,
+          2
+        ],
+        "two_sided_p": {
+          "decimal": 4.76837158203125e-07,
+          "denominator": 2097152,
+          "fraction": "1/2097152",
+          "numerator": 1
+        },
+        "upper_tail_assignments": 1,
+        "w_minus": {
+          "decimal": 0.0,
+          "denominator": 1,
+          "fraction": "0",
+          "numerator": 0
+        },
+        "w_plus": {
+          "decimal": 253.0,
+          "denominator": 1,
+          "fraction": "253",
+          "numerator": 253
+        },
+        "zeros": 0
+      },
+      "superiority_passed": true,
+      "ties": 0,
+      "v1_bytes": 834089,
+      "wins": 22
+    },
+    {
+      "baseline_bytes": 944556,
+      "bytes_saved": 110467,
+      "comparator": "xz",
+      "differences_bytes": [
+        6142,
+        6148,
+        6045,
+        5893,
+        5649,
+        5740,
+        6886,
+        5459,
+        6083,
+        4383,
+        5566,
+        4556,
+        5403,
+        5629,
+        5655,
+        5562,
+        5624,
+        4417,
+        4537,
+        1760,
+        1693,
+        1637
+      ],
+      "holm_adjusted_p": {
+        "decimal": 1.430511474609375e-06,
+        "denominator": 2097152,
+        "fraction": "3/2097152",
+        "numerator": 3
+      },
+      "losses": 0,
+      "median_relative_savings_percent": 12.249012808687514,
+      "percent_saved": 11.695124481767095,
+      "sign_test_two_sided_p": {
+        "decimal": 4.76837158203125e-07,
+        "denominator": 2097152,
+        "fraction": "1/2097152",
+        "numerator": 1
+      },
+      "signed_rank": {
+        "lower_tail_assignments": 4194304,
+        "nonzero_pairs": 22,
+        "one_sided_savings_p": {
+          "decimal": 2.384185791015625e-07,
+          "denominator": 4194304,
+          "fraction": "1/4194304",
+          "numerator": 1
+        },
+        "sign_assignments": 4194304,
+        "twice_ranks": [
+          40,
+          42,
+          36,
+          34,
+          28,
+          32,
+          44,
+          18,
+          38,
+          8,
+          22,
+          14,
+          16,
+          26,
+          30,
+          20,
+          24,
+          10,
+          12,
+          6,
+          4,
+          2
+        ],
+        "two_sided_p": {
+          "decimal": 4.76837158203125e-07,
+          "denominator": 2097152,
+          "fraction": "1/2097152",
+          "numerator": 1
+        },
+        "upper_tail_assignments": 1,
+        "w_minus": {
+          "decimal": 0.0,
+          "denominator": 1,
+          "fraction": "0",
+          "numerator": 0
+        },
+        "w_plus": {
+          "decimal": 253.0,
+          "denominator": 1,
+          "fraction": "253",
+          "numerator": 253
+        },
+        "zeros": 0
+      },
+      "superiority_passed": true,
+      "ties": 0,
+      "v1_bytes": 834089,
+      "wins": 22
+    }
+  ],
+  "descriptive_subgroups": [
+    {
+      "field": "language",
+      "input_bytes": 243804,
+      "n": 2,
+      "sizes": {
+        "brotli": 86228,
+        "v1": 75734,
+        "xz": 86920,
+        "zstd": 87878
+      },
+      "value": "de"
+    },
+    {
+      "field": "language",
+      "input_bytes": 1835008,
+      "n": 14,
+      "sizes": {
+        "brotli": 567753,
+        "v1": 530772,
+        "xz": 602652,
+        "zstd": 608793
+      },
+      "value": "en"
+    },
+    {
+      "field": "language",
+      "input_bytes": 131072,
+      "n": 1,
+      "sizes": {
+        "brotli": 44762,
+        "v1": 40317,
+        "xz": 45720,
+        "zstd": 46295
+      },
+      "value": "es"
+    },
+    {
+      "field": "language",
+      "input_bytes": 131071,
+      "n": 1,
+      "sizes": {
+        "brotli": 44244,
+        "v1": 39279,
+        "xz": 44908,
+        "zstd": 45405
+      },
+      "value": "fr"
+    },
+    {
+      "field": "language",
+      "input_bytes": 131072,
+      "n": 1,
+      "sizes": {
+        "brotli": 42284,
+        "v1": 38491,
+        "xz": 42908,
+        "zstd": 43411
+      },
+      "value": "it"
+    },
+    {
+      "field": "language",
+      "input_bytes": 131072,
+      "n": 1,
+      "sizes": {
+        "brotli": 46242,
+        "v1": 41277,
+        "xz": 46932,
+        "zstd": 47529
+      },
+      "value": "pt"
+    },
+    {
+      "field": "language",
+      "input_bytes": 82184,
+      "n": 1,
+      "sizes": {
+        "brotli": 21918,
+        "v1": 20676,
+        "xz": 22436,
+        "zstd": 23196
+      },
+      "value": "ru"
+    },
+    {
+      "field": "language",
+      "input_bytes": 131072,
+      "n": 1,
+      "sizes": {
+        "brotli": 51976,
+        "v1": 47543,
+        "xz": 52080,
+        "zstd": 52905
+      },
+      "value": "zh"
+    },
+    {
+      "field": "group",
+      "input_bytes": 1947739,
+      "n": 15,
+      "sizes": {
+        "brotli": 666455,
+        "v1": 606836,
+        "xz": 692084,
+        "zstd": 699789
+      },
+      "value": "fiction"
+    },
+    {
+      "field": "group",
+      "input_bytes": 82184,
+      "n": 1,
+      "sizes": {
+        "brotli": 21918,
+        "v1": 20676,
+        "xz": 22436,
+        "zstd": 23196
+      },
+      "value": "historical-prose"
+    },
+    {
+      "field": "group",
+      "input_bytes": 524288,
+      "n": 4,
+      "sizes": {
+        "brotli": 157212,
+        "v1": 145407,
+        "xz": 165536,
+        "zstd": 167116
+      },
+      "value": "science-philosophy"
+    },
+    {
+      "field": "group",
+      "input_bytes": 262144,
+      "n": 2,
+      "sizes": {
+        "brotli": 59822,
+        "v1": 61170,
+        "xz": 64500,
+        "zstd": 65311
+      },
+      "value": "technical-document"
+    }
+  ],
+  "documents": 22,
+  "input_bytes": 2816355,
+  "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "pt",
+    "ru",
+    "zh"
+  ],
+  "native_performance": {
+    "decode": {
+      "aggregate_mb_s": 3.7716274598434953,
+      "maximum_peak_ram_mb": 38.776832,
+      "range_mb_s": [
+        2.766346776679498,
+        4.8695057748010395
+      ]
+    },
+    "encode": {
+      "aggregate_mb_s": 3.324852251014374,
+      "maximum_peak_ram_mb": 40.148992,
+      "range_mb_s": [
+        2.502725708575381,
+        4.022365570322097
+      ]
+    }
+  },
+  "preregistered_superiority_passed": true
+}

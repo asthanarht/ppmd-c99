@@ -1,0 +1,26 @@
+{
+  "batch": 9,
+  "codec": "ctx2-c99",
+  "direction": "encode",
+  "file": "cp.html",
+  "input_bytes": 24603,
+  "mb_per_second": 3.187054708877412,
+  "median_seconds": 0.007719666666364194,
+  "memory_after": {
+    "peak_working_set_bytes": 27734016,
+    "private_bytes": 15962112,
+    "working_set_bytes": 26423296
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25149440,
+    "private_bytes": 14659584,
+    "working_set_bytes": 25149440
+  },
+  "samples_seconds": [
+    0.007074188888913745,
+    0.007488166666816041,
+    0.007719666666364194,
+    0.00886496666660403,
+    0.00813324444445445
+  ]
+}

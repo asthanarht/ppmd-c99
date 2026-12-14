@@ -1,0 +1,24 @@
+{
+  "brotli_args": [
+    "-q",
+    "11",
+    "-c"
+  ],
+  "brotli_version": "brotli 1.2.1",
+  "files": [
+    {
+      "bytes": 46487,
+      "path": "grammar-benchmark\\baselines\\alice29.txt.brotli-q11.br",
+      "sha256": "1fd43c4cfc9e9677f7bfc283d2c90e35c37d580d8bb8e475fb23b2b364c689f5"
+    },
+    {
+      "bytes": 49215,
+      "path": "grammar-benchmark\\baselines\\alice29.txt.zstd-19.zst",
+      "sha256": "42c5fc6d328156272556e99aa0820a62544256472e13c63061f5f618bd8a0af0"
+    }
+  ],
+  "source": "alice29.txt",
+  "source_bytes": 152089,
+  "source_sha256": "7467306ee0feed4971260f3c87421154a05be571d944e9cb021a5713700c38f0",
+  "zstd_version_and_settings": "libzstd 1.5.7; level=19 checksum=1"
+}

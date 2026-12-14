@@ -1,0 +1,26 @@
+{
+  "batch": 389,
+  "codec": "brotli-q11",
+  "direction": "decode",
+  "file": "zstd-entropy-common.c",
+  "input_bytes": 13308,
+  "mb_per_second": 190.85513725805455,
+  "median_seconds": 6.972827764131023e-05,
+  "memory_after": {
+    "peak_working_set_bytes": 25337856,
+    "private_bytes": 14688256,
+    "working_set_bytes": 25337856
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25198592,
+    "private_bytes": 14667776,
+    "working_set_bytes": 25198592
+  },
+  "samples_seconds": [
+    6.972827764131023e-05,
+    9.487763497317665e-05,
+    8.359460152953786e-05,
+    6.451439588261255e-05,
+    6.928971721994234e-05
+  ]
+}

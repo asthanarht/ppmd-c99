@@ -1,0 +1,24 @@
+name: C99 and Python correctness
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build unchanged C99 sources
+        run: python build_native.py --cc cc
+      - name: Verify published sample archives
+        run: python create_samples.py --output-dir build/sample-check
+      - name: Run data-independent tests
+        run: python run_tests.py --report build/validation.json

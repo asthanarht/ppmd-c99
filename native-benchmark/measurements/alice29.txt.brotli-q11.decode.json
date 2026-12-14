@@ -1,0 +1,26 @@
+{
+  "batch": 56,
+  "codec": "brotli-q11",
+  "direction": "decode",
+  "file": "alice29.txt",
+  "input_bytes": 152089,
+  "mb_per_second": 177.9621550197766,
+  "median_seconds": 0.0008546142857345071,
+  "memory_after": {
+    "peak_working_set_bytes": 26267648,
+    "private_bytes": 15749120,
+    "working_set_bytes": 26267648
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25432064,
+    "private_bytes": 14893056,
+    "working_set_bytes": 25432064
+  },
+  "samples_seconds": [
+    0.0008915232143148647,
+    0.000817146428484453,
+    0.0008546142857345071,
+    0.0008810357143634714,
+    0.0008272732142618874
+  ]
+}

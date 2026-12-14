@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\nginx-1024.jsonl.v1.bin",
+  "archive_bytes": 9693,
+  "archive_sha256": "9d0968420cf03e5741fecd41089a2060878b3e965b9c0bd9192fb1a7f444dbfb",
+  "baselines": {
+    "brotli-q11": 6339,
+    "xz-9": 7688,
+    "zstd-19": 6467
+  },
+  "bytes": 238963,
+  "decode_ms_median": 2135.932,
+  "decode_ms_samples": [
+    2031.9160999933956,
+    2135.932299999695,
+    2206.5007999990485
+  ],
+  "encode_ms": 1816.345,
+  "family": "logs",
+  "file": "nginx-1024.jsonl",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "first 1024 lines, original line endings",
+  "sha256": "83fd40c406beee47512b522358f2e86d1c150dadde4fcf32d4b749c829483531",
+  "source": "https://api.github.com/repos/elastic/examples/git/blobs/52e5e22da5ecd7e89e85921d69549e1ee82a95a4",
+  "source_sha256": "83fd40c406beee47512b522358f2e86d1c150dadde4fcf32d4b749c829483531",
+  "version": "v1"
+}

@@ -1,0 +1,24 @@
+{
+  "batch": 1,
+  "direction": "encode",
+  "id": "pg145",
+  "mb_s": 3.026472863519529,
+  "median_seconds": 0.04330849999678321,
+  "memory_after": {
+    "peak_working_set_bytes": 38809600,
+    "private_bytes": 17383424,
+    "working_set_bytes": 29310976
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 28999680,
+    "private_bytes": 17092608,
+    "working_set_bytes": 28999680
+  },
+  "samples_seconds": [
+    0.04068800000095507,
+    0.05237669999769423,
+    0.04330849999678321,
+    0.04121779999695718,
+    0.045086099999025464
+  ]
+}

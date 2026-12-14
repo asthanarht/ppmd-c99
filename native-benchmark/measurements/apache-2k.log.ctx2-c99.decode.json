@@ -1,0 +1,26 @@
+{
+  "batch": 3,
+  "codec": "ctx2-c99",
+  "direction": "decode",
+  "file": "apache-2k.log",
+  "input_bytes": 171239,
+  "mb_per_second": 8.923283492865961,
+  "median_seconds": 0.019190133333419606,
+  "memory_after": {
+    "peak_working_set_bytes": 32309248,
+    "private_bytes": 17240064,
+    "working_set_bytes": 27729920
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25387008,
+    "private_bytes": 14901248,
+    "working_set_bytes": 25387008
+  },
+  "samples_seconds": [
+    0.019190133333419606,
+    0.019481166666082572,
+    0.020270533333435498,
+    0.017646366664848756,
+    0.01708629999969465
+  ]
+}

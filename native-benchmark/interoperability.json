@@ -1,0 +1,104 @@
+[
+  {
+    "file": "alice29.txt",
+    "archive_bytes": 42796,
+    "sha256": "1e1345fc0fa96421a87c3e29e9858648ad88d39bf337535e4ecfb4c2260130cc",
+    "bit_identical": true
+  },
+  {
+    "file": "asyoulik.txt",
+    "archive_bytes": 39234,
+    "sha256": "e240df095955b822ceb1dd5f1d678355bea1d40e35cfb236dc654cb4d0d3ff31",
+    "bit_identical": true
+  },
+  {
+    "file": "cp.html",
+    "archive_bytes": 7704,
+    "sha256": "263cf79bd8e7e9e96c7b89c7dc3d79340c600b14bae01a29328573a3783148ac",
+    "bit_identical": true
+  },
+  {
+    "file": "fields.c",
+    "archive_bytes": 3041,
+    "sha256": "9db3a17dddc1a849b3ab4467f0a276d0819923f4d5e82a085c9954534a7364f0",
+    "bit_identical": true
+  },
+  {
+    "file": "grammar.lsp",
+    "archive_bytes": 1234,
+    "sha256": "4518ceb0b1969555fd59d585d6d9eaf8ef25a3fcce04903060f314017f46cb9a",
+    "bit_identical": true
+  },
+  {
+    "file": "lcet10.txt",
+    "archive_bytes": 107686,
+    "sha256": "2afd0aaa6649accc38cdd94272687bb271e78bd3117850f0579cb011cba67fab",
+    "bit_identical": true
+  },
+  {
+    "file": "plrabn12.txt",
+    "archive_bytes": 142481,
+    "sha256": "ee5fa0090ccb2a617c0609517a2d7be451e8dfc64a299ae9e52840a4e583c56e",
+    "bit_identical": true
+  },
+  {
+    "file": "xargs.1",
+    "archive_bytes": 1680,
+    "sha256": "ca514869e9f97e5e157c1ddbce40042b1d59192e5ad925c1f26d3d9d224b2966",
+    "bit_identical": true
+  },
+  {
+    "file": "python-json-decoder.py",
+    "archive_bytes": 3643,
+    "sha256": "bb9361e125c6d50a2cbdd6793daeb9eb1cb2b3e0f2d21ea22d0261dafb77b47b",
+    "bit_identical": true
+  },
+  {
+    "file": "maven-pom.xml",
+    "archive_bytes": 5379,
+    "sha256": "751ea5a1b8d86b7bf737c7c0d91e1973988245288bb1e2b76b1554aeadf46db1",
+    "bit_identical": true
+  },
+  {
+    "file": "nginx-1024.jsonl",
+    "archive_bytes": 9703,
+    "sha256": "7d11cc9dde62d1cc40f75215e7fe17cffca303253a63be3161d5e473953da5f5",
+    "bit_identical": true
+  },
+  {
+    "file": "python-html-parser.py",
+    "archive_bytes": 4503,
+    "sha256": "ed8995c4f2e32d83508a52787ee8099e0c52407fa90e389b1f4dcdec55922868",
+    "bit_identical": true
+  },
+  {
+    "file": "zstd-entropy-common.c",
+    "archive_bytes": 3602,
+    "sha256": "7b8c4ecbaf06e08c55f311f3b7f4e27494519c7246ed5155071a96842d8db2c6",
+    "bit_identical": true
+  },
+  {
+    "file": "petclinic-pom.xml",
+    "archive_bytes": 2980,
+    "sha256": "90fa43ab7f5ac142bc57f64adfa1dd8831764bdd24692808b2769603ff389d96",
+    "bit_identical": true
+  },
+  {
+    "file": "apache-2k.log",
+    "archive_bytes": 8310,
+    "sha256": "400cd8daa1e6252cb3ed98259d3b76708bc5c73360236b77eeab1d58f3c724b5",
+    "bit_identical": true
+  },
+  {
+    "file": "hdfs-2k.log",
+    "archive_bytes": 46693,
+    "sha256": "0b62239007ea74231fab444eef02ec1983fc1bb105e14da5c65599ef3c2e55cf",
+    "bit_identical": true
+  },
+  {
+    "file": "pride-and-prejudice.txt",
+    "archive_bytes": 193812,
+    "sha256": "ffbe4b5e031459428653699eab5a3bb9ecf241015e80f15a34b8cd5421fe5543",
+    "bit_identical": true
+  }
+]

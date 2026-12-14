@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "brotli": {
+      "bytes": 46242,
+      "sha256": "653ba5357645e0491144245f73d6adddffa855bd14c26ee471aa4837720b9af3"
+    },
+    "v1": {
+      "bytes": 41277,
+      "sha256": "3676f433c024ba279a7735a65e66220e1731a74b5e378ae3635a3a20724010b0"
+    },
+    "xz": {
+      "bytes": 46932,
+      "sha256": "a319403dede955ad61257e34fd9e51d470057275fecc5cd6709afc08cad04e20"
+    },
+    "zstd": {
+      "bytes": 47529,
+      "sha256": "edceea94d857cc6652e8a06b991d2d4fd3605a48df86dfb985423870473a04ff"
+    }
+  },
+  "author": "Machado de Assis",
+  "body_bytes": 398185,
+  "body_end": 399331,
+  "body_start": 1146,
+  "bytes": 131072,
+  "era": "1899",
+  "file": "pg55752.txt",
+  "group": "fiction",
+  "id": "pg55752",
+  "language": "pt",
+  "pg": 55752,
+  "python_native_bit_identical": true,
+  "sample_end_in_body": 264628,
+  "sample_start_in_body": 133556,
+  "sha256": "59d2bde7cd45d7ea07c23f10c0867567c22773f9a977ca4f57ff4f6632dfc490",
+  "source_sha256": "0fc3dbf384544d81d87e5a731e67b7976ac3a57acb378f0f354d12a3b52bd0c7",
+  "source_url": "https://www.gutenberg.org/ebooks/55752.txt.utf-8",
+  "title": "Dom Casmurro"
+}

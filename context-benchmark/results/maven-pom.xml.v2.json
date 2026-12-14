@@ -1,0 +1,27 @@
+{
+  "archive": "archives\\maven-pom.xml.v2.bin",
+  "archive_bytes": 5379,
+  "archive_sha256": "751ea5a1b8d86b7bf737c7c0d91e1973988245288bb1e2b76b1554aeadf46db1",
+  "baselines": {
+    "brotli-q11": 4207,
+    "xz-9": 4848,
+    "zstd-19": 4811
+  },
+  "bytes": 28489,
+  "decode_ms_median": 394.656,
+  "decode_ms_samples": [
+    394.6559999967576,
+    369.5561999993515,
+    480.3902999992715
+  ],
+  "encode_ms": 343.634,
+  "family": "markup",
+  "file": "maven-pom.xml",
+  "role": "development",
+  "roundtrip": true,
+  "selection": "whole file",
+  "sha256": "d24ed68923df210d085bb5d386d4336d12ede5473392e159d5e6e64497af6f39",
+  "source": "https://api.github.com/repos/apache/maven/git/blobs/5b92ec717c0466f71b4d562c3782f36c8172b954",
+  "source_sha256": "d24ed68923df210d085bb5d386d4336d12ede5473392e159d5e6e64497af6f39",
+  "version": "v2"
+}

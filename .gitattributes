@@ -1,0 +1,2 @@
+# Frozen source and evidence hashes depend on exact bytes, including line endings.
+* -text

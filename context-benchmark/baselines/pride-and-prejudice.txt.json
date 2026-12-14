@@ -1,0 +1,26 @@
+{
+  "archives": [
+    {
+      "bytes": 219371,
+      "codec": "brotli-q11",
+      "path": "baselines\\pride-and-prejudice.txt.brotli-q11.br",
+      "sha256": "8c5bee7e9d70b27504e4cfc16aea0837b7ba2804265170aeca252818c23886b9",
+      "version": "brotli 1.2.1"
+    },
+    {
+      "bytes": 226032,
+      "codec": "zstd-19",
+      "path": "baselines\\pride-and-prejudice.txt.zstd-19.zst",
+      "sha256": "d975483e7ee1fe51dce1c1da00ffc62fa627dcc5d1a1ba2f85870d1954e0ef8a",
+      "version": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+    },
+    {
+      "bytes": 223512,
+      "codec": "xz-9",
+      "path": "baselines\\pride-and-prejudice.txt.xz-9.xz",
+      "sha256": "812fe37328336046d7874cd11ba6be4e41ebb760fb198c857beee37ff0a7dff7",
+      "version": "Python 3.12.10 liblzma; XZ preset 9 CRC64"
+    }
+  ],
+  "source_sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+}

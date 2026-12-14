@@ -1,0 +1,26 @@
+{
+  "batch": 70,
+  "codec": "ctx2-c99",
+  "direction": "decode",
+  "file": "grammar.lsp",
+  "input_bytes": 3721,
+  "mb_per_second": 4.671286482259176,
+  "median_seconds": 0.0007965685714485256,
+  "memory_after": {
+    "peak_working_set_bytes": 26595328,
+    "private_bytes": 16089088,
+    "working_set_bytes": 26595328
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25309184,
+    "private_bytes": 14819328,
+    "working_set_bytes": 25309184
+  },
+  "samples_seconds": [
+    0.0007755299999969013,
+    0.0007090128571560074,
+    0.0007965685714485256,
+    0.0008411328571258179,
+    0.0008893614285625517
+  ]
+}

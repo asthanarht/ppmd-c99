@@ -1,0 +1,259 @@
+{
+  "development_diagnosis": {
+    "development_file": "nginx-1024.jsonl",
+    "largest_improvements": [
+      {
+        "delta_bits": -1518.6956175031664,
+        "history": "b'15:1'",
+        "v1_bits": 2235.714355451626,
+        "v2_bits": 717.0187379484596
+      },
+      {
+        "delta_bits": -650.4708147811316,
+        "history": "b'015:'",
+        "v1_bits": 820.0796767914059,
+        "v2_bits": 169.60886201027427
+      },
+      {
+        "delta_bits": -358.4987014337121,
+        "history": "b'15:0'",
+        "v1_bits": 613.4997033353274,
+        "v2_bits": 255.0010019016153
+      },
+      {
+        "delta_bits": -97.6522312658526,
+        "history": "b'\": 3'",
+        "v1_bits": 1679.137236110503,
+        "v2_bits": 1581.4850048446503
+      },
+      {
+        "delta_bits": -70.6352904814139,
+        "history": "b's\": '",
+        "v1_bits": 1135.4144758490577,
+        "v2_bits": 1064.7791853676438
+      },
+      {
+        "delta_bits": -33.7961842951936,
+        "history": "b': \"8'",
+        "v1_bits": 559.1475312128707,
+        "v2_bits": 525.3513469176771
+      }
+    ],
+    "largest_regressions": [
+      {
+        "delta_bits": 1873.9434147480133,
+        "history": "b'\": \"'",
+        "v1_bits": 16510.799477291832,
+        "v2_bits": 18384.742892039845
+      },
+      {
+        "delta_bits": 541.640546601755,
+        "history": "b' \"re'",
+        "v1_bits": 9909.242552998487,
+        "v2_bits": 10450.883099600242
+      },
+      {
+        "delta_bits": 230.1234112548268,
+        "history": "b'\", \"'",
+        "v1_bits": 3737.1753749672444,
+        "v2_bits": 3967.298786222071
+      },
+      {
+        "delta_bits": 113.19665581969366,
+        "history": "b':05:'",
+        "v1_bits": 2742.8059093275792,
+        "v2_bits": 2856.002565147273
+      },
+      {
+        "delta_bits": 87.97449297351523,
+        "history": "b'ote_'",
+        "v1_bits": 2080.7076924296307,
+        "v2_bits": 2168.682185403146
+      },
+      {
+        "delta_bits": 83.94581419182123,
+        "history": "b'P/1.'",
+        "v1_bits": 2008.5415046410526,
+        "v2_bits": 2092.487318832874
+      }
+    ],
+    "memory_note": "sys.getsizeof graph of reachable model state at EOF, not RSS or peak memory",
+    "timestamp_context": {
+      "delta_bits": -1518.6956175031664,
+      "history": "b'15:1'",
+      "v1_bits": 2235.714355451626,
+      "v2_bits": 717.0187379484596
+    },
+    "v1_state": {
+      "context_tables": 2669,
+      "ideal_bits": 77249.7758581155,
+      "reachable_python_state_bytes": 1066751,
+      "symbol_records": 4372
+    },
+    "v2_state": {
+      "context_tables": 2669,
+      "ideal_bits": 77331.0085007406,
+      "reachable_python_state_bytes": 1050735,
+      "symbol_records": 4372
+    }
+  },
+  "groups": {
+    "all": {
+      "files": 17,
+      "sum_bytes": {
+        "brotli_q11_bytes": 668112,
+        "input_bytes": 2786566,
+        "v1_bytes": 618380,
+        "v2_bytes": 624481,
+        "xz_9_bytes": 691896,
+        "zstd_19_bytes": 698054
+      },
+      "v1_vs_baseline_file_wins": {
+        "brotli_q11_bytes": 5,
+        "xz_9_bytes": 7,
+        "zstd_19_bytes": 6
+      },
+      "v2_file_ties": 0,
+      "v2_file_wins": 8
+    },
+    "development": {
+      "files": 11,
+      "sum_bytes": {
+        "brotli_q11_bytes": 391728,
+        "input_bytes": 1509561,
+        "v1_bytes": 361102,
+        "v2_bytes": 364581,
+        "xz_9_bytes": 407788,
+        "zstd_19_bytes": 411565
+      },
+      "v1_vs_baseline_file_wins": {
+        "brotli_q11_bytes": 4,
+        "xz_9_bytes": 6,
+        "zstd_19_bytes": 5
+      },
+      "v2_file_ties": 0,
+      "v2_file_wins": 4
+    },
+    "held-out": {
+      "files": 6,
+      "sum_bytes": {
+        "brotli_q11_bytes": 276384,
+        "input_bytes": 1277005,
+        "v1_bytes": 257278,
+        "v2_bytes": 259900,
+        "xz_9_bytes": 284108,
+        "zstd_19_bytes": 286489
+      },
+      "v1_vs_baseline_file_wins": {
+        "brotli_q11_bytes": 1,
+        "xz_9_bytes": 1,
+        "zstd_19_bytes": 1
+      },
+      "v2_file_ties": 0,
+      "v2_file_wins": 4
+    },
+    "logs": {
+      "files": 3,
+      "sum_bytes": {
+        "brotli_q11_bytes": 54071,
+        "input_bytes": 698050,
+        "v1_bytes": 66645,
+        "v2_bytes": 64706,
+        "xz_9_bytes": 57692,
+        "zstd_19_bytes": 56443
+      },
+      "v2_file_wins": 2
+    },
+    "markup": {
+      "files": 4,
+      "sum_bytes": {
+        "brotli_q11_bytes": 14976,
+        "input_bytes": 72489,
+        "v1_bytes": 17909,
+        "v2_bytes": 17743,
+        "xz_9_bytes": 17068,
+        "zstd_19_bytes": 16959
+      },
+      "v2_file_wins": 3
+    },
+    "prose": {
+      "files": 5,
+      "sum_bytes": {
+        "brotli_q11_bytes": 585254,
+        "input_bytes": 1958269,
+        "v1_bytes": 517824,
+        "v2_bytes": 526009,
+        "xz_9_bytes": 601452,
+        "zstd_19_bytes": 609170
+      },
+      "v2_file_wins": 0
+    },
+    "source": {
+      "files": 5,
+      "sum_bytes": {
+        "brotli_q11_bytes": 13811,
+        "input_bytes": 57758,
+        "v1_bytes": 16002,
+        "v2_bytes": 16023,
+        "xz_9_bytes": 15684,
+        "zstd_19_bytes": 15482
+      },
+      "v2_file_wins": 3
+    }
+  },
+  "held_out_primary_pass": false,
+  "held_out_primary_v2_div_v1": 1.01019131056678,
+  "held_out_sign_test_two_sided_p": 0.6875,
+  "paired_file_bootstrap": {
+    "caveat": "File-level resampling sensitivity, not a population-wide confidence claim.",
+    "ratio_percentiles_2_5_97_5": [
+      0.9179705028868879,
+      1.0233802485212018
+    ],
+    "replicates": 20000,
+    "seed": 603
+  },
+  "promotion": "retain v1-context; do not promote v2",
+  "sign_test_caveat": "Descriptive only: assumes independent equally weighted file outcomes; convenience sampling and related sources weaken that assumption.",
+  "worst_v1_relative": {
+    "brotli_q11_bytes": {
+      "brotli_q11_bytes": 6339,
+      "family": "logs",
+      "file": "nginx-1024.jsonl",
+      "input_bytes": 238963,
+      "role": "development",
+      "v1_bytes": 9693,
+      "v1_decode_ms": "2135.932",
+      "v2_bytes": 9703,
+      "v2_decode_ms": "2189.924",
+      "xz_9_bytes": 7688,
+      "zstd_19_bytes": 6467
+    },
+    "xz_9_bytes": {
+      "brotli_q11_bytes": 6705,
+      "family": "logs",
+      "file": "apache-2k.log",
+      "input_bytes": 171239,
+      "role": "held-out",
+      "v1_bytes": 9642,
+      "v1_decode_ms": "1404.945",
+      "v2_bytes": 8310,
+      "v2_decode_ms": "1627.422",
+      "xz_9_bytes": 7236,
+      "zstd_19_bytes": 7165
+    },
+    "zstd_19_bytes": {
+      "brotli_q11_bytes": 6339,
+      "family": "logs",
+      "file": "nginx-1024.jsonl",
+      "input_bytes": 238963,
+      "role": "development",
+      "v1_bytes": 9693,
+      "v1_decode_ms": "2135.932",
+      "v2_bytes": 9703,
+      "v2_decode_ms": "2189.924",
+      "xz_9_bytes": 7688,
+      "zstd_19_bytes": 6467
+    }
+  }
+}

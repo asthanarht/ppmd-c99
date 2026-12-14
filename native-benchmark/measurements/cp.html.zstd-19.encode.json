@@ -1,0 +1,26 @@
+{
+  "batch": 6,
+  "codec": "zstd-19",
+  "direction": "encode",
+  "file": "cp.html",
+  "input_bytes": 24603,
+  "mb_per_second": 2.664714706023461,
+  "median_seconds": 0.009232883334334474,
+  "memory_after": {
+    "peak_working_set_bytes": 26173440,
+    "private_bytes": 15720448,
+    "working_set_bytes": 26173440
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25260032,
+    "private_bytes": 14737408,
+    "working_set_bytes": 25260032
+  },
+  "samples_seconds": [
+    0.010855150000376549,
+    0.009232883334334474,
+    0.008216583333705785,
+    0.009365300000354182,
+    0.008482233332567072
+  ]
+}

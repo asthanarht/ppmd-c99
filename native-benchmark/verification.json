@@ -1,0 +1,12 @@
+{
+  "release_tests": 14,
+  "ubsan_trap_tests": 14,
+  "frozen_ctx2_archives": 17,
+  "cli_identical_baseline_archives": 34,
+  "cross_architecture_files": 17,
+  "measurement_rows": 51,
+  "fresh_measurement_processes": 102,
+  "mutation_cases": 2000,
+  "capacity_reset_payload_bytes": 150000,
+  "asan": "Unavailable: Windows ARM64 sanitizer runtime did not link; no ASan pass claimed."
+}

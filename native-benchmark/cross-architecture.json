@@ -1,0 +1,70 @@
+[
+  {
+    "file": "alice29.txt",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "asyoulik.txt",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "cp.html",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "fields.c",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "grammar.lsp",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "lcet10.txt",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "plrabn12.txt",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "xargs.1",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "python-json-decoder.py",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "maven-pom.xml",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "nginx-1024.jsonl",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "python-html-parser.py",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "zstd-entropy-common.c",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "petclinic-pom.xml",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "apache-2k.log",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "hdfs-2k.log",
+    "x64_matches_python_and_arm64": true
+  },
+  {
+    "file": "pride-and-prejudice.txt",
+    "x64_matches_python_and_arm64": true
+  }
+]

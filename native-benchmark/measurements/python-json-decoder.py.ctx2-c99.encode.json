@@ -1,0 +1,26 @@
+{
+  "batch": 20,
+  "codec": "ctx2-c99",
+  "direction": "encode",
+  "file": "python-json-decoder.py",
+  "input_bytes": 12525,
+  "mb_per_second": 3.8109408230918462,
+  "median_seconds": 0.0032865900000615513,
+  "memory_after": {
+    "peak_working_set_bytes": 27234304,
+    "private_bytes": 16211968,
+    "working_set_bytes": 26718208
+  },
+  "memory_before": {
+    "peak_working_set_bytes": 25157632,
+    "private_bytes": 14667776,
+    "working_set_bytes": 25157632
+  },
+  "samples_seconds": [
+    0.0031271100000594743,
+    0.0034460150000086287,
+    0.003169155000068713,
+    0.0036910550003085517,
+    0.0032865900000615513
+  ]
+}
